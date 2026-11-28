@@ -1,0 +1,16 @@
+1-rectified flow
+  it     0 loss 2.990
+  it  4000 loss 2.037
+  it  8000 loss 1.920
+  it 12000 loss 2.053
+  it 16000 loss 1.846
+  it 19999 loss 1.939
+pares para reflow
+2-rectified flow
+  it     0 loss 0.602
+  it  4000 loss 0.001
+  it  8000 loss 0.000
+  it 12000 loss 0.000
+  it 16000 loss 0.000
+  it 19999 loss 0.000
+listo en 215s

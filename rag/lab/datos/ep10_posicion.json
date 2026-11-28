@@ -1,0 +1,1420 @@
+{
+ "firma": "99fbdff38583",
+ "modelo": "Qwen/Qwen2.5-0.5B-Instruct",
+ "preguntas": [
+  {
+   "id": "q000",
+   "tipo": "codigo",
+   "oro": 60,
+   "distractores": [
+    109,
+    36,
+    119,
+    32
+   ],
+   "pos1": "La carga máxima de la QX-679 Cotorra es de 120 kg.",
+   "pos3": "La carga máxima de la QX-679 Cotorra es de 120 kg.",
+   "pos5": "La carga máxima de la QX-679 Cotorra es de 120 kg."
+  },
+  {
+   "id": "q001",
+   "tipo": "codigo",
+   "oro": 0,
+   "distractores": [
+    126,
+    14,
+    44,
+    165
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q002",
+   "tipo": "codigo",
+   "oro": 96,
+   "distractores": [
+    95,
+    36,
+    100,
+    119
+   ],
+   "pos1": "La QX-745 utiliza zapatas de freno de llanta.",
+   "pos3": "El modelo QX-745 Picaflor utiliza cables de freno.",
+   "pos5": "El modelo QX-745 Picaflor utiliza frenos de disco mecánicos."
+  },
+  {
+   "id": "q003",
+   "tipo": "parafrasis",
+   "oro": 22,
+   "distractores": [
+    34,
+    137,
+    55,
+    141
+   ],
+   "pos1": "Si un competidor vende el artículo más barato dentro de los 14 días de tu compra, puedes devolverla.",
+   "pos3": "Si buscas devolver productos o recibir descuentos, puedes buscar en otros negocios para encontrar lo mismo a menudo o obtener descuentos.",
+   "pos5": "Si buscas devolver productos o recibir descuentos, puedes buscar en otros negocios para encontrar lo mismo a menudo o obtener descuentos."
+  },
+  {
+   "id": "q004",
+   "tipo": "codigo",
+   "oro": 125,
+   "distractores": [
+    159,
+    97,
+    45,
+    121
+   ],
+   "pos1": "El repuesto SP-5401 es compatible con las bicicletas QX-326, QX-619 y QX-188.",
+   "pos3": "El repuesto SP-5401 es compatible con la QX-326, la QX-619 y la QX-188.",
+   "pos5": "El repuesto SP-5401 es compatible con la QX-326, la QX-619 y la QX-188."
+  },
+  {
+   "id": "q005",
+   "tipo": "parafrasis",
+   "oro": 108,
+   "distractores": [
+    54,
+    150,
+    58,
+    45
+   ],
+   "pos1": "Si el paquete va a mi casa anterior, puedo ayudarte a corregirlo. Por favor, proporciona más detalles sobre el paquete o el motivo por el cual te gustaría cambiar de domicilio.",
+   "pos3": "Si el paquete llega dañado, asegúrate de tomar fotos antes de abrirla y avisar al equipo de envío dentro de las 48 horas.",
+   "pos5": "Si el paquete llega dañado, asegúrate de tomar fotos antes de abrirla y avisar al equipo de envío dentro de las 48 horas para recibir un reemplazo gratuito."
+  },
+  {
+   "id": "q006",
+   "tipo": "parafrasis",
+   "oro": 129,
+   "distractores": [
+    149,
+    160,
+    141,
+    54
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q007",
+   "tipo": "codigo",
+   "oro": 155,
+   "distractores": [
+    73,
+    30,
+    79,
+    161
+   ],
+   "pos1": "El display me muestra E-885 porque el error es de tipo \"display\".",
+   "pos3": "El display muestra E-885 debido a un cortocircuito en el conector de la bici.",
+   "pos5": "El display muestra E-885, lo que sugiere que hay un problema con el conector o el circuito de la bici."
+  },
+  {
+   "id": "q008",
+   "tipo": "parafrasis",
+   "oro": 62,
+   "distractores": [
+    19,
+    137,
+    70,
+    44
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q009",
+   "tipo": "parafrasis",
+   "oro": 101,
+   "distractores": [
+    82,
+    135,
+    15,
+    91
+   ],
+   "pos1": "Guarda la bici para el invierno, limpia, lubrica, infla y deja en un lugar seco.",
+   "pos3": "Guardarlo.",
+   "pos5": "Lavá la bici con agua a baja presión y jabón suave."
+  },
+  {
+   "id": "q010",
+   "tipo": "codigo",
+   "oro": 31,
+   "distractores": [
+    117,
+    131,
+    51,
+    154
+   ],
+   "pos1": "El precio de la QX-150 es de 1410 dólares.",
+   "pos3": "El precio de la QX-150 es de 1410 dólares.",
+   "pos5": "El precio de la QX-150 es de 1410 dólares."
+  },
+  {
+   "id": "q011",
+   "tipo": "codigo",
+   "oro": 100,
+   "distractores": [
+    159,
+    82,
+    45,
+    96
+   ],
+   "pos1": "El repuesto SP-8903 es compatible con las bicis QX-979, QX-699 y QX-528.",
+   "pos3": "El repuesto SP-8903 es compatible con la QX-979, la QX-699 y la QX-528.",
+   "pos5": "El repuesto SP-8903 es compatible con la QX-979, la QX-699 y la QX-528."
+  },
+  {
+   "id": "q012",
+   "tipo": "codigo",
+   "oro": 13,
+   "distractores": [
+    166,
+    77,
+    106,
+    20
+   ],
+   "pos1": "La QX-528 Albatros viene en los colores blanco y grafito.",
+   "pos3": "Colores disponibles: blanco y grafito.",
+   "pos5": "La QX-528 Junco viene en los colores verde bosque y blanco."
+  },
+  {
+   "id": "q013",
+   "tipo": "codigo",
+   "oro": 92,
+   "distractores": [
+    73,
+    155,
+    126,
+    30
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q014",
+   "tipo": "codigo",
+   "oro": 44,
+   "distractores": [
+    30,
+    68,
+    155,
+    79
+   ],
+   "pos1": "No sé.",
+   "pos3": "Revisa que el conector esté bien encastrado y con los pines secos, y reinicie la bicicleta.",
+   "pos5": "El error E-765 requiere que me apague la bici de inmediato y no usela hasta que un técnico revisen el cableado."
+  },
+  {
+   "id": "q015",
+   "tipo": "largo",
+   "oro": 153,
+   "distractores": [
+    56,
+    82,
+    122,
+    8
+   ],
+   "pos1": "Los empleados que van pedaleando al trabajo reciben un adicional mensual de 20 dólares para mantenimiento, que se paga con el sueldo.",
+   "pos3": "Los empleados que van pedaleando al trabajo reciben un adicional mensual de 20 dólares para mantenimiento, que se paga con el sueldo.",
+   "pos5": "Los empleados que van pedaleando al trabajo reciben un adicional mensual de 20 dólares para mantenimiento, que se paga con el sueldo."
+  },
+  {
+   "id": "q016",
+   "tipo": "parafrasis",
+   "oro": 19,
+   "distractores": [
+    148,
+    136,
+    74,
+    52
+   ],
+   "pos1": "Desuscriba al newsletter antes de recibir mensajes de marketing.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q017",
+   "tipo": "parafrasis",
+   "oro": 142,
+   "distractores": [
+    27,
+    70,
+    108,
+    137
+   ],
+   "pos1": "Medios de pago incluyen tarjetas de crédito y débito, transferencias bancarias y billeteras virtuales. Para cambiar de turno, puedes intercambiar turnos con un compañero. Para retirar tu",
+   "pos3": "Medios de pago, tarjetas de crédito y débito, transferencias bancarias y billeteras virtuales, soporte, pedidos sin stock.",
+   "pos5": "Retiro en local, Cambio de domicilio, Medios de pago, Cambios de turno, Pedidos sin stock"
+  },
+  {
+   "id": "q018",
+   "tipo": "codigo",
+   "oro": 38,
+   "distractores": [
+    139,
+    131,
+    119,
+    107
+   ],
+   "pos1": "La carga máxima de la QX-159 es de 100 kg.",
+   "pos3": "La carga máxima de la QX-159 Lechuza es de 100 kg, incluyendo el ciclista.",
+   "pos5": "La carga máxima de la QX-159 Lechuza es de 100 kg."
+  },
+  {
+   "id": "q019",
+   "tipo": "largo",
+   "oro": 15,
+   "distractores": [
+    3,
+    158,
+    117,
+    123
+   ],
+   "pos1": "La bicicleta debe pesar menos del 40% del peso del niño para que pueda manejarla y levantársela con facilidad.",
+   "pos3": "La QX-192 Ñandú debe pesar 19,2 kg y el QX-699 Cormorán debe pesar 9,5 kg. Por lo tanto, un pequeño ciclista",
+   "pos5": "La pregunta dice \"¿Cuánto es lo máximo que debería pesar una bicicleta comparada con el pequeño ciclista?\" y el contexto proporciona información sobre diferentes modelos de bicicletas, incluyendo:\n\n1."
+  },
+  {
+   "id": "q020",
+   "tipo": "parafrasis",
+   "oro": 74,
+   "distractores": [
+    56,
+    70,
+    156,
+    55
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q021",
+   "tipo": "parafrasis",
+   "oro": 55,
+   "distractores": [
+    27,
+    34,
+    62,
+    137
+   ],
+   "pos1": "El encargado del local se ocupa de un problema de un cliente que sigue sin solución después de un par de días.",
+   "pos3": "El encargado del local.",
+   "pos5": "El encargado del local."
+  },
+  {
+   "id": "q022",
+   "tipo": "codigo",
+   "oro": 146,
+   "distractores": [
+    107,
+    166,
+    116,
+    106
+   ],
+   "pos1": "El precio de la QX-174 Chingolo es de 490 dólares.",
+   "pos3": "El precio de la QX-174 es de 490 dólares.",
+   "pos5": "El precio de la QX-174 es 490 dólares."
+  },
+  {
+   "id": "q023",
+   "tipo": "codigo",
+   "oro": 158,
+   "distractores": [
+    60,
+    131,
+    127,
+    115
+   ],
+   "pos1": "La QX-699 pesa 9,5 kg.",
+   "pos3": "La QX-699 pesa 9,5 kg.",
+   "pos5": "La QX-699 Cormorán pesa 9,5 kg."
+  },
+  {
+   "id": "q024",
+   "tipo": "parafrasis",
+   "oro": 118,
+   "distractores": [
+    149,
+    91,
+    75,
+    11
+   ],
+   "pos1": "Los mecánicos necesitan antojitos de seguridad al trabajar con compresores y mantienen el piso libre de aceite.",
+   "pos3": "Los mecánicos necesitan un casco para protegerse contra daños causados por el impacto del compresor.",
+   "pos5": "Los mecánicos necesitan un casco para protegerse contra daños causados por el impacto del compresor."
+  },
+  {
+   "id": "q025",
+   "tipo": "largo",
+   "oro": 81,
+   "distractores": [
+    91,
+    113,
+    47,
+    21
+   ],
+   "pos1": "La pregunta se puede responder utilizando el contexto proporcionado:\n\nSi el pedido es de baterías grandes (más de 100 Wh), debe ser enviado en un vehículo de carga de 10-25 grados con",
+   "pos3": "No sé.",
+   "pos5": "La pregunta se puede responder utilizando el contexto proporcionado:\n\nSi el contexto menciona que \"Guardado de la batería\", entonces la respuesta sería:\n\nNo sé."
+  },
+  {
+   "id": "q026",
+   "tipo": "codigo",
+   "oro": 164,
+   "distractores": [
+    159,
+    45,
+    104,
+    96
+   ],
+   "pos1": "El repuesto SP-8640 es compatible con la QX-328, la QX-699 y la QX-192.",
+   "pos3": "El repuesto SP-8640 es compatible con la QX-619 Biguá y la QX-745 Picaflor.",
+   "pos5": "El repuesto SP-8640 es compatible con la QX-328, la QX-699 y la QX-192."
+  },
+  {
+   "id": "q027",
+   "tipo": "parafrasis",
+   "oro": 135,
+   "distractores": [
+    101,
+    91,
+    82,
+    11
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q028",
+   "tipo": "codigo",
+   "oro": 88,
+   "distractores": [
+    85,
+    64,
+    165,
+    79
+   ],
+   "pos1": "El display me muestra E-340 porque está indicando un error de circuito.",
+   "pos3": "El display muestra E-340, lo que indica un problema con el circuito de la luz trasera.",
+   "pos5": "El display me muestra E-340, lo que indica un problema con el circuito de la luz delantera."
+  },
+  {
+   "id": "q029",
+   "tipo": "parafrasis",
+   "oro": 27,
+   "distractores": [
+    153,
+    157,
+    55,
+    143
+   ],
+   "pos1": "El personal cambió su horario de trabajo a un compañero debido a cambios de turno.",
+   "pos3": "El empleado debe cambiar su horario de trabajo a un colega utilizando la información proporcionada en el manual del personal.",
+   "pos5": "El empleado debe cambiar su horario de trabajo a un colega utilizando el método de ajuste de la sesión profesional de ajuste regula la altura del asiento, el alcance y la posición del manubrio según tu cuerpo."
+  },
+  {
+   "id": "q030",
+   "tipo": "codigo",
+   "oro": 63,
+   "distractores": [
+    159,
+    96,
+    97,
+    82
+   ],
+   "pos1": "El repuesto SP-1204 es compatible con la QX-506, la QX-544 y la QX-160.",
+   "pos3": "El repuesto SP-1204 es compatible con la QX-506 y la QX-544.",
+   "pos5": "El repuesto SP-1204 es compatible con las bicis QX-506, QX-544 y QX-160."
+  },
+  {
+   "id": "q031",
+   "tipo": "parafrasis",
+   "oro": 8,
+   "distractores": [
+    153,
+    15,
+    12,
+    82
+   ],
+   "pos1": "La pregunta dice \"¿Cuánto trabajo da montar la bicicleta cuando llega?\" Sin información adicional sobre el costo de montar una bicicleta, no puedo responder con certeza si se trata de un costo",
+   "pos3": "La pregunta requiere información específica sobre el tiempo de trabajo para montar una bicicleta según el manual de servicio del taller. Sin embargo, basándome en el contexto proporcionado:\n\n- El manual menciona que \"Cada b",
+   "pos5": "La pregunta requiere información específica sobre el tiempo de trabajo para montar una bicicleta. Sin embargo, según el contexto proporcionado, no se menciona exactamente cuánto tiempo se necesita para montar una bicicleta."
+  },
+  {
+   "id": "q032",
+   "tipo": "codigo",
+   "oro": 2,
+   "distractores": [
+    59,
+    5,
+    143,
+    153
+   ],
+   "pos1": "El local Molino abrió de martes a domingo de 9 a 18.",
+   "pos3": "El local Molino abrió de martes a domingo de 9 a 18.",
+   "pos5": "El local Molino abrió de martes a domingo de 9 a 18."
+  },
+  {
+   "id": "q033",
+   "tipo": "parafrasis",
+   "oro": 114,
+   "distractores": [
+    129,
+    66,
+    141,
+    22
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q034",
+   "tipo": "parafrasis",
+   "oro": 136,
+   "distractores": [
+    150,
+    45,
+    7,
+    109
+   ],
+   "pos1": "El paquete está siendo actualizado cada pocas horas.",
+   "pos3": "El paquete SP-4452 está siendo repuesto y se está reponiendo cada dos semanas.",
+   "pos5": "El paquete SP-4452 está siendo repuesto y se está reponiendo cada dos semanas."
+  },
+  {
+   "id": "q035",
+   "tipo": "codigo",
+   "oro": 39,
+   "distractores": [
+    79,
+    88,
+    61,
+    161
+   ],
+   "pos1": "El display me muestra E-491 porque indica un error de batería.",
+   "pos3": "El display muestra E-491 debido a un cortocircuito en el paquete de batería.",
+   "pos5": "El display muestra E-491 debido a un cortocircuito en el cable del paquete de batería."
+  },
+  {
+   "id": "q036",
+   "tipo": "codigo",
+   "oro": 51,
+   "distractores": [
+    106,
+    166,
+    77,
+    24
+   ],
+   "pos1": "La QX-319 viene en colores: arena y rojo ladrillo.",
+   "pos3": "Colores disponibles: arena y rojo ladrillo.",
+   "pos5": "La QX-319 viene en colores: arena y rojo ladrillo."
+  },
+  {
+   "id": "q037",
+   "tipo": "codigo",
+   "oro": 79,
+   "distractores": [
+    161,
+    28,
+    88,
+    68
+   ],
+   "pos1": "El display me muestra E-590 porque detectó un cortocircuito en el circuito de la luz delantera.",
+   "pos3": "El display muestra E-590 debido a un cortocircuito en el circuito de la luz trasera.",
+   "pos5": "El display muestra E-590 debido a un cortocircuito en el cable delantero."
+  },
+  {
+   "id": "q038",
+   "tipo": "parafrasis",
+   "oro": 137,
+   "distractores": [
+    34,
+    162,
+    129,
+    54
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q039",
+   "tipo": "codigo",
+   "oro": 50,
+   "distractores": [
+    59,
+    143,
+    148,
+    46
+   ],
+   "pos1": "El local Faro abrió de miércoles a domingo de 11 a 19 horas.",
+   "pos3": "El local Faro abrió de miércoles a domingo de 11 a 19.",
+   "pos5": "El local Faro abrió de miércoles a domingo de 11 a 19."
+  },
+  {
+   "id": "q040",
+   "tipo": "parafrasis",
+   "oro": 82,
+   "distractores": [
+    15,
+    81,
+    153,
+    3
+   ],
+   "pos1": "Sí, es posible tomar prestada una bicicleta para unas vacaciones cortas.",
+   "pos3": "Sí, es posible tomar prestada una bicicleta para unas vacaciones cortas.",
+   "pos5": "Sí, es posible tomar prestada una bicicleta para unas vacaciones cortas."
+  },
+  {
+   "id": "q041",
+   "tipo": "parafrasis",
+   "oro": 94,
+   "distractores": [
+    22,
+    137,
+    134,
+    34
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q042",
+   "tipo": "parafrasis",
+   "oro": 123,
+   "distractores": [
+    15,
+    82,
+    101,
+    8
+   ],
+   "pos1": "Cambiar la bicicleta.",
+   "pos3": "Para ayudar a los chicos a comprar una bicicleta más grande, sugiero:\n\n1. **Comprar una bicicleta más grande**: Asegúrate de que la bicicleta sea adecuada para su edad y",
+   "pos5": "Para ayudar a los chicos a comprar una bicicleta más grande, sugiero:\n\n1. **Comprar una bicicleta más grande**: Asegúrate de que la bicicleta sea adecuada para su edad y"
+  },
+  {
+   "id": "q043",
+   "tipo": "parafrasis",
+   "oro": 21,
+   "distractores": [
+    91,
+    113,
+    11,
+    6
+   ],
+   "pos1": "Guardado de la batería.",
+   "pos3": "Guardado de la batería.",
+   "pos5": "Guardado de la batería."
+  },
+  {
+   "id": "q044",
+   "tipo": "codigo",
+   "oro": 77,
+   "distractores": [
+    17,
+    159,
+    138,
+    95
+   ],
+   "pos1": "El precio de la QX-648 es de 2210 dólares.",
+   "pos3": "El precio de la QX-648 es de 148 dólares.",
+   "pos5": "El precio de la QX-648 es 2210 dólares."
+  },
+  {
+   "id": "q045",
+   "tipo": "largo",
+   "oro": 12,
+   "distractores": [
+    82,
+    101,
+    26,
+    141
+   ],
+   "pos1": "La bicicleta se considera abandonada.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q046",
+   "tipo": "codigo",
+   "oro": 68,
+   "distractores": [
+    23,
+    44,
+    28,
+    79
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q047",
+   "tipo": "codigo",
+   "oro": 148,
+   "distractores": [
+    59,
+    5,
+    143,
+    153
+   ],
+   "pos1": "El local Mercado abrió de lunes a sábado de 9 a 13 horas.",
+   "pos3": "El local Mercado abrió de lunes a sábado de 9 a 13 horas.",
+   "pos5": "El local Mercado abrió de lunes a sábado de 9 a 13 horas."
+  },
+  {
+   "id": "q048",
+   "tipo": "parafrasis",
+   "oro": 47,
+   "distractores": [
+    15,
+    101,
+    96,
+    91
+   ],
+   "pos1": "Para subir tu bicicleta a un vuelo, primero necesitarás asegurarte de que estés seguro de que la bici está en buen estado. Luego, debes desinflar las cubiertas y",
+   "pos3": "Para subir tu bicicleta a un vuelo, primero necesitarás limpiarla, lubricar la cadena y inflar las cubiertas. Luego, asegúrate de dejarla en un lugar seco.",
+   "pos5": "Para subir tu bicicleta a un vuelo, primero necesitarás limpiarla, lubricar la cadena y inflar las cubiertas. Luego, asegúrate de dejarla en un lugar seco."
+  },
+  {
+   "id": "q049",
+   "tipo": "codigo",
+   "oro": 71,
+   "distractores": [
+    153,
+    143,
+    59,
+    2
+   ],
+   "pos1": "El local Universidad abrió de lunes a viernes de 8 a 18 horas.",
+   "pos3": "El local Universidad abrió de lunes a viernes de 8 a 18 horas.",
+   "pos5": "El local Universidad abrió de lunes a viernes de 8 a 18 horas."
+  },
+  {
+   "id": "q050",
+   "tipo": "codigo",
+   "oro": 73,
+   "distractores": [
+    155,
+    92,
+    126,
+    49
+   ],
+   "pos1": "Apague la bici y no usela hasta que un técnico revise el cableado.",
+   "pos3": "Revisa el conector y asegúrate de que esté bien encastrado y con los pines secos, luego reinicia la bicicleta.",
+   "pos5": "Revisa el cableado y reinicia la bicicleta."
+  },
+  {
+   "id": "q051",
+   "tipo": "parafrasis",
+   "oro": 65,
+   "distractores": [
+    137,
+    22,
+    66,
+    94
+   ],
+   "pos1": "No sé.",
+   "pos3": "Si pedimos productos sin stock, nos devolveremos la diferencia si el competidor vendelos más baratos.",
+   "pos5": "Si pedimos productos sin stock, podrías recibir un pedido sin cargo si el artículo no tiene stock disponible."
+  },
+  {
+   "id": "q052",
+   "tipo": "parafrasis",
+   "oro": 56,
+   "distractores": [
+    12,
+    82,
+    15,
+    8
+   ],
+   "pos1": "El empleador ofrece un precio por volumen, visita de mantenimiento y inspecciones de doce puntos.",
+   "pos3": "El trato incluye asegurar que todas las bicicletas sean entregadas en buen estado y que el costo sea ajustado según el tamaño del niño.",
+   "pos5": "El empleador ofrece una variedad de opciones para comprar bicicletas, incluyendo alquiler, guías de compra, y armado. Sin embargo, no menciona ningún tipo de trato específico para comprar bicic"
+  },
+  {
+   "id": "q053",
+   "tipo": "codigo",
+   "oro": 103,
+   "distractores": [
+    24,
+    77,
+    166,
+    106
+   ],
+   "pos1": "La QX-474 viene en los colores: grafito y azul petróleo.",
+   "pos3": "La QX-474 viene en colores: grafito y verde bosque.",
+   "pos5": "La QX-474 Carancho viene en colores: grafito y azul petróleo."
+  },
+  {
+   "id": "q054",
+   "tipo": "codigo",
+   "oro": 132,
+   "distractores": [
+    126,
+    161,
+    79,
+    88
+   ],
+   "pos1": "El display me muestra E-731 porque el sensor de velocidad se está recalentando.",
+   "pos3": "El display me muestra E-731 porque el sensor de velocidad se está recalentando.",
+   "pos5": "El display me muestra E-731 porque el sensor de velocidad se está recalentando."
+  },
+  {
+   "id": "q055",
+   "tipo": "parafrasis",
+   "oro": 124,
+   "distractores": [
+    8,
+    149,
+    11,
+    160
+   ],
+   "pos1": "Si el contexto no proporciona la respuesta, no sé.",
+   "pos3": "La pregunta se resuelve fácilmente utilizando el contexto proporcionado:\n\nEl contexto indica que \"las piezas de desgaste, como cubiertas, cadenas y pastillas, no están cubiertas\". Por lo tanto, deb",
+   "pos5": "La pieza que mueve la rueda de atrás necesita 2 años de cobertura para ser garantizada."
+  },
+  {
+   "id": "q056",
+   "tipo": "codigo",
+   "oro": 84,
+   "distractores": [
+    140,
+    97,
+    96,
+    159
+   ],
+   "pos1": "El repuesto SP-4437 es compatible con las bicis QX-192, QX-188 y QX-160.",
+   "pos3": "La bicicleta SP-4437 es compatible con la QX-192, la QX-188 y la QX-160.",
+   "pos5": "El repuesto SP-4437 es compatible con la QX-192, la QX-188 y la QX-160."
+  },
+  {
+   "id": "q057",
+   "tipo": "codigo",
+   "oro": 30,
+   "distractores": [
+    49,
+    92,
+    68,
+    126
+   ],
+   "pos1": "Apague la bici y no usela hasta que un técnico revise el cableado.",
+   "pos3": "Corre la rutina de calibración desde el menú de ajustes con la bici quieta.",
+   "pos5": "Revisa el cableado para encontrar el problema."
+  },
+  {
+   "id": "q058",
+   "tipo": "parafrasis",
+   "oro": 149,
+   "distractores": [
+    44,
+    6,
+    118,
+    132
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "Seguro."
+  },
+  {
+   "id": "q059",
+   "tipo": "codigo",
+   "oro": 9,
+   "distractores": [
+    155,
+    30,
+    161,
+    79
+   ],
+   "pos1": "El display me muestra E-857 porque el sensor de velocidad indicó un voltaje fuera de rango.",
+   "pos3": "El display muestra E-857 debido a un cortocircuito en el cable del sensor de velocidad.",
+   "pos5": "El display me muestra E-857 porque el sensor de velocidad informa un voltaje fuera de rango."
+  },
+  {
+   "id": "q060",
+   "tipo": "parafrasis",
+   "oro": 87,
+   "distractores": [
+    59,
+    34,
+    153,
+    70
+   ],
+   "pos1": "El paquete llegará en 3 a 5 días hábiles.",
+   "pos3": "El paquete llegará en 3 a 5 días hábiles.",
+   "pos5": "El tiempo de envío depende de la distancia entre la ubicación de Puerto y la de la ciudad donde te gustaría recibir tu paquete. Sin información específica sobre la distancia, no puedo proporcionarte una estimación precisa."
+  },
+  {
+   "id": "q061",
+   "tipo": "parafrasis",
+   "oro": 122,
+   "distractores": [
+    65,
+    71,
+    66,
+    94
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q062",
+   "tipo": "parafrasis",
+   "oro": 162,
+   "distractores": [
+    15,
+    82,
+    123,
+    26
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q063",
+   "tipo": "parafrasis",
+   "oro": 26,
+   "distractores": [
+    141,
+    82,
+    101,
+    8
+   ],
+   "pos1": "Si alguien se lleva mi bicicleta de la vereda, tendría que buscar un seguro contra robo o plan canje para cubrir el valor de reposición durante 3 años.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q064",
+   "tipo": "largo",
+   "oro": 6,
+   "distractores": [
+    15,
+    91,
+    12,
+    135
+   ],
+   "pos1": "El motor da la mayor autonomía y es ideal para trayectos planos.",
+   "pos3": "El motor del vehículo debe estar encendido para que funcione correctamente cuando se empiece a subir. Por lo tanto, si empujas la bicicleta en una subida a mano, el motor y la velocidad de la",
+   "pos5": "El motor del motor eléctrico de la bicicleta puede ayudarte a mover la bicicleta a través de la rampa, pero no a determinar la velocidad máxima posible. La velocidad máxima que puede alcanzar depende de"
+  },
+  {
+   "id": "q065",
+   "tipo": "parafrasis",
+   "oro": 102,
+   "distractores": [
+    22,
+    66,
+    94,
+    34
+   ],
+   "pos1": "No sé.",
+   "pos3": "Si el contexto indica que puedes devolver cualquier producto dentro de los 30 días de la entrega, entonces ganas recompensas por comprar seguido.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q066",
+   "tipo": "codigo",
+   "oro": 86,
+   "distractores": [
+    60,
+    131,
+    127,
+    48
+   ],
+   "pos1": "La QX-690 pesa 13,2 kg.",
+   "pos3": "La QX-690 Petrel pesa 1140 dólares.",
+   "pos5": "La QX-690 Petrel pesa 13,2 kg."
+  },
+  {
+   "id": "q067",
+   "tipo": "parafrasis",
+   "oro": 66,
+   "distractores": [
+    82,
+    26,
+    123,
+    141
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q068",
+   "tipo": "parafrasis",
+   "oro": 145,
+   "distractores": [
+    6,
+    148,
+    153,
+    81
+   ],
+   "pos1": "La pregunta se responde en la oración [4], donde se menciona que \"El depósito y el taller\" tienen \"actualiza una vez por año\". Esto significa que la plata de la registradora se actualiza cada año",
+   "pos3": "La pregunta se responde en la oración [5], donde se menciona que \"Los pedidos hechos antes de las 14 se embalan el mismo día\".",
+   "pos5": "La pregunta se responde en la oración [4], donde se menciona que \"Los pedidos hechos antes de las 14 se embalan el mismo día\"."
+  },
+  {
+   "id": "q069",
+   "tipo": "codigo",
+   "oro": 130,
+   "distractores": [
+    95,
+    36,
+    100,
+    16
+   ],
+   "pos1": "La QX-979 usa zapatas de freno de llanta.",
+   "pos3": "El modelo QX-979 Urraca utiliza pastillas de freno de disco orgánicas.",
+   "pos5": "El modelo QX-979 Urraca utiliza pastillas de freno de disco sinterizadas."
+  },
+  {
+   "id": "q070",
+   "tipo": "codigo",
+   "oro": 112,
+   "distractores": [
+    159,
+    82,
+    96,
+    99
+   ],
+   "pos1": "El repuesto SP-9021 es compatible con las bicis QX-192, QX-664 y QX-679.",
+   "pos3": "El repuesto SP-9021 es compatible con la QX-192, la QX-664 y la QX-679.",
+   "pos5": "El repuesto SP-9021 es compatible con la QX-192, la QX-664 y la QX-679."
+  },
+  {
+   "id": "q071",
+   "tipo": "parafrasis",
+   "oro": 54,
+   "distractores": [
+    19,
+    145,
+    67,
+    36
+   ],
+   "pos1": "No sé.",
+   "pos3": "Si el mensajero ha aplastado el paquete, debes hacer lo siguiente:\n\n1. Cierres la caja.\n2. Anota el total en la planilla diaria.\n3. Avisa a los emple",
+   "pos5": "Desuscriba al correo promocional."
+  },
+  {
+   "id": "q072",
+   "tipo": "parafrasis",
+   "oro": 113,
+   "distractores": [
+    91,
+    21,
+    4,
+    23
+   ],
+   "pos1": "Guarda las baterías bajo techo, entre 10 y 25 grados, con alrededor de 60 por ciento de carga si no las vas a usar por semanas.",
+   "pos3": "Guarda la batería bajo techo, entre 10 y 25 grados, con alrededor de 60 por ciento de carga si no las vas a usar por semanas.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q073",
+   "tipo": "parafrasis",
+   "oro": 78,
+   "distractores": [
+    82,
+    15,
+    81,
+    141
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q074",
+   "tipo": "codigo",
+   "oro": 106,
+   "distractores": [
+    159,
+    96,
+    82,
+    45
+   ],
+   "pos1": "El repuesto SP-9300 es compatible con la QX-690, la QX-326 y la QX-138.",
+   "pos3": "El repuesto SP-9300 es compatible con la QX-690, la QX-326 y la QX-138.",
+   "pos5": "El repuesto SP-9300 es compatible con la QX-690, la QX-326 y la QX-138."
+  },
+  {
+   "id": "q075",
+   "tipo": "parafrasis",
+   "oro": 43,
+   "distractores": [
+    15,
+    149,
+    123,
+    82
+   ],
+   "pos1": "Si la estructura de tu bicicleta se rajó a los dos años, podrías considerar comprar una nueva.",
+   "pos3": "Si la estructura de tu bicicleta se rajó a los dos años, podrías considerar comprar una nueva.",
+   "pos5": "Si la estructura de tu bicicleta se rajó a los dos años, podrías considerar comprar una nueva."
+  },
+  {
+   "id": "q076",
+   "tipo": "parafrasis",
+   "oro": 156,
+   "distractores": [
+    19,
+    62,
+    70,
+    74
+   ],
+   "pos1": "Borra tu cuenta en cualquier momento desde la página de perfil.",
+   "pos3": "Desuscribirse al pie de cualquier correo newsletter.",
+   "pos5": "Desuscribirse al pie de cualquier correo newsletter."
+  },
+  {
+   "id": "q077",
+   "tipo": "codigo",
+   "oro": 110,
+   "distractores": [
+    161,
+    44,
+    30,
+    79
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q078",
+   "tipo": "parafrasis",
+   "oro": 157,
+   "distractores": [
+    15,
+    98,
+    82,
+    76
+   ],
+   "pos1": "La bicicleta debe ser ajustada para tus medidas.",
+   "pos3": "La primera bici es adecuada para ti.",
+   "pos5": "La primera bici es adecuada para ti."
+  },
+  {
+   "id": "q079",
+   "tipo": "codigo",
+   "oro": 99,
+   "distractores": [
+    95,
+    36,
+    119,
+    100
+   ],
+   "pos1": "La QX-946 utiliza zapatas de freno de llanta.",
+   "pos3": "La QX-946 utiliza las torcas de freno de llanta.",
+   "pos5": "El modelo QX-946 Torcaza utiliza frenos de disco mecánicos."
+  },
+  {
+   "id": "q080",
+   "tipo": "codigo",
+   "oro": 140,
+   "distractores": [
+    131,
+    48,
+    107,
+    150
+   ],
+   "pos1": "La QX-431 pesa 13,6 kg.",
+   "pos3": "La QX-431 Pesa 3240 dólares.",
+   "pos5": "La QX-431 Hornero pesa 3240 dólares."
+  },
+  {
+   "id": "q081",
+   "tipo": "parafrasis",
+   "oro": 11,
+   "distractores": [
+    15,
+    82,
+    101,
+    91
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q082",
+   "tipo": "parafrasis",
+   "oro": 53,
+   "distractores": [
+    118,
+    56,
+    122,
+    75
+   ],
+   "pos1": "Los trabajadores reciben dos remeras y un delantal por año, y deben usar anteojos de seguridad al trabajar con aire comprimido o al cortar cables.",
+   "pos3": "La empresa les da dos remeras y un delantal al taller.",
+   "pos5": "La empresa les da dos remeras y un delantal al taller."
+  },
+  {
+   "id": "q083",
+   "tipo": "codigo",
+   "oro": 24,
+   "distractores": [
+    107,
+    48,
+    150,
+    119
+   ],
+   "pos1": "La carga máxima de la QX-534 Perdiz es de 180 kg.",
+   "pos3": "La carga máxima de la QX-534 Perdiz es de 180 kg.",
+   "pos5": "La carga máxima de la QX-534 Perdiz es de 180 kg."
+  },
+  {
+   "id": "q084",
+   "tipo": "codigo",
+   "oro": 35,
+   "distractores": [
+    131,
+    48,
+    83,
+    51
+   ],
+   "pos1": "La QX-226 pesa 20,7 kg.",
+   "pos3": "La QX-226 pesa 21,5 kg.",
+   "pos5": "La QX-226 pesa 20,7 kg."
+  },
+  {
+   "id": "q085",
+   "tipo": "parafrasis",
+   "oro": 141,
+   "distractores": [
+    82,
+    26,
+    12,
+    117
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q086",
+   "tipo": "parafrasis",
+   "oro": 75,
+   "distractores": [
+    11,
+    149,
+    91,
+    26
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q087",
+   "tipo": "parafrasis",
+   "oro": 1,
+   "distractores": [
+    113,
+    4,
+    21,
+    91
+   ],
+   "pos1": "La pila eléctrica dura mucho menos que antes porque sus baterías están siendo recargadas más frecuentemente debido a los cambios en la carga.",
+   "pos3": "La batería de mi pila eléctrica ha estado recogiendo calor durante meses, lo que podría causar problemas. Por favor, revisa los consejos de seguridad y cuidado de la batería para asegur",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q088",
+   "tipo": "parafrasis",
+   "oro": 70,
+   "distractores": [
+    148,
+    134,
+    137,
+    66
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q089",
+   "tipo": "codigo",
+   "oro": 23,
+   "distractores": [
+    30,
+    44,
+    73,
+    90
+   ],
+   "pos1": "No sé.",
+   "pos3": "El error E-767 requiere un diagnóstico y reparación para poder resolverlo como se indica.",
+   "pos5": "Apague la bici de inmediato y no usela hasta que un técnico revise el cableado."
+  },
+  {
+   "id": "q090",
+   "tipo": "codigo",
+   "oro": 57,
+   "distractores": [
+    126,
+    88,
+    4,
+    42
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q091",
+   "tipo": "parafrasis",
+   "oro": 34,
+   "distractores": [
+    22,
+    129,
+    141,
+    26
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q092",
+   "tipo": "parafrasis",
+   "oro": 91,
+   "distractores": [
+    81,
+    144,
+    82,
+    158
+   ],
+   "pos1": "Usa un portabicis de techo o de enganche apto para el peso de la bici.",
+   "pos3": "La bicicleta debe llevar una bolsita aparte dentro de la caja de doble pared, junto con su protector plástico en el cambio trasero.",
+   "pos5": "La bicicleta debe llevar una bolsita aparte dentro de la caja de doble pared, junto con su protector plástico en el cambio trasero."
+  },
+  {
+   "id": "q093",
+   "tipo": "parafrasis",
+   "oro": 160,
+   "distractores": [
+    19,
+    149,
+    6,
+    44
+   ],
+   "pos1": "La respuesta sería:\n\nDesgaste de pastillas.",
+   "pos3": "Desgaste de pastillas",
+   "pos5": "Desgaste de pastillas"
+  },
+  {
+   "id": "q094",
+   "tipo": "parafrasis",
+   "oro": 134,
+   "distractores": [
+    164,
+    141,
+    66,
+    116
+   ],
+   "pos1": "No sé.",
+   "pos3": "No sé.",
+   "pos5": "No sé."
+  },
+  {
+   "id": "q095",
+   "tipo": "codigo",
+   "oro": 45,
+   "distractores": [
+    159,
+    104,
+    95,
+    82
+   ],
+   "pos1": "El repuesto SP-8613 es compatible con la QX-528, la QX-766 y la QX-940.",
+   "pos3": "El repuesto SP-8613 es compatible con la QX-528, la QX-766 y la QX-940.",
+   "pos5": "El repuesto SP-8613 es compatible con las bicis QX-528, QX-766 y QX-940."
+  },
+  {
+   "id": "q096",
+   "tipo": "codigo",
+   "oro": 33,
+   "distractores": [
+    159,
+    77,
+    104,
+    140
+   ],
+   "pos1": "El repuesto SP-2222 es compatible con la QX-226, la QX-946 y la QX-506.",
+   "pos3": "El repuesto SP-2222 es compatible con la QX-226, la QX-946 y la QX-506.",
+   "pos5": "El repuesto SP-2222 es compatible con la QX-226, la QX-946 y la QX-506."
+  },
+  {
+   "id": "q097",
+   "tipo": "codigo",
+   "oro": 40,
+   "distractores": [
+    159,
+    96,
+    82,
+    121
+   ],
+   "pos1": "El repuesto SP-2630 es compatible con las bicis QX-474, QX-226 y QX-534.",
+   "pos3": "El repuesto SP-2630 es compatible con la QX-474, la QX-226 y la QX-534.",
+   "pos5": "El repuesto SP-2630 es compatible con la QX-474, la QX-226 y la QX-534."
+  },
+  {
+   "id": "q098",
+   "tipo": "parafrasis",
+   "oro": 111,
+   "distractores": [
+    47,
+    91,
+    113,
+    15
+   ],
+   "pos1": "La pregunta requiere responder utilizando el contexto proporcionado:\n\nEl contexto indica que para transportar una bici, se debe utilizar un portabicis de techo o de enganche apto para el peso de la bici. Por lo",
+   "pos3": "La pregunta requiere responder utilizando el contexto proporcionado:\n\nEl contexto indica que debes \"guardar el aire\" en las ruedas. Esto significa que debes desinflá las cubiertas de las ruedas antes",
+   "pos5": "Para la bici, usá el rango de presión impreso en el flanco de la cubierta. Las de ruta suelen llevar de 80 a 100 psi y las de montaña de"
+  },
+  {
+   "id": "q099",
+   "tipo": "parafrasis",
+   "oro": 128,
+   "distractores": [
+    141,
+    124,
+    70,
+    65
+   ],
+   "pos1": "El cliente se hace cargo de lo que cobran en la frontera.",
+   "pos3": "El cliente se hace cargo de lo que se retira en local.",
+   "pos5": "La frontera se hace cargo de lo que cobran en la frontera."
+  },
+  {
+   "id": "q100",
+   "tipo": "codigo",
+   "oro": 69,
+   "distractores": [
+    64,
+    85,
+    68,
+    126
+   ],
+   "pos1": "Si el error E-394 aparece cuando el display muestra el error, debes:\n\n1. Verificar que la batería esté completamente cargada.\n2. Reiniciar la bici si el código cambia después",
+   "pos3": "Revisa el cableado y reinicie la bicicleta.",
+   "pos5": "Revisa el conector y asegúrate de que esté bien encastrado y con los pines secos. Reinicia la bicicleta."
+  }
+ ]
+}

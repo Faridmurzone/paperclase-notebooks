@@ -1,0 +1,3036 @@
+{
+ "firma": "99fbdff38583",
+ "modelo": "Qwen/Qwen2.5-0.5B-Instruct",
+ "preguntas": [
+  {
+   "id": "q000",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     60
+    ],
+    "respuesta": "La carga máxima de la QX-679 Cotorra es de 120 kg."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La carga máxima de la QX-679 es de 10 kg."
+   },
+   "bi": {
+    "docs": [
+     109,
+     36,
+     119
+    ],
+    "respuesta": "La carga máxima de la QX-679 es de 11 velocidades."
+   },
+   "rerank": {
+    "docs": [
+     116,
+     17,
+     95
+    ],
+    "respuesta": "La carga máxima de la QX-679 es de 5 dólares."
+   }
+  },
+  {
+   "id": "q001",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     0
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La pantalla que indica E-714 es de alta calidad y no presenta problemas técnicos significativos."
+   },
+   "bi": {
+    "docs": [
+     126,
+     14,
+     44
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     0,
+     132,
+     126
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q002",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     96
+    ],
+    "respuesta": "La QX-745 Picaflor utiliza frenos de disco mecánicos."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-745 utiliza frenos rotatorios para manejar su vehículo."
+   },
+   "bi": {
+    "docs": [
+     95,
+     36,
+     100
+    ],
+    "respuesta": "El freno de la QX-745 utiliza los cables de freno."
+   },
+   "rerank": {
+    "docs": [
+     96,
+     10,
+     76
+    ],
+    "respuesta": "La QX-745 Picaflor utiliza frenos de disco mecánicos."
+   }
+  },
+  {
+   "id": "q003",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     22
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Encontrando el mismo valor en otros negocios una semana después puede ser un buen indicador de oportunidades para crecimiento y expansión."
+   },
+   "bi": {
+    "docs": [
+     22,
+     34,
+     137
+    ],
+    "respuesta": "Si un competidor vendió el artículo más barato dentro de los 14 días, puedes devolverla si es inferior a su precio original."
+   },
+   "rerank": {
+    "docs": [
+     22,
+     34,
+     81
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q004",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     125
+    ],
+    "respuesta": "El repuesto SP-5401 es compatible con las bicis QX-326, QX-619 y QX-188."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El repuesto SP-5401 se puede utilizar con bicis de marca similar o diferente, ya que su diseño y características son adaptados para este tipo específico de bicicleta."
+   },
+   "bi": {
+    "docs": [
+     159,
+     97,
+     45
+    ],
+    "respuesta": "El repuesto SP-5401 es compatible con la QX-528, la QX-766 y la QX-940."
+   },
+   "rerank": {
+    "docs": [
+     10,
+     159,
+     45
+    ],
+    "respuesta": "El repuesto SP-5401 es compatible con las bicis QX-690, QX-745 y QX-679."
+   }
+  },
+  {
+   "id": "q005",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     108
+    ],
+    "respuesta": "Si el paquete va a mi casa anterior, me recomendaría que cambies la dirección de entrega para que pueda ser entregado al hogar correcto."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Mis disculpas por cualquier confusión. No puedo ayudar con eso."
+   },
+   "bi": {
+    "docs": [
+     54,
+     150,
+     58
+    ],
+    "respuesta": "Si el paquete llega dañado, asegúrate de tomar fotos antes de abrirla y avisar al equipo de reparaciones dentro de las 48 horas para recibir un reemplazo gratuito."
+   },
+   "rerank": {
+    "docs": [
+     54,
+     108,
+     149
+    ],
+    "respuesta": "Si el paquete llega dañado, asegúrate de tomar fotos antes de abrirla y avisar al equipo de envío dentro de las 48 horas para recibir un reemplazo gratuito."
+   }
+  },
+  {
+   "id": "q006",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     129
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No hay ninguna rebaja en un nuevo marco si se ha doblado anteriormente."
+   },
+   "bi": {
+    "docs": [
+     149,
+     129,
+     160
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     129,
+     160,
+     149
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q007",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     155
+    ],
+    "respuesta": "El display me muestra E-885, indicando un error."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El número 885 se refiere al modelo de pantalla de un dispositivo específico."
+   },
+   "bi": {
+    "docs": [
+     155,
+     73,
+     30
+    ],
+    "respuesta": "El display me muestra E-885 porque el botón de asistencia para caminar no está enviando señales."
+   },
+   "rerank": {
+    "docs": [
+     155,
+     14,
+     23
+    ],
+    "respuesta": "El display me muestra E-885 porque el botón de asistencia para caminar no envía ninguna señal."
+   }
+  },
+  {
+   "id": "q008",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     62
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Sí, puedes frenar la orden si aún no la ha despachado."
+   },
+   "bi": {
+    "docs": [
+     62,
+     19,
+     137
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     62,
+     55,
+     136
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q009",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     101
+    ],
+    "respuesta": "Limpia, lubrica y deja secar la cadena antes de guardarla."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "En la temporada de frío, es importante mantener tu bicicleta limpia y segura para evitar daños."
+   },
+   "bi": {
+    "docs": [
+     101,
+     82,
+     135
+    ],
+    "respuesta": "Guarda la bici antes del invierno, limpia y lubrica la cadena, infla las cubiertas y dejala en un lugar seco."
+   },
+   "rerank": {
+    "docs": [
+     101,
+     135,
+     11
+    ],
+    "respuesta": "Guarda la bici antes del invierno, limpia y lubrica la cadena, y dejala en un lugar seco."
+   }
+  },
+  {
+   "id": "q010",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     31
+    ],
+    "respuesta": "El precio de la QX-150 Pato es de 1410 dólares."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El precio exacto de la QX-150 no está disponible en la web oficial de Alibaba Cloud debido a su privacidad y seguridad. Sin embargo, puedo proporcionar información general sobre este producto:\n\nLa QX-15"
+   },
+   "bi": {
+    "docs": [
+     31,
+     117,
+     131
+    ],
+    "respuesta": "El precio de la QX-150 es de 1410 dólares."
+   },
+   "rerank": {
+    "docs": [
+     31,
+     154,
+     117
+    ],
+    "respuesta": "El precio de la QX-150 Pato es de 1410 dólares."
+   }
+  },
+  {
+   "id": "q011",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     100
+    ],
+    "respuesta": "El repuesto SP-8903 es compatible con las bicis QX-979, QX-699 y QX-528."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El repuesto SP-8903 está compatible con bicis de marca SP."
+   },
+   "bi": {
+    "docs": [
+     159,
+     82,
+     45
+    ],
+    "respuesta": "El repuesto SP-8903 es compatible con las bicis QX-528, QX-766 y QX-940."
+   },
+   "rerank": {
+    "docs": [
+     100,
+     45,
+     95
+    ],
+    "respuesta": "El repuesto SP-8903 es compatible con las bicis QX-979, QX-699 y QX-528."
+   }
+  },
+  {
+   "id": "q012",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     13
+    ],
+    "respuesta": "El modelo QX-528 Albatros viene en los colores blanco y grafito."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-528 es un modelo de teléfono inteligente que se caracteriza por su color blanco."
+   },
+   "bi": {
+    "docs": [
+     166,
+     77,
+     106
+    ],
+    "respuesta": "El modelo QX-528 viene en los colores grafito y verde bosque."
+   },
+   "rerank": {
+    "docs": [
+     24,
+     121,
+     97
+    ],
+    "respuesta": "La QX-528 viene en colores de grafito y naranja."
+   }
+  },
+  {
+   "id": "q013",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     92
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La pantalla que dice \"E-809\" es de alta calidad y no presenta ningún problema."
+   },
+   "bi": {
+    "docs": [
+     73,
+     92,
+     155
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     92,
+     14,
+     110
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q014",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     44
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para resolver el error E-765, primero necesitas identificar cuál es el problema exacto y luego seguir las instrucciones específicas proporcionadas por la empresa o servicio de soporte técnico."
+   },
+   "bi": {
+    "docs": [
+     30,
+     44,
+     68
+    ],
+    "respuesta": "Apague la bici de inmediato y no usela hasta que un técnico revise el cableado."
+   },
+   "rerank": {
+    "docs": [
+     44,
+     23,
+     126
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q015",
+   "tipo": "largo",
+   "oro": {
+    "docs": [
+     153
+    ],
+    "respuesta": "Los empleados que van pedaleando al trabajo reciben un adicional mensual de 20 dólares para mantenimiento, que se paga con el sueldo."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No, los empleados que van pedaleando al trabajo no reciben dinero para mantener su rodado. Esto se debe a factores como el salario mínimo y las leyes laborales específicas."
+   },
+   "bi": {
+    "docs": [
+     56,
+     82,
+     153
+    ],
+    "respuesta": "Los empleados que van pedaleando al trabajo reciben un adicional mensual de 20 dólares para mantenimiento, que se paga con el sueldo."
+   },
+   "rerank": {
+    "docs": [
+     117,
+     104,
+     153
+    ],
+    "respuesta": "Los empleados que van pedaleando al trabajo reciben un adicional mensual de 20 dólares para mantenimiento, que se paga con el sueldo."
+   }
+  },
+  {
+   "id": "q016",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     19
+    ],
+    "respuesta": "Si el contexto es que los mensajes de marketing son demasiado frecuentes y te resultan inútiles, puedes hacer uso del botón \"Desuscribirse\" para eliminar tu cuenta de correo electrónico de los mensajes promocionales"
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para parar los mensajes de marketing demasiado frecuentes, puedes considerar configurar un filtro o bloqueo específico para estos mensajes."
+   },
+   "bi": {
+    "docs": [
+     19,
+     148,
+     136
+    ],
+    "respuesta": "Desuscriba primero antes de recibir nuevos mensajes de marketing."
+   },
+   "rerank": {
+    "docs": [
+     19,
+     136,
+     74
+    ],
+    "respuesta": "Para parar de recibir mensajes de marketing, haz clic en \"Desuscribirse\" en el menú superior de tu newsletter."
+   }
+  },
+  {
+   "id": "q017",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     142
+    ],
+    "respuesta": "Me gusta pagar con tarjetas de crédito y débito, transferencias bancarias y billeteras virtuales. El efectivo se acepta solo en los locales."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para abonar tu orden, puedes utilizar diferentes métodos dependiendo de tu preferencia y necesidades específicas. Por ejemplo, si estás buscando un pago por envío, podrías elegir el método de pago por correo"
+   },
+   "bi": {
+    "docs": [
+     27,
+     70,
+     108
+    ],
+    "respuesta": "Retiro en local, Cambio de domicilio, Cambios de turno"
+   },
+   "rerank": {
+    "docs": [
+     27,
+     108,
+     55
+    ],
+    "respuesta": "El personal puede intercambiar turnos con un compañero si ambos están de acuerdo y el encargado lo aprueba con al menos 3 días de anticipación. Para cambiar de domicilio, escribe a soporte con el"
+   }
+  },
+  {
+   "id": "q018",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     38
+    ],
+    "respuesta": "La carga máxima de la QX-159 Lechuza es de 100 kg."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-159 tiene una carga máxima de 200 kg."
+   },
+   "bi": {
+    "docs": [
+     139,
+     131,
+     119
+    ],
+    "respuesta": "La carga máxima de la QX-159 es de 120 kg."
+   },
+   "rerank": {
+    "docs": [
+     117,
+     154,
+     83
+    ],
+    "respuesta": "La carga máxima de la QX-159 es de 100 kg."
+   }
+  },
+  {
+   "id": "q019",
+   "tipo": "largo",
+   "oro": {
+    "docs": [
+     15
+    ],
+    "respuesta": "El peso máximo que debería pesar una bicicleta para un niño de 2 años es 40% del peso del niño."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La bicicleta debería pesar al menos 1 kilogramo para ser considerada más alta que un pequeño ciclista."
+   },
+   "bi": {
+    "docs": [
+     15,
+     3,
+     158
+    ],
+    "respuesta": "La bicicleta debe pesar menos del 40% del peso del niño para que pueda manejarla y levantársela."
+   },
+   "rerank": {
+    "docs": [
+     60,
+     48,
+     51
+    ],
+    "respuesta": "La QX-319 Garza, con un peso de 10,0 kg, es el modelo más bajo entre los tres mencionados."
+   }
+  },
+  {
+   "id": "q020",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     74
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No, no compartimos tu información personal con otras empresas."
+   },
+   "bi": {
+    "docs": [
+     56,
+     70,
+     74
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     74,
+     27,
+     142
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q021",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     55
+    ],
+    "respuesta": "El encargado del local se ocupa de un problema de un cliente que sigue sin solución después de un par de días."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Un asistente de atención al cliente se ocupa de problemas de clientes que no resuelvense después de un período de tiempo."
+   },
+   "bi": {
+    "docs": [
+     55,
+     27,
+     34
+    ],
+    "respuesta": "El encargado del local se ocupa de un problema de un cliente que sigue sin solución después de un par de días."
+   },
+   "rerank": {
+    "docs": [
+     55,
+     27,
+     145
+    ],
+    "respuesta": "El encargado del local se ocupa de un problema de un cliente que sigue sin solución después de un par de días."
+   }
+  },
+  {
+   "id": "q022",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     146
+    ],
+    "respuesta": "El precio de la QX-174 Chingolo es de 490 dólares."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El precio exacto de la QX-174 no está disponible en la web oficial de Alibaba Cloud. Sin embargo, puedo proporcionar información general sobre este producto:\n\nLa QX-174 es un modelo de teléfono intelig"
+   },
+   "bi": {
+    "docs": [
+     107,
+     146,
+     166
+    ],
+    "respuesta": "El precio de la QX-174 es de 490 dólares."
+   },
+   "rerank": {
+    "docs": [
+     146,
+     107,
+     139
+    ],
+    "respuesta": "El precio de la QX-174 Chingolo es de 490 dólares."
+   }
+  },
+  {
+   "id": "q023",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     158
+    ],
+    "respuesta": "La QX-699 Cormorán pesa 9,5 kg."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-699 pesa aproximadamente 120 kilogramos."
+   },
+   "bi": {
+    "docs": [
+     60,
+     131,
+     127
+    ],
+    "respuesta": "La QX-699 pesa 18,3 kg."
+   },
+   "rerank": {
+    "docs": [
+     158,
+     60,
+     72
+    ],
+    "respuesta": "La QX-699 pesa 9,5 kg."
+   }
+  },
+  {
+   "id": "q024",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     118
+    ],
+    "respuesta": "Los mecánicos deben usar anteojos de seguridad para trabajar con compresores y mantener el piso limpio."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Los mecánicos necesitan equipos de protección para el compresor debido a su contacto con gases y calor."
+   },
+   "bi": {
+    "docs": [
+     118,
+     149,
+     91
+    ],
+    "respuesta": "Los mecánicos deben usar anteojos de seguridad al trabajar con aire comprimido o cortar cables y mantener el piso libre de aceite."
+   },
+   "rerank": {
+    "docs": [
+     118,
+     113,
+     75
+    ],
+    "respuesta": "Los mecánicos deben usar anteojos de seguridad para trabajar con compresores y mantener el piso limpio."
+   }
+  },
+  {
+   "id": "q025",
+   "tipo": "largo",
+   "oro": {
+    "docs": [
+     81
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La pila eléctrica grande requiere un transporte seguro y cuidadoso para evitar daños. Para marcar el embalaje de esta carga, es recomendable utilizar etiquetas específicas que identifiquen la cantidad y"
+   },
+   "bi": {
+    "docs": [
+     91,
+     113,
+     47
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     160,
+     113,
+     111
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q026",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     164
+    ],
+    "respuesta": "El repuesto SP-8640 es compatible con la QX-328, la QX-699 y la QX-192."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El repuesto SP-8640 es compatible con bicis de marca SP."
+   },
+   "bi": {
+    "docs": [
+     159,
+     45,
+     104
+    ],
+    "respuesta": "El repuesto SP-8640 es compatible con la QX-163, la QX-226 y la QX-664."
+   },
+   "rerank": {
+    "docs": [
+     100,
+     159,
+     95
+    ],
+    "respuesta": "El repuesto SP-8640 es compatible con las bicis QX-163, QX-226, y QX-664."
+   }
+  },
+  {
+   "id": "q027",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     135
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No, no puedo usar una hidrolavadora para limpiar mi bicicleta debido a su diseño y funcionamiento específicos."
+   },
+   "bi": {
+    "docs": [
+     135,
+     101,
+     91
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     135,
+     101,
+     82
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q028",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     88
+    ],
+    "respuesta": "El display me muestra E-340, que es un error común en sistemas de control de vehículos."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El número de pantalla (E-340) indica que el dispositivo está configurado para mostrar información en un tamaño de 34 pulgadas."
+   },
+   "bi": {
+    "docs": [
+     88,
+     85,
+     64
+    ],
+    "respuesta": "El display me muestra E-340, lo que indica un error en el circuito de la luz delantera."
+   },
+   "rerank": {
+    "docs": [
+     88,
+     52,
+     61
+    ],
+    "respuesta": "El display me muestra E-340, lo que indica un error en el circuito de la luz delantera."
+   }
+  },
+  {
+   "id": "q029",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     27
+    ],
+    "respuesta": "El personal puede intercambiar turnos con un compañero si ambos están de acuerdo y el encargado lo aprueba con al menos 3 días de anticipación."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "En el trabajo, es importante cambiar el horario de trabajo para mantener un equilibrio entre trabajo y vida personal."
+   },
+   "bi": {
+    "docs": [
+     27,
+     153,
+     157
+    ],
+    "respuesta": "El encargado me permitió cambiar mi horario de trabajo con mi compañero si ambos estamos de acuerdo y el encargado me ha autorizado con al menos 3 días de anticipación."
+   },
+   "rerank": {
+    "docs": [
+     27,
+     157,
+     153
+    ],
+    "respuesta": "El personal puede intercambiar turnos con un compañero si ambos están de acuerdo y el encargado lo aprueba con al menos 3 días de anticipación."
+   }
+  },
+  {
+   "id": "q030",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     63
+    ],
+    "respuesta": "El repuesto SP-1204 es compatible con las bicis QX-506, QX-544 y QX-160."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El repuesto SP-1204 se puede utilizar con bicis de marca similar o más modernas."
+   },
+   "bi": {
+    "docs": [
+     159,
+     96,
+     97
+    ],
+    "respuesta": "El repuesto SP-1204 es compatible con la QX-163, QX-226 y QX-664."
+   },
+   "rerank": {
+    "docs": [
+     63,
+     159,
+     45
+    ],
+    "respuesta": "El repuesto SP-1204 es compatible con las bicis QX-506, QX-544 y QX-160."
+   }
+  },
+  {
+   "id": "q031",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     8
+    ],
+    "respuesta": "La bicicleta se monta en 90% de las bicis enviadas."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La tarea de montar la bicicleta es un trabajo diario que requiere habilidades físicas y técnicas para asegurar su equilibrio y funcionamiento correctamente."
+   },
+   "bi": {
+    "docs": [
+     153,
+     15,
+     12
+    ],
+    "respuesta": "El manual de servicio del taller dice que \"Nuestro programa de cambio de talle permite pasar al siguiente a medida que el chico crece\". Esto significa que cuando llega una nueva bicicleta, el taller cambia el"
+   },
+   "rerank": {
+    "docs": [
+     8,
+     12,
+     153
+    ],
+    "respuesta": "La pregunta dice \"cuánto trabajo da montar la bicicleta cuando llega\". Sin información adicional sobre el tiempo exacto que se necesita para montar una bicicleta, no puedo responder con certeza si es"
+   }
+  },
+  {
+   "id": "q032",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     2
+    ],
+    "respuesta": "El local Molino abre de martes a domingo de 9 a 18 horas."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El local Molino se ocupa de las actividades de molino y maquinaria agrícola durante los días lunes a viernes desde las 8:00 am hasta las 5:00 pm."
+   },
+   "bi": {
+    "docs": [
+     2,
+     59,
+     5
+    ],
+    "respuesta": "El local Molino abre de martes a domingo de 9 a 18 horas."
+   },
+   "rerank": {
+    "docs": [
+     2,
+     55,
+     143
+    ],
+    "respuesta": "El local Molino abre de martes a domingo de 9 a 18 horas."
+   }
+  },
+  {
+   "id": "q033",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     114
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Sí, probablemente debas considerar realizar una revisión inicial antes de comprar para asegurarte de que el producto o servicio es del mismo nivel y calidad que lo que estás comprando."
+   },
+   "bi": {
+    "docs": [
+     129,
+     66,
+     141
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     114,
+     34,
+     137
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q034",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     136
+    ],
+    "respuesta": "Seguimiento del pedido. Enlace de seguimiento actualizado cada poco tiempo."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Mis correos electrónicos están siendo procesados y enviados hacia tu dirección actual."
+   },
+   "bi": {
+    "docs": [
+     150,
+     45,
+     7
+    ],
+    "respuesta": "El repuesto SP-4452 está siendo repuesto cada dos semanas."
+   },
+   "rerank": {
+    "docs": [
+     145,
+     134,
+     141
+    ],
+    "respuesta": "En la caja fuerte."
+   }
+  },
+  {
+   "id": "q035",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     39
+    ],
+    "respuesta": "El display me muestra E-491, lo que indica que hay un problema con el voltaje de la batería. Necesito cargar completamente la batería antes de poder usarla. Si el problema es solucion"
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El número 491 se refiere al modelo de pantalla de un dispositivo específico."
+   },
+   "bi": {
+    "docs": [
+     79,
+     39,
+     88
+    ],
+    "respuesta": "El display muestra E-491 debido a un problema con el paquete de batería."
+   },
+   "rerank": {
+    "docs": [
+     39,
+     14,
+     9
+    ],
+    "respuesta": "El display me muestra E-491 porque el voltaje está fuera de rango."
+   }
+  },
+  {
+   "id": "q036",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     51
+    ],
+    "respuesta": "El modelo QX-319 Garza viene en arena y rojo ladrillo."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-319 es un modelo de teléfono inteligente que se caracteriza por su color blanco."
+   },
+   "bi": {
+    "docs": [
+     106,
+     166,
+     77
+    ],
+    "respuesta": "La QX-319 viene en los colores grafito y verde bosque."
+   },
+   "rerank": {
+    "docs": [
+     89,
+     133,
+     140
+    ],
+    "respuesta": "La QX-319 viene en colores blanco y verde bosque."
+   }
+  },
+  {
+   "id": "q037",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     79
+    ],
+    "respuesta": "El display muestra E-590 debido a un cortocircuito."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El número E-590 se refiere al tamaño de un dispositivo de pantalla."
+   },
+   "bi": {
+    "docs": [
+     79,
+     161,
+     28
+    ],
+    "respuesta": "El display muestra E-590 porque detectó un cortocircuito en el circuito de la luz delantera."
+   },
+   "rerank": {
+    "docs": [
+     79,
+     28,
+     68
+    ],
+    "respuesta": "El display muestra E-590 porque detectó un cortocircuito en el cable trasero."
+   }
+  },
+  {
+   "id": "q038",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     137
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No puedo asistir con eso."
+   },
+   "bi": {
+    "docs": [
+     34,
+     162,
+     137
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     162,
+     34,
+     54
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q039",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     50
+    ],
+    "respuesta": "El local Faro abre de miércoles a domingo de 11 a 19 horas."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El Faro ofrece un horario de servicio de 7:00 am al 10:00 pm."
+   },
+   "bi": {
+    "docs": [
+     50,
+     59,
+     143
+    ],
+    "respuesta": "El local Faro abrió de miércoles a domingo de 11 a 19 horas."
+   },
+   "rerank": {
+    "docs": [
+     50,
+     46,
+     143
+    ],
+    "respuesta": "El local Faro abrió de miércoles a domingo de 11 a 19."
+   }
+  },
+  {
+   "id": "q040",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     82
+    ],
+    "respuesta": "Sí, es posible tomar prestada una bicicleta para unas vacaciones cortas."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Sí, es posible tomar prestada una bicicleta para unas vacaciones cortas."
+   },
+   "bi": {
+    "docs": [
+     82,
+     15,
+     81
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     141,
+     81,
+     153
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q041",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     94
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Sí, puedes comprarle un vale de obsequio a tu amigo con vencimiento."
+   },
+   "bi": {
+    "docs": [
+     94,
+     22,
+     137
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     94,
+     34,
+     102
+    ],
+    "respuesta": "Sí, puedes comprarle un vale de obsequio a un amigo con vencimiento."
+   }
+  },
+  {
+   "id": "q042",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     123
+    ],
+    "respuesta": "Si la bicicleta ya está en un estado de \"chica\", las opciones son:\n\n- Usarla como un vehículo más pequeño para explorar.\n- Buscar una bicicleta más grande que pueda adaptarse a su tamaño"
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Los chicos pueden buscar nuevas formas de disfrutar la bicicleta o encontrar otros medios para mantenerse activos y divertidos."
+   },
+   "bi": {
+    "docs": [
+     15,
+     123,
+     82
+    ],
+    "respuesta": "Para ayudar a los chicos a comprar una bicicleta más grande, sugiero:\n\n1. **Cambiar el talle**: Comprueba si hay suficientes espacio para que cada niño tenga su propia bicicleta."
+   },
+   "rerank": {
+    "docs": [
+     15,
+     135,
+     82
+    ],
+    "respuesta": "Para ayudar a los chicos a comprar una bicicleta más pequeña, sugiero:\n\n1. **Lavadurita**: Lava la bicicleta con agua a bajo nivel y jabón suave.\n2. **"
+   }
+  },
+  {
+   "id": "q043",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     21
+    ],
+    "respuesta": "En cualquier local para su reciclado."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Una pila eléctrica agotada debe llevarla al tacho para evitar que se rompa y terminen los equipos."
+   },
+   "bi": {
+    "docs": [
+     91,
+     113,
+     21
+    ],
+    "respuesta": "En el tacho."
+   },
+   "rerank": {
+    "docs": [
+     6,
+     113,
+     91
+    ],
+    "respuesta": "En el tacho."
+   }
+  },
+  {
+   "id": "q044",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     77
+    ],
+    "respuesta": "El precio de la QX-648 Jilguero es de 2210 dólares."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El precio exacto de la QX-648 no está disponible en la información proporcionada. Para obtener el precio actualizado, se recomienda consultar directamente la página web oficial o contactar con la empresa que ofrece esta tecnología"
+   },
+   "bi": {
+    "docs": [
+     17,
+     159,
+     138
+    ],
+    "respuesta": "El precio de la QX-648 es 148 dólares."
+   },
+   "rerank": {
+    "docs": [
+     147,
+     17,
+     159
+    ],
+    "respuesta": "El precio de la QX-648 es 4 dólares."
+   }
+  },
+  {
+   "id": "q045",
+   "tipo": "largo",
+   "oro": {
+    "docs": [
+     12
+    ],
+    "respuesta": "La bicicleta se considerará abandonada."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Una bicicleta reparada que no se encuentra en el lugar de origen puede ser considerada desesperada y podría representar un desperdicio de recursos si no se recupera."
+   },
+   "bi": {
+    "docs": [
+     82,
+     101,
+     12
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     12,
+     82,
+     8
+    ],
+    "respuesta": "La bicicleta se considera abandonada."
+   }
+  },
+  {
+   "id": "q046",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     68
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La pantalla que dice \"E-571\" es de alta seguridad y no es grave."
+   },
+   "bi": {
+    "docs": [
+     23,
+     44,
+     68
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     68,
+     9,
+     79
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q047",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     148
+    ],
+    "respuesta": "El local Mercado abre de lunes a sábado de 9 a 13 horas."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El local Mercado ofrece un horario de atención de 7:00 am al 10:00 pm."
+   },
+   "bi": {
+    "docs": [
+     148,
+     59,
+     5
+    ],
+    "respuesta": "El local Mercado abrió de lunes a sábado de 9 a 13 horas."
+   },
+   "rerank": {
+    "docs": [
+     148,
+     143,
+     50
+    ],
+    "respuesta": "El local Mercado abrió de lunes a sábado de 9 a 13 horas."
+   }
+  },
+  {
+   "id": "q048",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     47
+    ],
+    "respuesta": "Para subir tu bicicleta a un vuelo, asegúrate de guardarla en una valija rígida, desinflá la cubierta con un poco de agua y saca los pedales."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para subir tu bicicleta a un vuelo, primero necesitas asegurarte de que estés equipado con los materiales adecuados para el transporte y seguridad del vehículo. Esto incluye usar un pañuelo"
+   },
+   "bi": {
+    "docs": [
+     15,
+     47,
+     101
+    ],
+    "respuesta": "Para subir tu bicicleta a un vuelo, primero necesitarás guardarla en una valija rígida, luego desinflá las cubiertas y sacá los pedales."
+   },
+   "rerank": {
+    "docs": [
+     47,
+     6,
+     81
+    ],
+    "respuesta": "Para subir tu bicicleta a un vuelo, primero necesitas guardarla en una valija rígida, desinflá las cubiertas y sacá los pedales. Luego, debes leer el manual"
+   }
+  },
+  {
+   "id": "q049",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     71
+    ],
+    "respuesta": "El local Universidad abrió de lunes a viernes de 8 a 18 horas."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El local Universidad se ocupa de las actividades académicas y culturales durante los días lunes a viernes de 8:00 AM a 5:00 PM."
+   },
+   "bi": {
+    "docs": [
+     71,
+     153,
+     143
+    ],
+    "respuesta": "El local Universidad abrió de lunes a viernes de 8 a 18 horas."
+   },
+   "rerank": {
+    "docs": [
+     71,
+     143,
+     153
+    ],
+    "respuesta": "El local Universidad abrió de lunes a viernes de 8 a 18 horas."
+   }
+  },
+  {
+   "id": "q050",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     73
+    ],
+    "respuesta": "Apague la bici de inmediato y no usela hasta que un técnico revise el cableado."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para corregir el error \"E-800\", primero necesitas identificar qué es ese código específico. Si no lo entiendes, te sugiero buscar información sobre el sistema operativo o herramientas de desarrollo que"
+   },
+   "bi": {
+    "docs": [
+     73,
+     155,
+     92
+    ],
+    "respuesta": "Apague la bici y no usela hasta que un técnico revise el cableado."
+   },
+   "rerank": {
+    "docs": [
+     73,
+     14,
+     126
+    ],
+    "respuesta": "Apague la bici de inmediato y no use hasta revisar el cableado."
+   }
+  },
+  {
+   "id": "q051",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     65
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Mandar algo puede ser un acto de compras chicas si se trata de productos o servicios que no requieren pago directo. Sin embargo, si se trata de acciones o actividades que requieren pago (como compras, servicios"
+   },
+   "bi": {
+    "docs": [
+     137,
+     22,
+     66
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     70,
+     62,
+     94
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q052",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     56
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La empresa requiere un compromiso de colaboración y equidad en el uso de bicicletas para todos los miembros del equipo."
+   },
+   "bi": {
+    "docs": [
+     56,
+     12,
+     82
+    ],
+    "respuesta": "El trato es adecuado ya que ofrece opciones de compra por volumen y asegura el mantenimiento y reparación de las bicicletas."
+   },
+   "rerank": {
+    "docs": [
+     81,
+     56,
+     141
+    ],
+    "respuesta": "El empleado desea comprar bicicletas para todos los equipos, pero hay algunas preguntas sobre el trato:\n\n1. ¿Cómo se maneja el envío?\n2. ¿Qué tipo de cobertura ofrece la empresa?\n3."
+   }
+  },
+  {
+   "id": "q053",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     103
+    ],
+    "respuesta": "Colores disponibles: grafito y azul petróleo."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-474 es un modelo de teléfono inteligente que se caracteriza por su color blanco."
+   },
+   "bi": {
+    "docs": [
+     24,
+     77,
+     166
+    ],
+    "respuesta": "La QX-474 viene en colores grafito y naranja."
+   },
+   "rerank": {
+    "docs": [
+     121,
+     97,
+     77
+    ],
+    "respuesta": "La QX-474 viene en colores blanco y negro mate."
+   }
+  },
+  {
+   "id": "q054",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     132
+    ],
+    "respuesta": "El display me muestra E-731 porque el sensor de velocidad está recalentando."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El número E-731 se refiere al modelo de pantalla de un dispositivo específico."
+   },
+   "bi": {
+    "docs": [
+     126,
+     161,
+     79
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     14,
+     126,
+     92
+    ],
+    "respuesta": "El display me muestra E-731, lo que indica un problema con el cable de comunicación."
+   }
+  },
+  {
+   "id": "q055",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     124
+    ],
+    "respuesta": "Si el contexto no proporciona la respuesta, decido responder \"No sé\"."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para cada 10 segundos, pongo un poco de aceite a la pieza que mueve la rueda de atrás."
+   },
+   "bi": {
+    "docs": [
+     8,
+     149,
+     11
+    ],
+    "respuesta": "La pregunta se resuelve fácilmente utilizando el contexto proporcionado:\n\nSi el contexto dice que solo hay que colocar el manubrio, los pedales y la rueda delantera, entonces para mover la rueda de"
+   },
+   "rerank": {
+    "docs": [
+     129,
+     33,
+     45
+    ],
+    "respuesta": "Si el cuadro se daña en un accidente, puedes comprar uno de reemplazo con 40% de descuento durante los primeros 3 años."
+   }
+  },
+  {
+   "id": "q056",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     84
+    ],
+    "respuesta": "El repuesto SP-4437 es compatible con la QX-192, la QX-188 y la QX-160."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El repuesto SP-4437 se puede utilizar con bicis de marca similar o diferente, dependiendo del modelo específico y las especificaciones de la bicicleta."
+   },
+   "bi": {
+    "docs": [
+     140,
+     97,
+     96
+    ],
+    "respuesta": "El repuesto SP-4437 es compatible con la QX-431 Hornero, la QX-506 Macá y la QX-745 Picaflor."
+   },
+   "rerank": {
+    "docs": [
+     159,
+     45,
+     82
+    ],
+    "respuesta": "El repuesto SP-4437 es compatible con las bicis QX-163, QX-226, y QX-664."
+   }
+  },
+  {
+   "id": "q057",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     30
+    ],
+    "respuesta": "Apague la bici de inmediato y no usela hasta que un técnico revise el cableado."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para resolver el error E-846, primero necesitas identificar cuál es el problema exacto y luego seguir las instrucciones específicas proporcionadas por el sistema de control."
+   },
+   "bi": {
+    "docs": [
+     49,
+     30,
+     92
+    ],
+    "respuesta": "Apague la bici de inmediato y no usela hasta que un técnico revise el cableado."
+   },
+   "rerank": {
+    "docs": [
+     30,
+     14,
+     110
+    ],
+    "respuesta": "Apague la bici de inmediato y no usela hasta que un técnico revise el cableado."
+   }
+  },
+  {
+   "id": "q058",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     149
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Los shifters y el sistema de detección pueden ser protegidos contra la pérdida o robo, pero no están diseñados para prevenir sucesos extremas como rompimientos."
+   },
+   "bi": {
+    "docs": [
+     149,
+     44,
+     6
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     149,
+     118,
+     75
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q059",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     9
+    ],
+    "respuesta": "El display me muestra E-857, lo que indica un error en el sensor de velocidad."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El número 857 se refiere al código de identificación del cliente en el sistema de gestión de datos."
+   },
+   "bi": {
+    "docs": [
+     155,
+     30,
+     161
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     9,
+     14,
+     30
+    ],
+    "respuesta": "El display me muestra E-857, lo que indica un error de velocidad."
+   }
+  },
+  {
+   "id": "q060",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     87
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La duración de la entrega depende del transporte y el tiempo de viaje entre las dos ciudades."
+   },
+   "bi": {
+    "docs": [
+     87,
+     59,
+     34
+    ],
+    "respuesta": "El paquete llegará en 3 a 5 días hábiles en Puerto."
+   },
+   "rerank": {
+    "docs": [
+     87,
+     114,
+     55
+    ],
+    "respuesta": "El paquete llegará en 3 a 5 días hábiles."
+   }
+  },
+  {
+   "id": "q061",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     122
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No hay información específica sobre precios de cursos en las universidades."
+   },
+   "bi": {
+    "docs": [
+     122,
+     65,
+     71
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     122,
+     94,
+     102
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q062",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     162
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Sí, puedes andarte en una bici antes de tomar una decisión."
+   },
+   "bi": {
+    "docs": [
+     15,
+     82,
+     123
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     15,
+     6,
+     101
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q063",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     26
+    ],
+    "respuesta": "Si alguien se lleva mi bicicleta de la vereda, el seguro contra robo cubrirá el valor de reposición durante 3 años si la bici estaba atada con un candado aprobado."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Si alguien se lleva mi bicicleta de la vereda, estaría muy preocupado y podría intentar buscarla rápidamente para evitar problemas o daños."
+   },
+   "bi": {
+    "docs": [
+     141,
+     82,
+     101
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     8,
+     82,
+     81
+    ],
+    "respuesta": "Si alguien se lleva tu bicicleta de la vereda, tendrás que pagar el envío."
+   }
+  },
+  {
+   "id": "q064",
+   "tipo": "largo",
+   "oro": {
+    "docs": [
+     6
+    ],
+    "respuesta": "El motor del motorista te ayuda a empujar la bicicleta hacia un ritmo de 6 km/h."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Si empujas la bicicleta con fuerza manualmente, el motor te ayuda a girar y moverte, pero no proporciona la potencia necesaria para alcanzar velocidades significativas. La velocidad máxima que puedes alcan"
+   },
+   "bi": {
+    "docs": [
+     6,
+     15,
+     91
+    ],
+    "respuesta": "El motor da la mayor autonomía y es ideal para trayectos planos."
+   },
+   "rerank": {
+    "docs": [
+     6,
+     81,
+     96
+    ],
+    "respuesta": "El motor del motorista te permite mover la bicicleta a través de la rampa a paso de caminata, hasta 6 km/h."
+   }
+  },
+  {
+   "id": "q065",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     102
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No, no gana recompensas por comprar seguido."
+   },
+   "bi": {
+    "docs": [
+     22,
+     66,
+     94
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     66,
+     94,
+     34
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q066",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     86
+    ],
+    "respuesta": "La QX-690 Petrel pesa 13,2 kg."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-690 pesa aproximadamente 125 kilogramos."
+   },
+   "bi": {
+    "docs": [
+     60,
+     86,
+     131
+    ],
+    "respuesta": "La QX-690 Petrel pesa 13,2 kg."
+   },
+   "rerank": {
+    "docs": [
+     86,
+     20,
+     72
+    ],
+    "respuesta": "La QX-690 Petrel pesa 13,2 kg."
+   }
+  },
+  {
+   "id": "q067",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     66
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No, no puedo repartir el costo de una bici por meses."
+   },
+   "bi": {
+    "docs": [
+     82,
+     26,
+     123
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     123,
+     12,
+     26
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q068",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     145
+    ],
+    "respuesta": "La plata de la registradora se controla al finalizar el día mediante la anotación del total en la planilla diaria antes de guardarla en la caja fuerte."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La plata de la registradora se controla por un sistema de seguridad que verifica la fecha y hora del día para asegurar que no haya sido cambiada durante el día."
+   },
+   "bi": {
+    "docs": [
+     145,
+     6,
+     148
+    ],
+    "respuesta": "La caja de la registradora se controla mediante un sistema de asistencia que permite ajustar la asistencia según el nivel de carga de la bici."
+   },
+   "rerank": {
+    "docs": [
+     145,
+     27,
+     55
+    ],
+    "respuesta": "La plata de la registradora se controla al finalizar el día mediante las acciones previas mencionadas en los contextos anteriores."
+   }
+  },
+  {
+   "id": "q069",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     130
+    ],
+    "respuesta": "La QX-979 Urraca utiliza frenos de disco mecánicos."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-979 utiliza frenos de aceleración y frenos de amortiguación para manejar el vehículo."
+   },
+   "bi": {
+    "docs": [
+     95,
+     36,
+     100
+    ],
+    "respuesta": "El repuesto SP-8903 utiliza los cables de freno de disco orgánicos para la QX-979."
+   },
+   "rerank": {
+    "docs": [
+     100,
+     36,
+     139
+    ],
+    "respuesta": "El modelo QX-979 utiliza pastillas de freno de disco orgánicas."
+   }
+  },
+  {
+   "id": "q070",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     112
+    ],
+    "respuesta": "El repuesto SP-9021 es compatible con las bicis QX-192, QX-664 y QX-679."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El repuesto SP-9021 se puede utilizar con bicis de marca similar o diferente, ya que su diseño y características son adaptados para este tipo específico de bicicleta."
+   },
+   "bi": {
+    "docs": [
+     159,
+     82,
+     96
+    ],
+    "respuesta": "El repuesto SP-9021 es compatible con la QX-163, la QX-226 y la QX-664."
+   },
+   "rerank": {
+    "docs": [
+     159,
+     45,
+     95
+    ],
+    "respuesta": "El repuesto SP-9021 es compatible con las bicis QX-679, QX-254, y QX-696."
+   }
+  },
+  {
+   "id": "q071",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     54
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Lo siento, pero no puedo asistir con eso."
+   },
+   "bi": {
+    "docs": [
+     19,
+     54,
+     145
+    ],
+    "respuesta": "Si el paquete vino aplastado por el mensajero, debes hacer clic en \"Desuscribirse\" para dejar de recibir correos promocionales."
+   },
+   "rerank": {
+    "docs": [
+     136,
+     145,
+     52
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q072",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     113
+    ],
+    "respuesta": "Guardar las baterías bajo temperatura moderada y con poco uso puede ayudarte a mantenerlas duraderas durante los fríos meses."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para mantener la pila eléctrica limpia y funcionando bien durante los meses fríos, es importante mantenerla en un lugar fresco y干燥。"
+   },
+   "bi": {
+    "docs": [
+     113,
+     91,
+     21
+    ],
+    "respuesta": "Guardar las baterías bajo temperatura ambiente, entre 10 y 25 grados, con alrededor de 60 por ciento de carga si no las usa por semanas."
+   },
+   "rerank": {
+    "docs": [
+     6,
+     124,
+     113
+    ],
+    "respuesta": "En días fríos, asegúrate de lubricar la cadena cada 300 km o después de un día de lluvia para evitar que se junten tierras."
+   }
+  },
+  {
+   "id": "q073",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     78
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No, no hay una suscripción anual específica para mantener tu bicicleta siempre en buen estado."
+   },
+   "bi": {
+    "docs": [
+     82,
+     15,
+     81
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     153,
+     82,
+     26
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q074",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     106
+    ],
+    "respuesta": "El repuesto SP-9300 es compatible con las bicis QX-690, QX-326 y QX-138."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El repuesto SP-9300 es compatible con bicis de marca SP."
+   },
+   "bi": {
+    "docs": [
+     159,
+     96,
+     82
+    ],
+    "respuesta": "El repuesto SP-9300 es compatible con la QX-163, la QX-226 y la QX-664."
+   },
+   "rerank": {
+    "docs": [
+     106,
+     45,
+     159
+    ],
+    "respuesta": "El repuesto SP-9300 es compatible con las bicis QX-690, QX-326 y QX-138."
+   }
+  },
+  {
+   "id": "q075",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     43
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Si tu bicicleta se raja solo a los dos años, podrías necesitar un cambio de bicicleta o reparar el problema antes que sea demasiado tarde."
+   },
+   "bi": {
+    "docs": [
+     15,
+     149,
+     123
+    ],
+    "respuesta": "Si la estructura de tu bicicleta se rajó a los dos años, podrías considerar comprar una nueva bicicleta."
+   },
+   "rerank": {
+    "docs": [
+     123,
+     1,
+     26
+    ],
+    "respuesta": "Si tu bicicleta se rajó sola a los dos años, tendrás que pagar el 50% de la diferencia entre su nuevo tamaño y el talle actual."
+   }
+  },
+  {
+   "id": "q076",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     156
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para cerrar tu cuenta de usuario y eliminar tus datos, sigas estos pasos:\n\n1. Abre tu cuenta de usuario en el sitio web o plataforma que ofrezcas.\n\n2. En el menú superior derecha, seleccion"
+   },
+   "bi": {
+    "docs": [
+     19,
+     62,
+     70
+    ],
+    "respuesta": "Desuscribirse al newsletter para eliminar los mensajes de correo promocionales."
+   },
+   "rerank": {
+    "docs": [
+     156,
+     62,
+     19
+    ],
+    "respuesta": "Baja de cuenta."
+   }
+  },
+  {
+   "id": "q077",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     110
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La pantalla que dice \"E-861\" es de alta seguridad y no es grave."
+   },
+   "bi": {
+    "docs": [
+     161,
+     44,
+     30
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     110,
+     14,
+     92
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q078",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     157
+    ],
+    "respuesta": "Si necesitas ajustes para mejorar tus movimientos y evitar dolores en las rodillas al pedalear, te recomendaría que consultes con un profesional de la salud o un terapeuta para obtener un ajuste personalizado"
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Por favor, asegúrate de que tu bicicleta sea adecuada para tus medidas y ajustes."
+   },
+   "bi": {
+    "docs": [
+     15,
+     98,
+     82
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     15,
+     6,
+     12
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q079",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     99
+    ],
+    "respuesta": "La QX-946 Torcaza utiliza frenos de disco mecánicos."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-946 utiliza frenos de aceleración y frenos de desaceleración para manejar vehículos de alta velocidad."
+   },
+   "bi": {
+    "docs": [
+     95,
+     36,
+     119
+    ],
+    "respuesta": "El freno de la QX-946 utiliza los cables de freno."
+   },
+   "rerank": {
+    "docs": [
+     121,
+     36,
+     96
+    ],
+    "respuesta": "La QX-946 utiliza un cable de freno."
+   }
+  },
+  {
+   "id": "q080",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     140
+    ],
+    "respuesta": "La QX-431 pesa 13,6 kg."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-431 pesa aproximadamente 20 kg."
+   },
+   "bi": {
+    "docs": [
+     131,
+     48,
+     107
+    ],
+    "respuesta": "La QX-431 pesa 18,5 kg."
+   },
+   "rerank": {
+    "docs": [
+     140,
+     48,
+     103
+    ],
+    "respuesta": "La QX-431 tiene un peso de 13,6 kg."
+   }
+  },
+  {
+   "id": "q081",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     11
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No es recomendable encender la bici toda la noche arriba del sillón debido a riesgos de daño al conductor y aislamiento del aire."
+   },
+   "bi": {
+    "docs": [
+     15,
+     82,
+     101
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     11,
+     8,
+     135
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q082",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     53
+    ],
+    "respuesta": "Los trabajadores reciben dos remeras y un delantal por año, lo que les da uniforme a las empresas."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Las empresas proporcionan ropa para su empleados para mantenerlos hidratados y frescos durante el trabajo."
+   },
+   "bi": {
+    "docs": [
+     53,
+     118,
+     56
+    ],
+    "respuesta": "El personal recibe dos remeras y un delantal por año, mientras que en el taller es obligatorio usar calzado cerrado y asegurarse de mantener el piso libre de aceite."
+   },
+   "rerank": {
+    "docs": [
+     53,
+     75,
+     118
+    ],
+    "respuesta": "El personal recibe dos remeras y un delantal por año, mientras que el casco es obligatorio en alquileres y pruebas de manejo."
+   }
+  },
+  {
+   "id": "q083",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     24
+    ],
+    "respuesta": "La carga máxima de la QX-534 Perdiz es de 180 kg."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La carga máxima del QX-534 es de 10 kg."
+   },
+   "bi": {
+    "docs": [
+     107,
+     48,
+     150
+    ],
+    "respuesta": "La carga máxima de la QX-534 es de 100 kg."
+   },
+   "rerank": {
+    "docs": [
+     24,
+     48,
+     131
+    ],
+    "respuesta": "La carga máxima de la QX-534 Perdiz es de 180 kg."
+   }
+  },
+  {
+   "id": "q084",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     35
+    ],
+    "respuesta": "La QX-226 pesa 20,7 kg."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La QX-226 pesa aproximadamente 150 kg."
+   },
+   "bi": {
+    "docs": [
+     131,
+     48,
+     83
+    ],
+    "respuesta": "La QX-226 pesa 16,3 kg."
+   },
+   "rerank": {
+    "docs": [
+     35,
+     89,
+     40
+    ],
+    "respuesta": "La QX-226 pesa 20,7 kg."
+   }
+  },
+  {
+   "id": "q085",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     141
+    ],
+    "respuesta": "Sí, puedes entregar tu bicicleta vieja como parte de pago de una nueva."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No puedo asistir con eso."
+   },
+   "bi": {
+    "docs": [
+     141,
+     82,
+     26
+    ],
+    "respuesta": "Sí, puedes entregar tu bicicleta vieja como parte de pago de una nueva."
+   },
+   "rerank": {
+    "docs": [
+     141,
+     81,
+     82
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q086",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     75
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No puedo recomendar ni sugerir el reentreguimiento de una protección ya aplicada. Esto podría ser ilegal y no garantiza la integridad de tu identidad o datos personales. Recomiendo buscar soluciones"
+   },
+   "bi": {
+    "docs": [
+     75,
+     11,
+     149
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     26,
+     149,
+     98
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q087",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     1
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La pila eléctrica se dañará más rápidamente debido a su uso constante y exposición al calor y a los componentes de la electricidad."
+   },
+   "bi": {
+    "docs": [
+     113,
+     1,
+     4
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     1,
+     6,
+     113
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q088",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     70
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No, no puedo ayudarte con eso."
+   },
+   "bi": {
+    "docs": [
+     70,
+     148,
+     134
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     87,
+     136,
+     134
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q089",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     23
+    ],
+    "respuesta": "Dejar de pedalear, esperar 30 minutos para que se enfriere y evitar subir las alturas durante un tiempo prolongado."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para resolver el error E-767, primero necesitas identificar y corregir los errores de sintaxis o formatos en tu código. Luego, asegúrate de tener todos los archivos y archivos externos correctamente configur"
+   },
+   "bi": {
+    "docs": [
+     23,
+     30,
+     44
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     23,
+     44,
+     126
+    ],
+    "respuesta": "Dejar de pedalear, esperar 30 minutos para que se enfrien y evitar subir las alturas."
+   }
+  },
+  {
+   "id": "q090",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     57
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La pantalla que dice \"E-178\" es de alta seguridad y no es grave."
+   },
+   "bi": {
+    "docs": [
+     57,
+     126,
+     88
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     57,
+     4,
+     126
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q091",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     34
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No es posible arrepentirse de acciones que no tuvieron consecuencias positivas."
+   },
+   "bi": {
+    "docs": [
+     22,
+     34,
+     129
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     34,
+     102,
+     66
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q092",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     91
+    ],
+    "respuesta": "Usar un portabicis de techo o enganche apto para el peso de la bici y las eléctricas deben llevarla con cuidado en un viaje por la ruta en el coche."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "En un viaje por la ruta en el coche, asegúrate de llevar tu bicicleta con cuidado para evitar daños y mantenerla limpia durante el viaje."
+   },
+   "bi": {
+    "docs": [
+     81,
+     144,
+     82
+    ],
+    "respuesta": "La bicicleta debe estar en una caja separada de tu vehículo mientras se alquila o almacena en el alquiler."
+   },
+   "rerank": {
+    "docs": [
+     6,
+     91,
+     8
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q093",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     160
+    ],
+    "respuesta": "Si el ruido es chirriante y se debe a desgaste de pastillas de freno, probablemente sea necesario reemplazar las pastillas de freno."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Una vez que paras, el ruido chirriante puede indicar que hay algún problema con el sistema de alimentación o la conexión eléctrica."
+   },
+   "bi": {
+    "docs": [
+     160,
+     19,
+     149
+    ],
+    "respuesta": "El problema es con las pastillas de freno."
+   },
+   "rerank": {
+    "docs": [
+     129,
+     160,
+     149
+    ],
+    "respuesta": "Si el cuadro dañado es para reemplazar los componentes de freno, entonces debes comprar uno de reemplazo con 40% de descuento durante los primeros 3 años."
+   }
+  },
+  {
+   "id": "q094",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     134
+    ],
+    "respuesta": "No sé."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "No puedo confirmar si puedo reclamar la garantía sin el comprobante del producto comprado."
+   },
+   "bi": {
+    "docs": [
+     134,
+     164,
+     141
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     156,
+     66,
+     134
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q095",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     45
+    ],
+    "respuesta": "El repuesto SP-8613 es compatible con las bicis QX-528, QX-766 y QX-940."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El repuesto SP-8613 puede ser compatible con bicis de marca como Yamaha, Honda, Suzuki, y Suzuki."
+   },
+   "bi": {
+    "docs": [
+     159,
+     45,
+     104
+    ],
+    "respuesta": "El repuesto SP-8613 es compatible con la QX-528, la QX-766 y la QX-940."
+   },
+   "rerank": {
+    "docs": [
+     45,
+     100,
+     159
+    ],
+    "respuesta": "El repuesto SP-8613 es compatible con las bicis QX-528, QX-766 y QX-940."
+   }
+  },
+  {
+   "id": "q096",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     33
+    ],
+    "respuesta": "El repuesto SP-2222 es compatible con las bicis QX-226, QX-946, y QX-506."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El repuesto SP-2222 se puede utilizar con bicis de marca similar o diferente, dependiendo del modelo específico y las especificaciones técnicas de ambas."
+   },
+   "bi": {
+    "docs": [
+     159,
+     77,
+     104
+    ],
+    "respuesta": "El repuesto SP-2222 es compatible con la QX-163, QX-226 y QX-664."
+   },
+   "rerank": {
+    "docs": [
+     159,
+     115,
+     45
+    ],
+    "respuesta": "El repuesto SP-2222 es compatible con la QX-226."
+   }
+  },
+  {
+   "id": "q097",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     40
+    ],
+    "respuesta": "El repuesto SP-2630 es compatible con las bicis QX-474, QX-226, y QX-534."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "El repuesto SP-2630 es compatible con bicis de marca SP."
+   },
+   "bi": {
+    "docs": [
+     159,
+     96,
+     82
+    ],
+    "respuesta": "El repuesto SP-2630 es compatible con la QX-163, la QX-226 y la QX-664."
+   },
+   "rerank": {
+    "docs": [
+     159,
+     45,
+     115
+    ],
+    "respuesta": "El repuesto SP-2630 es compatible con las bicis QX-766, QX-326 y QX-196."
+   }
+  },
+  {
+   "id": "q098",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     111
+    ],
+    "respuesta": "La pregunta se responde con \"25 a 35 psi\"."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para que las ruedas funcionen correctamente, necesito un poco de aire."
+   },
+   "bi": {
+    "docs": [
+     47,
+     91,
+     113
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     113,
+     47,
+     1
+    ],
+    "respuesta": "No sé."
+   }
+  },
+  {
+   "id": "q099",
+   "tipo": "parafrasis",
+   "oro": {
+    "docs": [
+     128
+    ],
+    "respuesta": "El cliente se hace cargo de lo que cobra en la frontera."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "La responsabilidad de los impuestos se coloca en el gobierno federal o estatal, dependiendo del país y las leyes locales."
+   },
+   "bi": {
+    "docs": [
+     128,
+     141,
+     124
+    ],
+    "respuesta": "El envío internacional se hace con los aranceles de aduana y los impuestos de importación pagados por el cliente al recibirlos."
+   },
+   "rerank": {
+    "docs": [
+     128,
+     142,
+     66
+    ],
+    "respuesta": "El cliente se hace cargo de lo que cobran en la frontera."
+   }
+  },
+  {
+   "id": "q100",
+   "tipo": "codigo",
+   "oro": {
+    "docs": [
+     69
+    ],
+    "respuesta": "Carga completamente la batería y luego lleva la bicicleta al taller si el error persiste."
+   },
+   "sin": {
+    "docs": null,
+    "respuesta": "Para resolver el error E-394, primero necesitas identificar y corregir los errores de sintaxis o formatos de texto. Luego, asegúrate de tener todos los archivos y archivos adjuntos correctamente configurados"
+   },
+   "bi": {
+    "docs": [
+     64,
+     85,
+     68
+    ],
+    "respuesta": "No sé."
+   },
+   "rerank": {
+    "docs": [
+     69,
+     88,
+     61
+    ],
+    "respuesta": "Carga la batería completa y luego llama a un taller si el código cambia."
+   }
+  }
+ ]
+}

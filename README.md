@@ -160,3 +160,37 @@ Cómo una red ve una imagen: la convolución como operación y como matriz, filt
 | 08 · BatchNorm y augmentation | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/vision/notebooks/ep08.ipynb) | no |
 | 09 · Vision Transformer | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/vision/notebooks/ep09.ipynb) | no |
 | 10 · CLIP: imágenes y texto | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/vision/notebooks/ep10.ipynb) | no |
+
+## Difusión desde cero
+
+Cómo se genera una imagen a partir de ruido: el proceso forward, la pérdida de DDPM, la U-Net, el muestreo, DDIM, guidance, difusión latente y flow matching. Todo entrenado de verdad, a escala chica.
+
+| Episodio | Notebook | Gemma (token HF) |
+|---|---|---|
+| 01 · Generar es aprender una distribución | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep01.ipynb) | no |
+| 02 · Agregar ruido | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep02.ipynb) | no |
+| 03 · Saltar al paso t | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep03.ipynb) | no |
+| 04 · Predecir el ruido | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep04.ipynb) | no |
+| 05 · La red | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep05.ipynb) | no |
+| 06 · Muestrear | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep06.ipynb) | no |
+| 07 · DDIM | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep07.ipynb) | no |
+| 08 · Guidance | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep08.ipynb) | no |
+| 09 · Difusión latente | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep09.ipynb) | no |
+| 10 · Flow matching | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep10.ipynb) | no |
+
+## Embeddings y RAG
+
+Cómo se representa un texto como vector y cómo se usa para buscar y responder: embeddings, similitud, contrastive learning, búsqueda aproximada, chunking, reranking y retrieval-augmented generation, con documentos sintéticos.
+
+| Episodio | Notebook | Gemma (token HF) |
+|---|---|---|
+| 01 · Palabras como números | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep01.ipynb) | no |
+| 02 · Similitud | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep02.ipynb) | no |
+| 03 · Embeddings de oraciones | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep03.ipynb) | no |
+| 04 · Aprender por contraste | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep04.ipynb) | no |
+| 05 · Buscar | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep05.ipynb) | no |
+| 06 · Buscar rápido | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep06.ipynb) | no |
+| 07 · Chunking | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep07.ipynb) | no |
+| 08 · Reranking | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep08.ipynb) | no |
+| 09 · RAG | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep09.ipynb) | no |
+| 10 · Evaluar y fallar | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep10.ipynb) | no |
