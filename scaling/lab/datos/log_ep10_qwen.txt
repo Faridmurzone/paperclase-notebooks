@@ -1,0 +1,6 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1114 02:04:26.469000 35966 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:55,  2.50it/s]Loading weights:  96%|█████████▌| 279/290 [00:00<00:00, 721.47it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 571.86it/s]
+Qwen/Qwen2.5-0.5B-Instruct: N=494,032,768 bpb_128=1.320 bpb_largo=0.573 EM=0.090 acc_tok=0.609 bpb_linea=0.672 (22.5s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:02<14:12,  2.53s/it]Loading weights:  43%|████▎     | 147/338 [00:02<00:02, 77.26it/s]Loading weights:  64%|██████▎   | 215/338 [00:03<00:01, 76.55it/s]Loading weights:  76%|███████▌  | 256/338 [00:03<00:01, 80.41it/s]Loading weights:  84%|████████▍ | 284/338 [00:04<00:00, 84.76it/s]Loading weights:  91%|█████████ | 306/338 [00:04<00:00, 89.20it/s]Loading weights:  96%|█████████▌| 325/338 [00:04<00:00, 94.94it/s]Loading weights: 100%|██████████| 338/338 [00:04<00:00, 72.37it/s]
+Qwen/Qwen2.5-1.5B-Instruct: N=1,543,714,304 bpb_128=1.211 bpb_largo=0.498 EM=0.107 acc_tok=0.633 bpb_linea=0.598 (49.3s)

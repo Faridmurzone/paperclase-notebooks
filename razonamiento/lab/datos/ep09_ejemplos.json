@@ -1,0 +1,578 @@
+[
+ {
+  "pregunta": "Hay 19 paquetes de 7 hojas y 8 hojas sueltas. ¿Cuántas hojas hay?",
+  "respuesta": 141,
+  "cuenta": "19·7 + 8",
+  "antes": "19 * 7 + 8 = 133. <answer>133</answer>",
+  "despues": "19 * 7 + 8 = 133 + 8 = 141. <answer>141</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Hay 18 paquetes de 8 hojas y 3 hojas sueltas. ¿Cuántas hojas hay?",
+  "respuesta": 147,
+  "cuenta": "18·8 + 3",
+  "antes": "18 * 8 + 3 = 148.",
+  "despues": "18 * 8 + 3 = 144 + 3 = 147. <answer>147</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 35 vagones con 9 asientos cada uno. Se ocupan 8 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 307,
+  "cuenta": "35·9 − 8",
+  "antes": "Hay 35 - 8 = 27 asientos ocupados. Por lo tanto, quedan 27 - 9 = 18 asientos libres. <answer>18</answer>",
+  "despues": "35 * 9 = 315 asientos totales. 8 asientos ocupados, por lo que quedan 315 - 8 = 307 asientos libres. <answer>307</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 22 vagones con 6 asientos cada uno. Se ocupan 9 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 123,
+  "cuenta": "22·6 − 9",
+  "antes": "Primero, vamos a calcular cuántos asientos se ocuparon. Se ocuparon 9 asientos, y cada asiento tiene 6 asientos. Por lo tanto, el número de asientos ocupados es:\n\n9 asientos * 6 asientos por asiento = 54 asientos ocupados\n\nAhora, vamos a calcular cuántos asientos quedan libres. Se tienen 22 vagones, y se ocuparon 54 asientos. Por lo tanto, el número de asientos libres es:\n\n22 vagones - 54 asientos ocupados = -32 asientos libres\n\nPor lo tanto, hay 32 asientos libres.",
+  "despues": "22 * 6 = 132 asientos totales. 132 - 9 = 123 asientos libres. <answer>123</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 37 vagones con 6 asientos cada uno. Se ocupan 9 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 213,
+  "cuenta": "37·6 − 9",
+  "antes": "37 - 9 = 28 asientos son ocupados. Por lo tanto, quedan 28 libres. <answer>28</answer>",
+  "despues": "37 * 6 = 222 asientos totales. 9 asientos ocupados, por lo que quedan 222 - 9 = 213 asientos libres. <answer>213</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 44 vagones con 8 asientos cada uno. Se ocupan 3 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 349,
+  "cuenta": "44·8 − 3",
+  "antes": "44 - 3 * 8 = 44 - 24 = 10.",
+  "despues": "44 * 8 = 352 asientos totales. 3 asientos ocupados, por lo que quedan 352 - 3 = 349 asientos libres. <answer>349</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Hay 28 paquetes de 3 hojas y 9 hojas sueltas. ¿Cuántas hojas hay?",
+  "respuesta": 93,
+  "cuenta": "28·3 + 9",
+  "antes": "Hay 28 + 9 = 37 hojas.",
+  "despues": "28 * 3 + 9 = 84 + 9 = 93. <answer>93</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una huerta tiene 31 filas de 7 plantas. Se secan 5 plantas en cada fila. ¿Cuántas plantas quedan?",
+  "respuesta": 62,
+  "cuenta": "31·(7 − 5)",
+  "antes": "31 filas * 7 plantas/fila = 217 plantas en total. 5 plantas en cada fila * 31 filas = 155 plantas seancas. 217 - 155 = 62 plantas quedan. <answer>62</answer>",
+  "despues": "31 filas * 7 plantas/fila = 217 plantas en total. 5 plantas en cada fila * 31 filas = 155 plantas seecan. 217 - 155 = 62 plantas quedan. <answer>62</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 19 vagones con 3 asientos cada uno. Se ocupan 3 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 54,
+  "cuenta": "19·3 − 3",
+  "antes": "19 - 3 = 16 asientos quedan libres.",
+  "despues": "19 * 3 - 3 = 57 - 3 = 54. <answer>54</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 14 vagones con 7 asientos cada uno. Se ocupan 6 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 92,
+  "cuenta": "14·7 − 6",
+  "antes": "14 - 6 = 8 asientos quedan libres.",
+  "despues": "14 * 7 = 98 asientos totales. 98 - 6 = 92 asientos libres. <answer>92</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "En un depósito hay 35 cajas con 8 frascos cada una. Llegan 6 frascos sueltos. ¿Cuántos frascos hay en total?",
+  "respuesta": 286,
+  "cuenta": "35·8 + 6",
+  "antes": "35 cajas * 8 frascos cada una = 280 frascos. 280 frascos + 6 frascos sueltos = 286 frascos. <answer>286</answer>",
+  "despues": "35 cajas * 8 frascos cada una = 280 frascos. 280 + 6 frascos sueltos = 286 frascos. <answer>286</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Hay 22 paquetes de 7 hojas y 9 hojas sueltas. ¿Cuántas hojas hay?",
+  "respuesta": 163,
+  "cuenta": "22·7 + 9",
+  "antes": "22 * 7 + 9 = 155 hojas.",
+  "despues": "22 * 7 + 9 = 154 + 9 = 163. <answer>163</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una huerta tiene 37 filas de 9 plantas. Se secan 4 plantas en cada fila. ¿Cuántas plantas quedan?",
+  "respuesta": 185,
+  "cuenta": "37·(9 − 4)",
+  "antes": "37 filas * 9 plantas/fila = 333 plantas totales.\n4 plantas en cada fila * 333 plantas = 1332 plantas seancas.\n333 - 1332 = -100 plantas quedan.\n<answer>-100</answer>",
+  "despues": "37 filas * 9 plantas/fila = 333 plantas totales.\n4 plantas en cada fila * 37 filas = 148 plantas seecan.\n333 - 148 = 185 plantas quedan.\n\n<answer>185</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 30 vagones con 9 asientos cada uno. Se ocupan 2 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 268,
+  "cuenta": "30·9 − 2",
+  "antes": "Hay 30 * 9 = 270 asientos totales. Después de que se ocupen 2 asientos, quedan 270 - 2 = 268 asientos libres.",
+  "despues": "30 * 9 = 270 asientos totales. 2 asientos ocupados, por lo que quedan 270 - 2 = 268 asientos libres. <answer>268</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una huerta tiene 29 filas de 6 plantas. Se secan 2 plantas en cada fila. ¿Cuántas plantas quedan?",
+  "respuesta": 116,
+  "cuenta": "29·(6 − 2)",
+  "antes": "29 filas * 6 plantas/fila = 174 plantas en total. 174 plantas - 2 plantas = 172 plantas. <answer>172</answer>",
+  "despues": "29 filas * 6 plantas/fila = 174 plantas en total. 2 plantas en cada fila * 29 filas = 58 plantas que se han secan. 174 - 58 = 116 plantas quedan. <answer>116</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "En un depósito hay 15 cajas con 9 frascos cada una. Llegan 5 frascos sueltos. ¿Cuántos frascos hay en total?",
+  "respuesta": 140,
+  "cuenta": "15·9 + 5",
+  "antes": "15 cajas * 9 frascos cada una = 135 frascos. 135 frascos + 5 frascos sueltos = 140 frascos. <answer>140</answer>",
+  "despues": "15 cajas * 9 frascos cada una = 135 frascos. 135 frascos + 5 frascos sueltos = 140 frascos. <answer>140</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 20 vagones con 6 asientos cada uno. Se ocupan 5 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 115,
+  "cuenta": "20·6 − 5",
+  "antes": "Primero, vamos a calcular cuántos asientos se ocuparon. Se ocuparon 5 asientos por cada 6, lo que significa que se ocuparon:\n\n5 asientos / 6 asientos por asiento = 0.8333 asientos por asiento\n\nPor lo tanto, se ocuparon aproximadamente 0.8333 asientos por asiento. Sin embargo, en realidad, no se puede ocupar un asiento por asiento, por lo que se habla de un asiento ocupado.\n\nAhora, vamos a calcular cuántos asientos quedan libres. Se ocuparon 5 asientos por cada 6, lo que significa que quedan libres:\n\n5 asientos / 6 asientos por asiento = 0.8333 asientos por asiento\n\nPor lo tanto, quedan libres aproximadamente 0.8333 asientos por asiento. Sin embargo",
+  "despues": "20 * 6 = 120 asientos totales. 120 - 5 = 115 asientos libres. <answer>115</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "En un depósito hay 30 cajas con 7 frascos cada una. Llegan 3 frascos sueltos. ¿Cuántos frascos hay en total?",
+  "respuesta": 213,
+  "cuenta": "30·7 + 3",
+  "antes": "30 cajas * 7 frascos cada una = 210 frascos. 210 frascos + 3 frascos sueltos = 213 frascos. <answer>213</answer>",
+  "despues": "30 cajas * 7 frascos cada una = 210 frascos. 210 + 3 frascos sueltos = 213 frascos. <answer>213</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 48 vagones con 7 asientos cada uno. Se ocupan 5 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 331,
+  "cuenta": "48·7 − 5",
+  "antes": "Hay 48 - 5 = 43 asientos libres.",
+  "despues": "48 * 7 = 336 asientos totales. 5 asientos ocupados, por lo que quedan 336 - 5 = 331 asientos libres. <answer>331</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 26 vagones con 3 asientos cada uno. Se ocupan 2 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 76,
+  "cuenta": "26·3 − 2",
+  "antes": "26 - 3 * 3 = 13 asientos quedan libres.",
+  "despues": "26 * 3 - 2 = 78 - 2 = 76. <answer>76</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 28 vagones con 3 asientos cada uno. Se ocupan 4 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 80,
+  "cuenta": "28·3 − 4",
+  "antes": "Hay 28 asientos totales. Después de que se ocupen 4 asientos, quedan 28 - 4 = 24 asientos libres.",
+  "despues": "28 * 3 - 4 = 84 - 4 = 80. <answer>80</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 42 vagones con 5 asientos cada uno. Se ocupan 4 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 206,
+  "cuenta": "42·5 − 4",
+  "antes": "42 vacones - 5 asientos por vagona = 85 asientos totales.\n85 asientos - 4 asientos ocupados = 81 asientos libres.\n\n<answer>81</answer>",
+  "despues": "42 * 5 = 210 asientos totales. 4 * 5 = 20 asientos ocupados. 210 - 20 = 190 asientos libres. <answer>190</answer>",
+  "r_antes": 0.5,
+  "r_despues": 0.5
+ },
+ {
+  "pregunta": "Hay 30 paquetes de 4 hojas y 8 hojas sueltas. ¿Cuántas hojas hay?",
+  "respuesta": 128,
+  "cuenta": "30·4 + 8",
+  "antes": "Hay 30 * 4 + 8 = 128 hojas.",
+  "despues": "30 * 4 + 8 = 120 + 8 = 128. <answer>128</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "En un depósito hay 44 cajas con 5 frascos cada una. Llegan 9 frascos sueltos. ¿Cuántos frascos hay en total?",
+  "respuesta": 229,
+  "cuenta": "44·5 + 9",
+  "antes": "44 cajas * 5 frascos cada una = 220 frascos. 220 frascos + 9 frascos sueltos = 229 frascos. <answer>229</answer>",
+  "despues": "44 cajas * 5 frascos cada una = 220 frascos. 220 + 9 frascos sueltos = 229 frascos. <answer>229</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una huerta tiene 28 filas de 8 plantas. Se secan 7 plantas en cada fila. ¿Cuántas plantas quedan?",
+  "respuesta": 28,
+  "cuenta": "28·(8 − 7)",
+  "antes": "28 filas * 8 plantas/fila = 224 plantas en total.\n7 plantas en cada fila * 2 filas = 14 plantas seancas.\n224 - 14 = 210 plantas quedan.\n\n<answer>210</answer>",
+  "despues": "28 filas * 8 plantas/fila = 224 plantas en total. 7 plantas en cada fila * 28 filas = 196 plantas seecan. 224 - 196 = 28 plantas quedan. <answer>28</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "En un depósito hay 28 cajas con 5 frascos cada una. Llegan 2 frascos sueltos. ¿Cuántos frascos hay en total?",
+  "respuesta": 142,
+  "cuenta": "28·5 + 2",
+  "antes": "28 cajas * 5 frascos cada una = 140 frascos. 2 frascos sueltos = 140 frascos - 2 frascos = 138 frascos. <answer>138</answer>",
+  "despues": "28 cajas * 5 frascos cada una = 140 frascos. 2 frascos sueltos + 140 frascos = 142 frascos. <answer>142</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "En un depósito hay 13 cajas con 7 frascos cada una. Llegan 4 frascos sueltos. ¿Cuántos frascos hay en total?",
+  "respuesta": 95,
+  "cuenta": "13·7 + 4",
+  "antes": "13 cajas * 7 frascos cada una = 91 frascos. 91 frascos + 4 frascos sueltos = 95 frascos. <answer>95</answer>",
+  "despues": "13 cajas * 7 frascos cada una = 91 frascos. 91 frascos + 4 frascos sueltos = 95 frascos. <answer>95</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "En un depósito hay 18 cajas con 3 frascos cada una. Llegan 7 frascos sueltos. ¿Cuántos frascos hay en total?",
+  "respuesta": 61,
+  "cuenta": "18·3 + 7",
+  "antes": "18 cajas * 3 frascos cada una = 54 frascos. 54 frascos + 7 frascos sueltos = 61 frascos. <answer>61</answer>",
+  "despues": "18 cajas * 3 frascos cada una = 54 frascos. 54 frascos + 7 frascos sueltos = 61 frascos en total. <answer>61</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 12 vagones con 5 asientos cada uno. Se ocupan 4 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 56,
+  "cuenta": "12·5 − 4",
+  "antes": "12 - 4 = 8 asientos quedan libres.",
+  "despues": "12 * 5 - 4 = 60 - 4 = 56. <answer>56</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una huerta tiene 26 filas de 9 plantas. Se secan 7 plantas en cada fila. ¿Cuántas plantas quedan?",
+  "respuesta": 52,
+  "cuenta": "26·(9 − 7)",
+  "antes": "26 filas * 9 plantas/fila = 234 plantas en total.\n7 plantas en cada fila * 234 plantas = 1638 plantas seancadas.\n234 - 1638 = -140 plantas quedan.\n<answer>-140</answer>",
+  "despues": "26 filas * 9 plantas/fila = 234 plantas en total. 7 plantas en cada fila * 26 filas = 182 plantas seecan. 234 - 182 = 52 plantas quedan. <answer>52</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un tren tiene 22 vagones con 6 asientos cada uno. Se ocupan 7 asientos. ¿Cuántos asientos quedan libres?",
+  "respuesta": 125,
+  "cuenta": "22·6 − 7",
+  "antes": "Hay 22 * 6 = 132 asientos totales. Se ocuparon 7 asientos, por lo que quedan 132 - 7 = 125 asientos libres. <answer>125</answer>",
+  "despues": "22 * 6 = 132 asientos totales. 132 - 7 = 125 asientos libres. <answer>125</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Hay 45 paquetes de 4 hojas y 4 hojas sueltas. ¿Cuántas hojas hay?",
+  "respuesta": 184,
+  "cuenta": "45·4 + 4",
+  "antes": "45 paquetes de 4 hojas son de 45 * 4 = 180 hojas. Además, hay 4 hojas sueltas. Por lo tanto, hay 180 + 4 = 184 hojas. <answer>184</answer>",
+  "despues": "45 * 4 = 180. 180 + 4 = 184. <answer>184</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una fábrica arma 35 sillas por hora durante 4 horas y después 6 sillas por hora durante 9 horas. ¿Cuántas sillas arma?",
+  "respuesta": 194,
+  "cuenta": "35·4 + 6·9",
+  "antes": "35 + 6 * 9 = 35 + 54 = 89 sillas.",
+  "despues": "35 sillas por hora * 4 horas = 140 sillas durante la primera etapa.\n6 sillas por hora * 9 horas = 54 sillas durante la segunda etapa.\n140 + 54 = 194 sillas total.\n\n<answer>194</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una fábrica arma 23 sillas por hora durante 4 horas y después 18 sillas por hora durante 7 horas. ¿Cuántas sillas arma?",
+  "respuesta": 218,
+  "cuenta": "23·4 + 18·7",
+  "antes": "23 * 4 = 92\n18 * 7 = 126\n92 + 126 = 218\n<answer>218</answer>",
+  "despues": "23 * 4 = 92\n18 * 7 = 126\n92 + 126 = 218\n<answer>218</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un estante tiene 18 cajas de 8 tornillos. Se usan 8 tornillos y después llegan 3 cajas más de 8. ¿Cuántos tornillos hay ahora?",
+  "respuesta": 160,
+  "cuenta": "18·8 − 8 + 3·8",
+  "antes": "18 cajas * 8 tornillos/caja = 144 tornillos. 8 tornillos + 3 cajas * 8 tornillos/caja = 24 tornillos. 144 - 24 = 120 tornillos. <answer>120</answer>",
+  "despues": "18 * 8 = 144 tornillos. 144 - 8 = 136 tornillos. 136 + 3 * 8 = 136 + 24 = 160 tornillos. <answer>160</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un estante tiene 35 cajas de 9 tornillos. Se usan 26 tornillos y después llegan 5 cajas más de 9. ¿Cuántos tornillos hay ahora?",
+  "respuesta": 334,
+  "cuenta": "35·9 − 26 + 5·9",
+  "antes": "<answer>19</answer>",
+  "despues": "35 * 9 = 315 tornillos. 315 - 26 = 289 tornillos. 289 + 5 * 9 = 289 + 45 = 334 tornillos. <answer>334</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un edificio tiene 43 pisos con 6 ventanas cada uno. Se limpian 24 ventanas por día durante 6 días. ¿Cuántas ventanas faltan limpiar?",
+  "respuesta": 114,
+  "cuenta": "43·6 − 24·6",
+  "antes": "Primero, vamos a calcular cuántas ventanas se han limpiado en total. Se han limpiado 24 ventanas por día durante 6 días, por lo que:\n\n24 ventanas/día * 6 días = 144 ventanas\n\nAhora, vamos a calcular cuántas ventanas faltan limpiar. Se tienen 43 pisos, y se han limpiado 144 ventanas, por lo que:\n\n43 pisos - 144 ventanas = -91 ventanas\n\nPor lo tanto, hay 91 ventanas que aún no han sido limpiadas.",
+  "despues": "43 * 6 = 258. 24 * 6 = 144. 258 - 144 = 114. <answer>114</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una fábrica arma 36 sillas por hora durante 4 horas y después 20 sillas por hora durante 5 horas. ¿Cuántas sillas arma?",
+  "respuesta": 244,
+  "cuenta": "36·4 + 20·5",
+  "antes": "36 + 20 = 56 sillas.",
+  "despues": "36 sillas por hora * 4 horas = 144 sillas durante la primera etapa.\n20 sillas por hora * 5 horas = 100 sillas durante la segunda etapa.\n144 + 100 = 244 sillas total.\n\n<answer>244</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un estante tiene 18 cajas de 7 tornillos. Se usan 12 tornillos y después llegan 5 cajas más de 7. ¿Cuántos tornillos hay ahora?",
+  "respuesta": 149,
+  "cuenta": "18·7 − 12 + 5·7",
+  "antes": "18 cajas * 7 tornillos = 126 tornillos.\n126 + 12 = 138 tornillos.\n138 + 5 = 143 tornillos.\n<answer>143</answer>",
+  "despues": "18 * 7 = 126 tornillos. 126 - 12 = 114 tornillos. 114 + 5 * 7 = 114 + 35 = 149 tornillos. <answer>149</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un edificio tiene 36 pisos con 8 ventanas cada uno. Se limpian 10 ventanas por día durante 7 días. ¿Cuántas ventanas faltan limpiar?",
+  "respuesta": 218,
+  "cuenta": "36·8 − 10·7",
+  "antes": "Primero, vamos a calcular cuántas ventanas se han limpiado en total. Se han limpiado 10 ventanas por día durante 7 días, por lo que:\n\n10 ventanas/día * 7 días = 70 ventanas\n\nAhora, vamos a calcular cuántas ventanas faltan limpiar. Se tienen 36 pisos, y cada pisos tiene 8 ventanas, por lo que:\n\n36 pisos * 8 ventanas/piso = 288 ventanas\n\nAhora, vamos a calcular cuántas ventanas faltan limpiar. Se han limpiado 70 ventanas, y hay 288 ventanas totales, por lo que:\n\n288 ventanas - 70 ventanas = 218 ventanas\n\nPor lo tanto, hay 218 ventanas faltantes para limpiar.",
+  "despues": "36 * 8 = 288\n10 * 7 = 70\n288 - 70 = 218\n<answer>218</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un estante tiene 13 cajas de 4 tornillos. Se usan 15 tornillos y después llegan 9 cajas más de 4. ¿Cuántos tornillos hay ahora?",
+  "respuesta": 73,
+  "cuenta": "13·4 − 15 + 9·4",
+  "antes": "13 * 4 = 52 tornillos. 15 + 9 = 24 cajas. 52 - 24 = 28 tornillos. <answer>28</answer>",
+  "despues": "13 * 4 = 52 tornillos. 52 - 15 = 37 tornillos. 37 + 9 * 4 = 37 + 36 = 73 tornillos. <answer>73</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Se compran 33 paquetes de 7 lápices y 14 paquetes de 8 lápices. ¿Cuántos lápices se compraron?",
+  "respuesta": 343,
+  "cuenta": "33·7 + 14·8",
+  "antes": "33 paquetes de 7 lápices = 33 * 7 = 231 lápices\n14 paquetes de 8 lápices = 14 * 8 = 112 lápices\n231 + 112 = 343 lápices\n<answer>343</answer>",
+  "despues": "33 paquetes de 7 lápices = 33 * 7 = 231 lápices\n14 paquetes de 8 lápices = 14 * 8 = 112 lápices\n231 + 112 = 343 lápices\n<answer>343</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una fábrica arma 39 sillas por hora durante 3 horas y después 17 sillas por hora durante 5 horas. ¿Cuántas sillas arma?",
+  "respuesta": 202,
+  "cuenta": "39·3 + 17·5",
+  "antes": "39 + 17 = 56 sillas.",
+  "despues": "39 * 3 = 117\n17 * 5 = 85\n117 + 85 = 202\n<answer>202</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un edificio tiene 43 pisos con 5 ventanas cada uno. Se limpian 24 ventanas por día durante 7 días. ¿Cuántas ventanas faltan limpiar?",
+  "respuesta": 47,
+  "cuenta": "43·5 − 24·7",
+  "antes": "Primero, vamos a calcular cuántas ventanas se han limpiado en total. Se han limpiado 24 ventanas por día durante 7 días, por lo que:\n\n24 ventanas/día * 7 días = 168 ventanas\n\nAhora, vamos a calcular cuántas ventanas faltan limpiar. Se tienen 43 pisos, y cada uno tiene 5 ventanas, por lo que:\n\n43 pisos * 5 ventanas/piso = 215 ventanas\n\nAhora, vamos a calcular cuántas ventanas faltan limpiar. Se han limpiado 168 ventanas, y tenemos 215 ventanas totales, por lo que:\n\n215 ventanas - 168 ventanas = 47 ventanas\n\nPor lo tanto, hay 47 ventanas faltantes para limpiar.",
+  "despues": "43 * 5 = 215 ventanas. 24 * 7 = 168 ventanas. 215 - 168 = 47 ventanas. <answer>47</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un estante tiene 22 cajas de 7 tornillos. Se usan 23 tornillos y después llegan 8 cajas más de 7. ¿Cuántos tornillos hay ahora?",
+  "respuesta": 187,
+  "cuenta": "22·7 − 23 + 8·7",
+  "antes": "<answer>11</answer>",
+  "despues": "22 * 7 = 154 tornillos. 154 - 23 = 131 tornillos. 131 + 8 * 7 = 131 + 56 = 187 tornillos. <answer>187</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un edificio tiene 14 pisos con 7 ventanas cada uno. Se limpian 7 ventanas por día durante 8 días. ¿Cuántas ventanas faltan limpiar?",
+  "respuesta": 42,
+  "cuenta": "14·7 − 7·8",
+  "antes": "14 * 7 = 98 ventanas. 98 - 7 * 8 = 98 - 56 = 42 ventanas.",
+  "despues": "14 * 7 = 98 ventanas. 98 - 7 * 8 = 98 - 56 = 42. <answer>42</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un estante tiene 26 cajas de 9 tornillos. Se usan 10 tornillos y después llegan 6 cajas más de 9. ¿Cuántos tornillos hay ahora?",
+  "respuesta": 278,
+  "cuenta": "26·9 − 10 + 6·9",
+  "antes": "<answer>154</answer>",
+  "despues": "26 * 9 = 234 tornillos. 234 - 10 = 224 tornillos. 224 + 6 * 9 = 224 + 54 = 278 tornillos. <answer>278</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una fábrica arma 23 sillas por hora durante 7 horas y después 11 sillas por hora durante 6 horas. ¿Cuántas sillas arma?",
+  "respuesta": 227,
+  "cuenta": "23·7 + 11·6",
+  "antes": "23 * 7 = 161 sillas durante las primeras 7 horas.\n11 * 6 = 66 sillas durante las siguientes 6 horas.\n161 + 66 = 227 sillas total.\n\n<answer>227</answer>",
+  "despues": "23 * 7 = 161\n11 * 6 = 66\n161 + 66 = 227\n<answer>227</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Se compran 37 paquetes de 3 lápices y 14 paquetes de 9 lápices. ¿Cuántos lápices se compraron?",
+  "respuesta": 237,
+  "cuenta": "37·3 + 14·9",
+  "antes": "37 paquetes de 3 lápices = 37 * 3 = 111 lápices\n14 paquetes de 9 lápices = 14 * 9 = 126 lápices\n111 + 126 = 237 lápices\n\n<answer>237</answer>",
+  "despues": "37 paquetes de 3 lápices = 37 * 3 = 111 lápices\n14 paquetes de 9 lápices = 14 * 9 = 126 lápices\n111 + 126 = 237 lápices\n<answer>237</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Se compran 38 paquetes de 5 lápices y 28 paquetes de 4 lápices. ¿Cuántos lápices se compraron?",
+  "respuesta": 302,
+  "cuenta": "38·5 + 28·4",
+  "antes": "38 * 5 + 28 * 4 = 190 + 112 = 302. <answer>302</answer>",
+  "despues": "38 * 5 = 190\n28 * 4 = 112\n190 + 112 = 302\n<answer>302</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un edificio tiene 21 pisos con 9 ventanas cada uno. Se limpian 10 ventanas por día durante 5 días. ¿Cuántas ventanas faltan limpiar?",
+  "respuesta": 139,
+  "cuenta": "21·9 − 10·5",
+  "antes": "Primero, vamos a calcular cuántas ventanas se han limpiado en total. Se han limpiado 10 ventanas por día durante 5 días, por lo que:\n\n10 ventanas/día * 5 días = 50 ventanas\n\nAhora, vamos a calcular cuántas ventanas faltan limpiar. Se tienen 9 ventanas por piso, y hay 21 pisos, por lo que:\n\n9 ventanas/piso * 21 pisos = 189 ventanas\n\nAhora, sumamos las ventanas que han sido limpiadas y las ventanas que faltan:\n\n50 ventanas limpiadas + 189 ventanas faltantes = 239 ventanas\n\nPor lo tanto, hay 239 ventanas faltantes que aún no se han limpiado.",
+  "despues": "21 * 9 = 189 ventanas. 10 * 5 = 50 ventanas. 189 - 50 = 139 ventanas. <answer>139</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un edificio tiene 25 pisos con 5 ventanas cada uno. Se limpian 23 ventanas por día durante 3 días. ¿Cuántas ventanas faltan limpiar?",
+  "respuesta": 56,
+  "cuenta": "25·5 − 23·3",
+  "antes": "Primero, vamos a calcular cuántas ventanas se han limpiado en total. Se han limpiado 23 ventanas por día durante 3 días, por lo que:\n\n23 ventanas/día * 3 días = 69 ventanas\n\nAhora, vamos a calcular cuántas ventanas faltan limpiar. Se tienen 25 pisos, y se han limpiado 69 ventanas, por lo que:\n\n25 pisos - 69 ventanas = -44 ventanas\n\nPor lo tanto, hay 44 ventanas que aún no han sido limpiadas.",
+  "despues": "25 * 5 = 125 ventanas. 23 * 3 = 69 ventanas. 125 - 69 = 56 ventanas. <answer>56</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Se compran 24 paquetes de 4 lápices y 18 paquetes de 8 lápices. ¿Cuántos lápices se compraron?",
+  "respuesta": 240,
+  "cuenta": "24·4 + 18·8",
+  "antes": "Primero, vamos a calcular cuántos paquetes de 4 lápices hay en total:\n\n24 paquetes * 4 lápices/paquete = 96 lápices\n\nLuego, vamos a calcular cuántos paquetes de 8 lápices hay en total:\n\n18 paquetes * 8 lápices/paquete = 144 lápices\n\nAhora, sumamos ambas cantidades:\n\n96 + 144 = 240 lápices\n\nPor lo tanto, se compraron 240 lápices.",
+  "despues": "24 paquetes de 4 lápices = 24 * 4 = 96 lápices\n18 paquetes de 8 lápices = 18 * 8 = 144 lápices\n96 + 144 = 240 lápices\n<answer>240</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un edificio tiene 29 pisos con 4 ventanas cada uno. Se limpian 14 ventanas por día durante 6 días. ¿Cuántas ventanas faltan limpiar?",
+  "respuesta": 32,
+  "cuenta": "29·4 − 14·6",
+  "antes": "Primero, vamos a calcular cuántas ventanas se han limpiado en total. Se han limpiado 14 ventanas por día durante 6 días, por lo que:\n\n14 ventanas/día * 6 días = 84 ventanas\n\nAhora, vamos a calcular cuántas ventanas faltan limpiar. Se tienen 29 pisos, y se han limpiado 84 ventanas, por lo que:\n\n29 pisos - 84 ventanas = -55 ventanas\n\nPor lo tanto, hay 55 ventanas faltantes que aún no se han limpiado.",
+  "despues": "29 * 4 = 116 ventanas. 14 * 6 = 84 ventanas. 116 - 84 = 32 ventanas. <answer>32</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un edificio tiene 21 pisos con 9 ventanas cada uno. Se limpian 29 ventanas por día durante 6 días. ¿Cuántas ventanas faltan limpiar?",
+  "respuesta": 15,
+  "cuenta": "21·9 − 29·6",
+  "antes": "Primero, vamos a calcular cuántas ventanas se han limpiado en total. Se han limpiado 29 ventanas por día durante 6 días, por lo que:\n\n29 ventanas/día * 6 días = 174 ventanas\n\nAhora, vamos a calcular cuántas ventanas faltan limpiar. Se tienen 9 ventanas por piso, y un edificio tiene 21 pisos, por lo que:\n\n9 ventanas/piso * 21 pisos = 189 ventanas\n\nAhora, sumamos las ventanas que han sido limpiadas y las ventanas que faltan:\n\n174 ventanas limpiadas + 189 ventanas faltantes = 363 ventanas\n\nPor lo tanto, hay 363 ventanas que faltan limpiar.",
+  "despues": "21 * 9 = 189. 189 - 29 = 160. 160 / 6 = 26.44. Por lo tanto, hay 26 ventanas faltantes. <answer>26</answer>",
+  "r_antes": 0.0,
+  "r_despues": 0.5
+ },
+ {
+  "pregunta": "Se compran 34 paquetes de 9 lápices y 24 paquetes de 3 lápices. ¿Cuántos lápices se compraron?",
+  "respuesta": 378,
+  "cuenta": "34·9 + 24·3",
+  "antes": "Para resolver este problema, primero necesitamos calcular cuántos paquetes de lápices hay en total. \n\n1. Se compran 34 paquetes de 9 lápices.\n2. Se compran 24 paquetes de 3 lápices.\n\nPara calcular el total de paquetes, multiplicamos las cantidades por 2 (porque hay dos tipos de paquetes):\n\n34 paquetes * 2 = 68 paquetes\n\nAhora, para calcular cuántos lápices hay en total, multiplicamos el número de paquetes por el número de lápices en cada paquete:\n\n68 paquetes * 9 lápices/paquete = 612 lápices\n\nPor lo tanto, se compraron 612 lápices en total.",
+  "despues": "34 paquetes de 9 lápices = 34 * 9 = 306 lápices\n24 paquetes de 3 lápices = 24 * 3 = 72 lápices\nTotal de lápices comprados = 306 + 72 = 378 lápices\n<answer>378</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un estante tiene 34 cajas de 3 tornillos. Se usan 7 tornillos y después llegan 6 cajas más de 3. ¿Cuántos tornillos hay ahora?",
+  "respuesta": 113,
+  "cuenta": "34·3 − 7 + 6·3",
+  "antes": "Antes de usar los tornillos, hay 34 cajas de 3 tornillos, lo que significa 34 * 3 = 102 tornillos. Después de usar 7 tornillos, queda 102 - 7 = 95 tornillos. Después de que llegan 6 más de 3, hay 95 + 6 = 101 tornillos. <answer>101</answer>",
+  "despues": "34 * 3 = 102 tornillos. 102 - 7 = 95 tornillos. 95 + 6 * 3 = 95 + 18 = 113 tornillos. <answer>113</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una fábrica arma 14 sillas por hora durante 8 horas y después 8 sillas por hora durante 8 horas. ¿Cuántas sillas arma?",
+  "respuesta": 176,
+  "cuenta": "14·8 + 8·8",
+  "antes": "14 + 8 + 8 = 30 sillas.",
+  "despues": "14 * 8 + 8 * 8 = 112 + 64 = 176 sillas. <answer>176</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un estante tiene 15 cajas de 3 tornillos. Se usan 25 tornillos y después llegan 8 cajas más de 3. ¿Cuántos tornillos hay ahora?",
+  "respuesta": 44,
+  "cuenta": "15·3 − 25 + 8·3",
+  "antes": "15 * 3 = 45 tornillos. 45 + 25 = 70 tornillos. 70 + 8 = 78 tornillos. <answer>78</answer>",
+  "despues": "15 * 3 = 45 tornillos. 45 - 25 = 20 tornillos. 20 + 8 * 3 = 20 + 24 = 44 tornillos. <answer>44</answer>",
+  "r_antes": 0.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Un estante tiene 32 cajas de 8 tornillos. Se usan 5 tornillos y después llegan 4 cajas más de 8. ¿Cuántos tornillos hay ahora?",
+  "respuesta": 283,
+  "cuenta": "32·8 − 5 + 4·8",
+  "antes": "<answer>16</answer>",
+  "despues": "32 cajas * 8 tornillos/caja = 256 tornillos.\n5 tornillos + 4 cajas * 8 tornillos/caja = 5 * 8 + 4 * 8 = 40 + 32 = 72 tornillos.\n256 - 5 = 251 tornillos.\n<answer>251</answer>",
+  "r_antes": 0.0,
+  "r_despues": 0.5
+ },
+ {
+  "pregunta": "Se compran 35 paquetes de 5 lápices y 20 paquetes de 8 lápices. ¿Cuántos lápices se compraron?",
+  "respuesta": 335,
+  "cuenta": "35·5 + 20·8",
+  "antes": "35 * 5 + 20 * 8 = 175 + 160 = <answer>335</answer>",
+  "despues": "35 * 5 = 175\n20 * 8 = 160\n175 + 160 = 335\n<answer>335</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Se compran 42 paquetes de 9 lápices y 24 paquetes de 8 lápices. ¿Cuántos lápices se compraron?",
+  "respuesta": 570,
+  "cuenta": "42·9 + 24·8",
+  "antes": "Para resolver este problema, primero necesitamos calcular cuántos paquetes de 9 lápices hay en total, y luego multiplicar por 9, ya que cada paquete de 9 lápices es un paquete de 9 lápices. Luego, para calcular cuántos paquetes de 8 lápices hay en total, multiplicamos por 8. Finalmente, sumamos ambas cantidades para obtener el total de lápices comprados.\n\n1. Cantidad de paquetes de 9 lápices: 42\n2. Cantidad de paquetes de 8 lápices: 24\n3. Cantidad de paquetes de 9 lápices: 42\n4. Cantidad de paquetes de 8 lápices: 24\n5. Cantidad de paquetes de 9 lápices: 42\n6.",
+  "despues": "42 paquetes de 9 lápices = 42 * 9 = 378 lápices\n24 paquetes de 8 lápices = 24 * 8 = 192 lápices\n378 + 192 = 570 lápices\n<answer>570</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Una fábrica arma 24 sillas por hora durante 9 horas y después 22 sillas por hora durante 5 horas. ¿Cuántas sillas arma?",
+  "respuesta": 326,
+  "cuenta": "24·9 + 22·5",
+  "antes": "24 + 22 = 46 sillas.",
+  "despues": "24 * 9 = 216 sillas durante las primeras 9 horas.\n22 * 5 = 110 sillas durante las siguientes 5 horas.\n216 + 110 = 326 sillas total.\n\n<answer>326</answer>",
+  "r_antes": 0.0,
+  "r_despues": 1.5
+ },
+ {
+  "pregunta": "Se compran 13 paquetes de 5 lápices y 25 paquetes de 6 lápices. ¿Cuántos lápices se compraron?",
+  "respuesta": 215,
+  "cuenta": "13·5 + 25·6",
+  "antes": "13 * 5 + 25 * 6 = 65 + 150 = 215 lápices. <answer>215</answer>",
+  "despues": "13 * 5 = 65\n25 * 6 = 150\n65 + 150 = 215\n<answer>215</answer>",
+  "r_antes": 1.5,
+  "r_despues": 1.5
+ }
+]

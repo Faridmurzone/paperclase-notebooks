@@ -1,0 +1,89 @@
+{
+ "pregunta": "Explicá en tres frases cómo funciona un faro.",
+ "configs": [
+  {
+   "config": "float16",
+   "bits": null,
+   "grupo": null,
+   "simetrico": true,
+   "capas": 0,
+   "ppl": 14.303306742476684,
+   "bytes": 988065792,
+   "tok_s": 123.61639290475932,
+   "t_decode_tok": 0.00808954198146239,
+   "respuesta": "Un faro es un dispositivo que permite al usuario ver el exterior de una estructura o lugar de manera visual. Aquí te explico cómo funciona un faro:\n\n1. Función principal:"
+  },
+  {
+   "config": "int8 por fila",
+   "bits": 8,
+   "grupo": null,
+   "simetrico": true,
+   "capas": 168,
+   "ppl": 14.373982721378216,
+   "bytes": 630847824,
+   "tok_s": 26.106649798339866,
+   "t_decode_tok": 0.03830441698664799,
+   "respuesta": "Un faro es un dispositivo que permite al usuario ver el exterior de una estructura o lugar de manera visual. Aquí te explico cómo funciona un faro:\n\n1. Función principal:"
+  },
+  {
+   "config": "int4 por fila",
+   "bits": 4,
+   "grupo": null,
+   "simetrico": true,
+   "capas": 168,
+   "ppl": 42.07018738236909,
+   "bytes": 451934544,
+   "tok_s": 19.940643488107153,
+   "t_decode_tok": 0.05014883299008943,
+   "respuesta": " Aquí tienes la explicación en tres frases cómo un forca (método) funciona:\n\n  1. Causión: El forca (método) está en acción"
+  },
+  {
+   "config": "int4 g128",
+   "bits": 4,
+   "grupo": 128,
+   "simetrico": true,
+   "capas": 168,
+   "ppl": 22.909102897063566,
+   "bytes": 456917328,
+   "tok_s": 19.791316789934427,
+   "t_decode_tok": 0.05052720900857821,
+   "respuesta": "Un faro es una herramienta útil que permite comunicar con otros individuos o grupos. Aquí está una explicación detallada:\n\n1. Función básica: El faro es una"
+  },
+  {
+   "config": "int4 g32",
+   "bits": 4,
+   "grupo": 32,
+   "simetrico": true,
+   "capas": 168,
+   "ppl": 19.631500016176616,
+   "bytes": 473690448,
+   "tok_s": 19.968167144808824,
+   "t_decode_tok": 0.05007970900624059,
+   "respuesta": "Un faro es una estructura de ladrillo que se utiliza para iluminar la vía o el camino. Aquí te explico cómo funciona:\n\n1. El Faro: Es"
+  },
+  {
+   "config": "int4 g32 asim",
+   "bits": 4,
+   "grupo": 32,
+   "simetrico": false,
+   "capas": 168,
+   "ppl": 16.726677819709927,
+   "bytes": 496054272,
+   "tok_s": 16.641715471625577,
+   "t_decode_tok": 0.06008995897718705,
+   "respuesta": "Un faro es un dispositivo que permite al usuario ver el mundo a través de la luz. Aquí está cómo funciona un faro:\n\n1. El faro se construye con materiales de"
+  },
+  {
+   "config": "int3 g32 (en 4 bits)",
+   "bits": 3,
+   "grupo": 32,
+   "simetrico": true,
+   "capas": 168,
+   "ppl": 104.2379288469341,
+   "bytes": 473690448,
+   "tok_s": 19.82311164403969,
+   "t_decode_tok": 0.05044616697705351,
+   "respuesta": ")************************************************************************2222"
+  }
+ ]
+}

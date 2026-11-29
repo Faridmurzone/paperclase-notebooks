@@ -1,0 +1,20 @@
+W1114 02:10:19.514000 38880 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 11036.86it/s]
+n=128: cache 9.0 MiB
+n=256: cache 18.0 MiB
+n=512: cache 36.0 MiB
+n=1024: cache 72.0 MiB
+n=1536: cache 108.0 MiB
+n=2040: cache 143.4 MiB
+decode listo
+prefill rep 1
+prefill rep 2
+prefill rep 3
+prefill rep 4
+prefill rep 5
+n=  128  decode    9.00 ms  prefill     34.4 ms  kv    9.0 MiB
+n=  256  decode    9.21 ms  prefill     55.7 ms  kv   18.0 MiB
+n=  512  decode   10.17 ms  prefill    105.8 ms  kv   36.0 MiB
+n= 1024  decode   11.09 ms  prefill    216.9 ms  kv   72.0 MiB
+n= 1536  decode   13.22 ms  prefill    331.3 ms  kv  108.0 MiB
+n= 2040  decode   12.53 ms  prefill    475.2 ms  kv  143.4 MiB

@@ -1,0 +1,12 @@
+tokens= 9,600,000 unicos= 9,600,000 N=  793,344 final=1.4310 mejor=1.4310 17.1 s (total 18 s)
+tokens= 9,600,000 unicos= 4,800,000 N=  793,344 final=1.4664 mejor=1.4664 17.5 s (total 36 s)
+tokens= 9,600,000 unicos= 2,400,000 N=  793,344 final=1.5021 mejor=1.5021 18.7 s (total 55 s)
+tokens= 9,600,000 unicos= 1,200,000 N=  793,344 final=1.5793 mejor=1.5793 18.6 s (total 73 s)
+tokens= 9,600,000 unicos=   600,000 N=  793,344 final=1.6938 mejor=1.6938 18.7 s (total 92 s)
+tokens= 9,600,000 unicos=   300,000 N=  793,344 final=1.9987 mejor=1.9218 18.6 s (total 111 s)
+tokens= 9,600,000 unicos=   150,000 N=  793,344 final=2.5226 mejor=2.1033 18.6 s (total 130 s)
+tokens= 9,600,000 unicos= 9,600,000 N=2,244,352 final=1.3202 mejor=1.3202 39.7 s (total 169 s)
+tokens= 9,600,000 unicos= 2,400,000 N=2,244,352 final=1.3999 mejor=1.3999 38.4 s (total 208 s)
+tokens= 9,600,000 unicos=   600,000 N=2,244,352 final=1.7056 mejor=1.6813 38.4 s (total 246 s)
+tokens= 9,600,000 unicos=   150,000 N=2,244,352 final=3.0248 mejor=2.1062 39.5 s (total 286 s)
+EP05 TERMINADO

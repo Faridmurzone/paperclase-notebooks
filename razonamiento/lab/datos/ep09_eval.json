@@ -1,0 +1,29 @@
+{
+ "antes": {
+  "greedy": {
+   "acierto": 0.25,
+   "acierto_laxo": 0.34375,
+   "formato": 0.453125,
+   "largo": 65.03125,
+   "truncadas": 0.03125
+  },
+  "pass_k": 0.5625,
+  "maj_k": 0.375,
+  "pass_1": 0.140625
+ },
+ "despues": {
+  "greedy": {
+   "acierto": 0.953125,
+   "acierto_laxo": 0.953125,
+   "formato": 1.0,
+   "largo": 54.03125,
+   "truncadas": 0.0
+  },
+  "pass_k": 1.0,
+  "maj_k": 0.96875,
+  "pass_1": 0.828125
+ },
+ "n_eval": 64,
+ "n_passk": 32,
+ "k": 8
+}

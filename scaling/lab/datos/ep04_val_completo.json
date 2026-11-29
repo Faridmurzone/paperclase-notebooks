@@ -1,0 +1,86 @@
+[
+ {
+  "cfg": {
+   "n_layer": 2,
+   "d_model": 16,
+   "n_head": 2,
+   "tokens": 40000000,
+   "lr": 0.019765,
+   "evals": 60
+  },
+  "N": 6592,
+  "loss_val_completo": 1.8474779317366157
+ },
+ {
+  "cfg": {
+   "n_layer": 2,
+   "d_model": 32,
+   "n_head": 2,
+   "tokens": 40000000,
+   "lr": 0.008783,
+   "evals": 60
+  },
+  "N": 25472,
+  "loss_val_completo": 1.528932318867216
+ },
+ {
+  "cfg": {
+   "n_layer": 3,
+   "d_model": 48,
+   "n_head": 3,
+   "tokens": 40000000,
+   "lr": 0.004265,
+   "evals": 60
+  },
+  "N": 84912,
+  "loss_val_completo": 1.34406069193965
+ },
+ {
+  "cfg": {
+   "n_layer": 4,
+   "d_model": 80,
+   "n_head": 4,
+   "tokens": 40000000,
+   "lr": 0.001955,
+   "evals": 60
+  },
+  "N": 311520,
+  "loss_val_completo": 1.1611492436920934
+ },
+ {
+  "cfg": {
+   "n_layer": 4,
+   "d_model": 128,
+   "n_head": 4,
+   "tokens": 40000000,
+   "lr": 0.0015,
+   "evals": 60
+  },
+  "N": 793344,
+  "loss_val_completo": 1.0973809159208672
+ },
+ {
+  "cfg": {
+   "n_layer": 6,
+   "d_model": 176,
+   "n_head": 4,
+   "tokens": 40000000,
+   "lr": 0.0015,
+   "evals": 60
+  },
+  "N": 2244352,
+  "loss_val_completo": 1.0054029645782827
+ },
+ {
+  "cfg": {
+   "n_layer": 6,
+   "d_model": 256,
+   "n_head": 8,
+   "tokens": 40000000,
+   "lr": 0.0015,
+   "evals": 60
+  },
+  "N": 4739072,
+  "loss_val_completo": 0.994614975884744
+ }
+]

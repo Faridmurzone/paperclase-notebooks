@@ -1,0 +1,76 @@
+LoRA: 8,798,208 entrenables de 502,830,976  · train 2994 · eval 64
+eval paso 0: {'acierto': 0.25, 'acierto_laxo': 0.34375, 'formato': 0.453125, 'largo': 65.03125, 'truncadas': 0.03125}  (12s)
+paso=1 reward=0.5078 formato=0.4219 acierto=0.2969 largo=75.22 truncadas=0 kl=0.001145 recortados=0.006399 ratio_min=0.2078 ratio_max=2.324 grupos_mixtos=8 t_gen=13.98 t_total=37.97 mem_gb=2.948 ratio_dif_paso1=0.0001106
+paso=2 reward=0.4922 formato=0.5156 acierto=0.2344 largo=79.81 truncadas=0.03125 kl=0.003327 recortados=0.002556 ratio_min=0.6059 ratio_max=1.517 grupos_mixtos=8 t_gen=15.11 t_total=32.72 mem_gb=2.988
+paso=3 reward=0.7188 formato=0.6562 acierto=0.3906 largo=79.22 truncadas=0 kl=0.002692 recortados=0.004095 ratio_min=0.5949 ratio_max=1.613 grupos_mixtos=8 t_gen=14.11 t_total=30.98 mem_gb=3.007
+paso=4 reward=0.6797 formato=0.7656 acierto=0.2969 largo=76.05 truncadas=0.01562 kl=0.005498 recortados=0.001024 ratio_min=0.7854 ratio_max=1.472 grupos_mixtos=8 t_gen=14.97 t_total=33.91 mem_gb=3.015
+paso=5 reward=0.7656 formato=0.8125 acierto=0.3594 largo=77.38 truncadas=0.03125 kl=0.01851 recortados=0.0007116 ratio_min=0.6948 ratio_max=1.233 grupos_mixtos=7 t_gen=14.19 t_total=29.81 mem_gb=3.028
+eval paso 5: {'acierto': 0.46875, 'acierto_laxo': 0.484375, 'formato': 0.890625, 'largo': 62.65625, 'truncadas': 0.0}
+paso=6 reward=0.8359 formato=0.7344 acierto=0.4688 largo=76.83 truncadas=0.04688 kl=0.0159 recortados=0.00131 ratio_min=0.7196 ratio_max=1.264 grupos_mixtos=8 t_gen=14.59 t_total=32.16 mem_gb=3.047
+paso=7 reward=0.9766 formato=0.8906 acierto=0.5312 largo=68 truncadas=0 kl=0.0237 recortados=0.0006564 ratio_min=0.6693 ratio_max=1.145 grupos_mixtos=8 t_gen=13.86 t_total=28.73 mem_gb=3.047
+paso=8 reward=1.094 formato=0.9688 acierto=0.6094 largo=61.23 truncadas=0.01562 kl=0.01599 recortados=0 ratio_min=0.884 ratio_max=1.151 grupos_mixtos=6 t_gen=15.99 t_total=31.01 mem_gb=3.036
+paso=9 reward=1.117 formato=0.9531 acierto=0.6406 largo=54.27 truncadas=0 kl=0.03777 recortados=0.004964 ratio_min=0.7718 ratio_max=1.372 grupos_mixtos=6 t_gen=12.03 t_total=24.38 mem_gb=3.049
+paso=10 reward=1.031 formato=0.9688 acierto=0.5469 largo=82.19 truncadas=0.01562 kl=0.01616 recortados=0 ratio_min=0.8101 ratio_max=1.155 grupos_mixtos=5 t_gen=16.93 t_total=34.64 mem_gb=3.053
+eval paso 10: {'acierto': 0.59375, 'acierto_laxo': 0.59375, 'formato': 1.0, 'largo': 73.171875, 'truncadas': 0.0}
+paso=11 reward=1.047 formato=0.9062 acierto=0.5938 largo=78.55 truncadas=0.01562 kl=0.01643 recortados=0 ratio_min=0.8209 ratio_max=1.133 grupos_mixtos=6 t_gen=17.24 t_total=34.38 mem_gb=3.053
+paso=12 reward=0.9531 formato=0.9688 acierto=0.4688 largo=61.88 truncadas=0 kl=0.03049 recortados=0.001388 ratio_min=0.7283 ratio_max=1.283 grupos_mixtos=5 t_gen=13.04 t_total=27.52 mem_gb=3.053
+paso=13 reward=1.086 formato=0.9219 acierto=0.625 largo=69.95 truncadas=0 kl=0.02965 recortados=0 ratio_min=0.8687 ratio_max=1.126 grupos_mixtos=8 t_gen=14.27 t_total=34.46 mem_gb=3.064
+paso=14 reward=1.219 formato=0.9688 acierto=0.7344 largo=74.12 truncadas=0 kl=0.03119 recortados=0 ratio_min=0.8546 ratio_max=1.186 grupos_mixtos=6 t_gen=15.62 t_total=30.76 mem_gb=3.053
+paso=15 reward=1.172 formato=0.9688 acierto=0.6875 largo=68.36 truncadas=0 kl=0.02609 recortados=0 ratio_min=0.8317 ratio_max=1.061 grupos_mixtos=5 t_gen=10.55 t_total=29.68 mem_gb=3.043
+eval paso 15: {'acierto': 0.640625, 'acierto_laxo': 0.640625, 'formato': 1.0, 'largo': 63.734375, 'truncadas': 0.0}
+paso=16 reward=1.273 formato=0.9844 acierto=0.7812 largo=65.52 truncadas=0 kl=0.04317 recortados=0.0002076 ratio_min=0.7982 ratio_max=1.16 grupos_mixtos=3 t_gen=14.45 t_total=31.87 mem_gb=3.051
+paso=17 reward=1.188 formato=0.9688 acierto=0.7031 largo=65.75 truncadas=0 kl=0.02686 recortados=0 ratio_min=0.8087 ratio_max=1.126 grupos_mixtos=4 t_gen=8.335 t_total=19.04 mem_gb=3.078
+paso=18 reward=1.266 formato=1 acierto=0.7656 largo=61.52 truncadas=0 kl=0.03247 recortados=0.0002495 ratio_min=0.7541 ratio_max=1.181 grupos_mixtos=6 t_gen=8.955 t_total=20.81 mem_gb=3.072
+paso=19 reward=1.172 formato=0.9688 acierto=0.6875 largo=64 truncadas=0 kl=0.04421 recortados=0.0001959 ratio_min=0.7915 ratio_max=1.173 grupos_mixtos=3 t_gen=14.46 t_total=26.14 mem_gb=3.045
+paso=20 reward=1.125 formato=1 acierto=0.625 largo=57.2 truncadas=0 kl=0.04665 recortados=0.0005073 ratio_min=0.7266 ratio_max=1.215 grupos_mixtos=3 t_gen=14.75 t_total=25.45 mem_gb=3.062
+eval paso 20: {'acierto': 0.6875, 'acierto_laxo': 0.6875, 'formato': 0.984375, 'largo': 63.09375, 'truncadas': 0.0}
+paso=21 reward=1.117 formato=0.9844 acierto=0.625 largo=62.78 truncadas=0 kl=0.04078 recortados=0 ratio_min=0.8911 ratio_max=1.063 grupos_mixtos=3 t_gen=10.35 t_total=22.23 mem_gb=3.026
+paso=22 reward=1.336 formato=0.9844 acierto=0.8438 largo=59.31 truncadas=0 kl=0.146 recortados=0.0002809 ratio_min=0.7575 ratio_max=1.129 grupos_mixtos=5 t_gen=14.84 t_total=28.03 mem_gb=3.026
+paso=23 reward=1.094 formato=1 acierto=0.5938 largo=59.88 truncadas=0 kl=0.05421 recortados=0 ratio_min=0.9085 ratio_max=1.099 grupos_mixtos=6 t_gen=8.665 t_total=21.42 mem_gb=3.047
+paso=24 reward=1.273 formato=0.9844 acierto=0.7812 largo=66.56 truncadas=0.01562 kl=0.03091 recortados=0 ratio_min=0.8764 ratio_max=1.096 grupos_mixtos=5 t_gen=16.32 t_total=28.2 mem_gb=3.053
+paso=25 reward=1.336 formato=0.9844 acierto=0.8438 largo=56.52 truncadas=0 kl=0.2332 recortados=0 ratio_min=0.9056 ratio_max=1.102 grupos_mixtos=4 t_gen=8.672 t_total=18.6 mem_gb=3.062
+eval paso 25: {'acierto': 0.828125, 'acierto_laxo': 0.828125, 'formato': 1.0, 'largo': 62.40625, 'truncadas': 0.0}
+paso=26 reward=1.211 formato=0.9844 acierto=0.7188 largo=65.19 truncadas=0 kl=0.04269 recortados=0 ratio_min=0.9015 ratio_max=1.077 grupos_mixtos=4 t_gen=8.868 t_total=19.5 mem_gb=3.062
+paso=27 reward=1.305 formato=0.9844 acierto=0.8125 largo=59.25 truncadas=0 kl=0.05394 recortados=0.0002927 ratio_min=0.6615 ratio_max=1.123 grupos_mixtos=3 t_gen=7.577 t_total=18.91 mem_gb=3.055
+paso=28 reward=1.039 formato=0.9844 acierto=0.5469 largo=64.66 truncadas=0 kl=0.03961 recortados=0 ratio_min=0.8068 ratio_max=1.094 grupos_mixtos=3 t_gen=9.054 t_total=20 mem_gb=3.055
+paso=29 reward=1.055 formato=0.9844 acierto=0.5625 largo=63.08 truncadas=0 kl=0.03787 recortados=0.0007611 ratio_min=0.7213 ratio_max=1.232 grupos_mixtos=7 t_gen=8.31 t_total=19.7 mem_gb=3.062
+paso=30 reward=1.234 formato=1 acierto=0.7344 largo=52.59 truncadas=0 kl=0.03665 recortados=0.0005949 ratio_min=0.7491 ratio_max=1.256 grupos_mixtos=4 t_gen=5.84 t_total=15.33 mem_gb=3.078
+eval paso 30: {'acierto': 0.84375, 'acierto_laxo': 0.84375, 'formato': 1.0, 'largo': 57.203125, 'truncadas': 0.0}
+paso=31 reward=1.375 formato=1 acierto=0.875 largo=57.7 truncadas=0 kl=0.05562 recortados=0.003323 ratio_min=0.7696 ratio_max=1.349 grupos_mixtos=4 t_gen=6.25 t_total=16.43 mem_gb=3.078
+paso=32 reward=1.195 formato=0.9844 acierto=0.7031 largo=54.84 truncadas=0 kl=0.3741 recortados=0.0021 ratio_min=0.4138 ratio_max=1.304 grupos_mixtos=4 t_gen=8.597 t_total=19.77 mem_gb=3.072
+paso=33 reward=1.469 formato=1 acierto=0.9688 largo=48.44 truncadas=0 kl=0.05409 recortados=0 ratio_min=0.8586 ratio_max=1.186 grupos_mixtos=1 t_gen=7.034 t_total=17.36 mem_gb=3.062
+paso=34 reward=1.453 formato=1 acierto=0.9531 largo=48.25 truncadas=0 kl=0.06896 recortados=0.0002983 ratio_min=0.8242 ratio_max=1.257 grupos_mixtos=3 t_gen=7.62 t_total=16.12 mem_gb=3.062
+paso=35 reward=1.43 formato=0.9844 acierto=0.9375 largo=44.03 truncadas=0 kl=0.07608 recortados=0.002418 ratio_min=0.6681 ratio_max=1.338 grupos_mixtos=2 t_gen=4.295 t_total=12.62 mem_gb=3.068
+eval paso 35: {'acierto': 0.828125, 'acierto_laxo': 0.828125, 'formato': 0.984375, 'largo': 45.015625, 'truncadas': 0.0}
+paso=36 reward=1.344 formato=1 acierto=0.8438 largo=48.84 truncadas=0 kl=0.05591 recortados=0.0003858 ratio_min=0.8314 ratio_max=1.239 grupos_mixtos=1 t_gen=6.554 t_total=17.1 mem_gb=3.064
+paso=37 reward=1.07 formato=0.9844 acierto=0.5781 largo=41.98 truncadas=0 kl=0.09615 recortados=0.001616 ratio_min=0.8363 ratio_max=1.225 grupos_mixtos=3 t_gen=8.764 t_total=20.21 mem_gb=3.049
+paso=38 reward=1.266 formato=1 acierto=0.7656 largo=46.62 truncadas=0 kl=0.05707 recortados=0.001681 ratio_min=0.6842 ratio_max=1.291 grupos_mixtos=5 t_gen=6.033 t_total=17.09 mem_gb=3.068
+paso=39 reward=1.32 formato=0.9844 acierto=0.8281 largo=54.52 truncadas=0.01562 kl=0.07276 recortados=0.001394 ratio_min=0.6097 ratio_max=1.456 grupos_mixtos=2 t_gen=16.11 t_total=28.2 mem_gb=3.053
+paso=40 reward=1.305 formato=0.9844 acierto=0.8125 largo=39.44 truncadas=0 kl=0.1158 recortados=0.0007577 ratio_min=0.7501 ratio_max=1.392 grupos_mixtos=5 t_gen=6.426 t_total=16.77 mem_gb=3.045
+eval paso 40: {'acierto': 0.875, 'acierto_laxo': 0.875, 'formato': 0.984375, 'largo': 40.921875, 'truncadas': 0.0}
+paso=41 reward=1.328 formato=1 acierto=0.8281 largo=45.08 truncadas=0 kl=0.2056 recortados=0.001302 ratio_min=0.8185 ratio_max=1.501 grupos_mixtos=3 t_gen=6.464 t_total=16.74 mem_gb=3.045
+paso=42 reward=1.047 formato=1 acierto=0.5469 largo=50.22 truncadas=0 kl=0.08969 recortados=0.001194 ratio_min=0.8158 ratio_max=1.249 grupos_mixtos=3 t_gen=6.752 t_total=17.75 mem_gb=3.053
+paso=43 reward=1.047 formato=0.9375 acierto=0.5781 largo=46.5 truncadas=0 kl=0.1095 recortados=0.0006497 ratio_min=0.8324 ratio_max=1.324 grupos_mixtos=4 t_gen=7.059 t_total=17.95 mem_gb=3.053
+paso=44 reward=1.148 formato=0.9844 acierto=0.6562 largo=48.8 truncadas=0 kl=0.08724 recortados=0.001924 ratio_min=0.7934 ratio_max=1.286 grupos_mixtos=4 t_gen=8.017 t_total=19.15 mem_gb=3.049
+paso=45 reward=1.289 formato=0.9844 acierto=0.7969 largo=51.86 truncadas=0 kl=0.06088 recortados=0 ratio_min=0.9132 ratio_max=1.198 grupos_mixtos=1 t_gen=8.098 t_total=17.67 mem_gb=3.062
+eval paso 45: {'acierto': 0.90625, 'acierto_laxo': 0.90625, 'formato': 1.0, 'largo': 46.09375, 'truncadas': 0.0}
+paso=46 reward=1.047 formato=0.9688 acierto=0.5625 largo=50.61 truncadas=0 kl=0.05716 recortados=0.001051 ratio_min=0.7245 ratio_max=1.38 grupos_mixtos=5 t_gen=5.901 t_total=16.76 mem_gb=3.062
+paso=47 reward=1.25 formato=0.9375 acierto=0.7812 largo=47.45 truncadas=0 kl=0.1631 recortados=0.001364 ratio_min=0.8859 ratio_max=1.375 grupos_mixtos=4 t_gen=7.531 t_total=17.96 mem_gb=3.07
+paso=48 reward=1.219 formato=0.9688 acierto=0.7344 largo=51.33 truncadas=0 kl=0.05717 recortados=0.0009679 ratio_min=0.7443 ratio_max=1.316 grupos_mixtos=4 t_gen=12.48 t_total=24.13 mem_gb=3.078
+paso=49 reward=1.289 formato=0.9844 acierto=0.7969 largo=54.59 truncadas=0 kl=0.02365 recortados=0.0002525 ratio_min=0.9051 ratio_max=1.225 grupos_mixtos=3 t_gen=8.146 t_total=20.58 mem_gb=3.053
+paso=50 reward=1.227 formato=0.9844 acierto=0.7344 largo=54.33 truncadas=0 kl=0.04972 recortados=0.0003012 ratio_min=0.759 ratio_max=1.06 grupos_mixtos=4 t_gen=12.84 t_total=26.32 mem_gb=3.049
+eval paso 50: {'acierto': 0.890625, 'acierto_laxo': 0.890625, 'formato': 1.0, 'largo': 54.78125, 'truncadas': 0.0}
+paso=51 reward=1.164 formato=0.9844 acierto=0.6719 largo=63.98 truncadas=0 kl=0.05449 recortados=0.0002399 ratio_min=0.7744 ratio_max=1.117 grupos_mixtos=6 t_gen=12.57 t_total=28.57 mem_gb=3.057
+paso=52 reward=1.344 formato=0.9688 acierto=0.8594 largo=58.41 truncadas=0 kl=0.06238 recortados=0 ratio_min=0.8589 ratio_max=1.099 grupos_mixtos=5 t_gen=10.33 t_total=22.89 mem_gb=3.059
+paso=53 reward=1.266 formato=0.9375 acierto=0.7969 largo=53.77 truncadas=0 kl=0.05469 recortados=0.001331 ratio_min=0.7895 ratio_max=1.331 grupos_mixtos=4 t_gen=10.31 t_total=22.01 mem_gb=3.053
+paso=54 reward=1.453 formato=1 acierto=0.9531 largo=53.86 truncadas=0 kl=0.08333 recortados=0.0008467 ratio_min=0.7088 ratio_max=1.212 grupos_mixtos=3 t_gen=10.07 t_total=20.65 mem_gb=3.055
+paso=55 reward=1.281 formato=1 acierto=0.7812 largo=55.59 truncadas=0 kl=0.04671 recortados=0 ratio_min=0.8375 ratio_max=1.12 grupos_mixtos=4 t_gen=9.289 t_total=21.08 mem_gb=3.043
+eval paso 55: {'acierto': 0.984375, 'acierto_laxo': 0.984375, 'formato': 1.0, 'largo': 46.9375, 'truncadas': 0.0}
+paso=56 reward=1.359 formato=1 acierto=0.8594 largo=48.38 truncadas=0 kl=0.05765 recortados=0.000651 ratio_min=0.7951 ratio_max=1.177 grupos_mixtos=3 t_gen=7.51 t_total=19.37 mem_gb=3.026
+paso=57 reward=1.156 formato=0.9688 acierto=0.6719 largo=56.12 truncadas=0 kl=0.07239 recortados=0.0008265 ratio_min=0.6635 ratio_max=1.136 grupos_mixtos=7 t_gen=13.32 t_total=26.55 mem_gb=3.041
+paso=58 reward=1.328 formato=1 acierto=0.8281 largo=56.86 truncadas=0 kl=0.06544 recortados=0 ratio_min=0.9008 ratio_max=1.136 grupos_mixtos=4 t_gen=11.88 t_total=24.51 mem_gb=3.051
+paso=59 reward=1.094 formato=1 acierto=0.5938 largo=57.47 truncadas=0 kl=0.09155 recortados=0 ratio_min=0.8034 ratio_max=1.2 grupos_mixtos=5 t_gen=11.35 t_total=24.28 mem_gb=3.049
+paso=60 reward=1.359 formato=1 acierto=0.8594 largo=60.48 truncadas=0 kl=0.06625 recortados=0 ratio_min=0.889 ratio_max=1.118 grupos_mixtos=3 t_gen=11.62 t_total=25.43 mem_gb=3.055
+eval paso 60: {'acierto': 0.953125, 'acierto_laxo': 0.953125, 'formato': 1.0, 'largo': 54.03125, 'truncadas': 0.0}
+FIN · antes {'pass_k': 0.5625, 'maj_k': 0.375, 'pass_1': 0.140625} {'acierto': 0.25, 'acierto_laxo': 0.34375, 'formato': 0.453125, 'largo': 65.03125, 'truncadas': 0.03125}
+      después {'pass_k': 1.0, 'maj_k': 0.96875, 'pass_1': 0.828125} {'acierto': 0.953125, 'acierto_laxo': 0.953125, 'formato': 1.0, 'largo': 54.03125, 'truncadas': 0.0}

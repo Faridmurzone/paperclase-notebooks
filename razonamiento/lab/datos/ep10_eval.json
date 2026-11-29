@@ -1,0 +1,56 @@
+{
+ "cot": {
+  "antes": {
+   "acierto": 0.0,
+   "acierto_laxo": 0.34375,
+   "formato": 0.0,
+   "largo": 266.140625,
+   "truncadas": 0.125
+  },
+  "antes_ejemplo": "Paso 1: Calculo la cantidad total de hojas\n- 19 paquetes de 7 hojas cada uno: 19 * 7 = 133 hojas\n- 8 hojas sueltas: 8 hojas\n\nTotal de hojas: 133 + 8 = 141 hojas\n\nPaso 2: Calculo la cantidad de hojas en un paquete\n- 19 paquetes de 7 hojas cada uno: 19 * 7 = 133 hojas\n\nPaso 3: Calculo la cantidad de hojas en un paquete con hojas sueltas\n- 8 hojas sueltas: 8 hojas\n\nPaso 4: Sumo las hojas en un paquete con hojas sueltas y en un paquete con 7 hojas\n- 133 hojas (paquete con hojas sueltas) + 8 hojas (paquete con 7 hojas) = 141 hojas\n\nFinalmente, la cantidad total de hojas es 141.",
+  "despues": {
+   "acierto": 0.0,
+   "acierto_laxo": 0.703125,
+   "formato": 0.0,
+   "largo": 194.96875,
+   "truncadas": 0.0
+  },
+  "despues_ejemplo": "Paso 1: Calculo la cantidad total de hojas en los paquetes de 7 hojas.\n- Hay 19 paquetes de 7 hojas.\n- Cada paquete tiene 7 hojas.\n- Por lo tanto, la cantidad total de hojas en los paquetes es: 19 paquetes * 7 hojas/paquete = 133 hojas.\n\nPaso 2: Calculo la cantidad total de hojas en los paquetes de 8 hojas.\n- Hay 19 paquetes de 8 hojas.\n- Cada paquete tiene 8 hojas.\n- Por lo tanto, la cantidad total de hojas en los paquetes es: 19 paquetes * 8 hojas/paquete = 152 hojas.\n\nPaso 3: Sumamos las dos cantidades para obtener la cantidad total de hojas.\n- Cantidad de hojas en los paquetes de 7 hojas: 133 hojas.\n- Cantidad de hojas en los paquetes de 8 hojas: 152 hojas.\n- Total de hojas: 133 hojas + 152 hojas = 285 hojas.\n\nPor lo tanto, hay 285 hojas en total."
+ },
+ "nivel3": {
+  "antes": {
+   "acierto": 0.0625,
+   "acierto_laxo": 0.4375,
+   "formato": 0.09375,
+   "largo": 107.96875,
+   "truncadas": 0.0
+  },
+  "antes_ejemplo": "Primero, vamos a calcular cuántas botellas se han vendido. Se venden 18 botellas. \n\n24 cajas de 9 botellas se venden: 24 * 9 = 216 botellas\n27 cajas de 7 botellas se venden: 27 * 7 = 189 botellas\n\nAhora, sumamos las ventas:\n216 + 189 = 405 botellas\n\nFinalmente, restamos las botellas vendidas a los restantes:\n405 - 18 = 387 botellas\n\nPor lo tanto, quedan 387 botellas.\n\n<answer>387</answer>",
+  "despues": {
+   "acierto": 0.625,
+   "acierto_laxo": 0.625,
+   "formato": 1.0,
+   "largo": 78.125,
+   "truncadas": 0.0
+  },
+  "despues_ejemplo": "24 * 9 + 27 * 7 - 18 = 216 + 189 - 18 = 393 - 18 = 375. <answer>375</answer>"
+ },
+ "laxo_k": {
+  "antes": {
+   "pass_1": 0.25,
+   "maj_k": 0.375,
+   "pass_k": 0.75
+  },
+  "despues": {
+   "pass_1": 0.83203125,
+   "maj_k": 0.96875,
+   "pass_k": 1.0
+  }
+ },
+ "n": {
+  "cot": 64,
+  "nivel3": 32,
+  "passk": 32,
+  "k": 8
+ }
+}

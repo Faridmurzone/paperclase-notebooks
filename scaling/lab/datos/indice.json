@@ -1,0 +1,3344 @@
+[
+{
+"ruta": "__future__.py",
+"inicio": 0,
+"largo": 5218,
+"val": false
+},
+{
+"ruta": "__hello__.py",
+"inicio": 5218,
+"largo": 227,
+"val": false
+},
+{
+"ruta": "__phello__/__init__.py",
+"inicio": 5445,
+"largo": 97,
+"val": false
+},
+{
+"ruta": "__phello__/spam.py",
+"inicio": 5542,
+"largo": 97,
+"val": false
+},
+{
+"ruta": "_aix_support.py",
+"inicio": 5639,
+"largo": 4021,
+"val": false
+},
+{
+"ruta": "_android_support.py",
+"inicio": 9660,
+"largo": 6895,
+"val": false
+},
+{
+"ruta": "_apple_support.py",
+"inicio": 16555,
+"largo": 2256,
+"val": false
+},
+{
+"ruta": "_collections_abc.py",
+"inicio": 18811,
+"largo": 32264,
+"val": false
+},
+{
+"ruta": "_colorize.py",
+"inicio": 51075,
+"largo": 2848,
+"val": false
+},
+{
+"ruta": "_compat_pickle.py",
+"inicio": 53923,
+"largo": 8735,
+"val": false
+},
+{
+"ruta": "_compression.py",
+"inicio": 62658,
+"largo": 5681,
+"val": false
+},
+{
+"ruta": "_ios_support.py",
+"inicio": 68339,
+"largo": 2672,
+"val": false
+},
+{
+"ruta": "_markupbase.py",
+"inicio": 71011,
+"largo": 14653,
+"val": false
+},
+{
+"ruta": "_opcode_metadata.py",
+"inicio": 85664,
+"largo": 9265,
+"val": false
+},
+{
+"ruta": "_osx_support.py",
+"inicio": 94929,
+"largo": 22023,
+"val": false
+},
+{
+"ruta": "_py_abc.py",
+"inicio": 116952,
+"largo": 6189,
+"val": false
+},
+{
+"ruta": "_pydatetime.py",
+"inicio": 123141,
+"largo": 91987,
+"val": false
+},
+{
+"ruta": "_pydecimal.py",
+"inicio": 215128,
+"largo": 227283,
+"val": false
+},
+{
+"ruta": "_pyio.py",
+"inicio": 442411,
+"largo": 93286,
+"val": false
+},
+{
+"ruta": "_pylong.py",
+"inicio": 535697,
+"largo": 11830,
+"val": false
+},
+{
+"ruta": "_pyrepl/__init__.py",
+"inicio": 547527,
+"largo": 925,
+"val": false
+},
+{
+"ruta": "_pyrepl/__main__.py",
+"inicio": 548452,
+"largo": 263,
+"val": false
+},
+{
+"ruta": "_pyrepl/_minimal_curses.py",
+"inicio": 548715,
+"largo": 1844,
+"val": false
+},
+{
+"ruta": "_pyrepl/_threading_handler.py",
+"inicio": 550559,
+"largo": 2170,
+"val": false
+},
+{
+"ruta": "_pyrepl/commands.py",
+"inicio": 552729,
+"largo": 12200,
+"val": false
+},
+{
+"ruta": "_pyrepl/completing_reader.py",
+"inicio": 564929,
+"largo": 10050,
+"val": false
+},
+{
+"ruta": "_pyrepl/console.py",
+"inicio": 574979,
+"largo": 6866,
+"val": false
+},
+{
+"ruta": "_pyrepl/curses.py",
+"inicio": 581845,
+"largo": 1241,
+"val": false
+},
+{
+"ruta": "_pyrepl/fancy_termios.py",
+"inicio": 583086,
+"largo": 2161,
+"val": false
+},
+{
+"ruta": "_pyrepl/historical_reader.py",
+"inicio": 585247,
+"largo": 13240,
+"val": false
+},
+{
+"ruta": "_pyrepl/input.py",
+"inicio": 598487,
+"largo": 3779,
+"val": false
+},
+{
+"ruta": "_pyrepl/keymap.py",
+"inicio": 602266,
+"largo": 6460,
+"val": false
+},
+{
+"ruta": "_pyrepl/main.py",
+"inicio": 608726,
+"largo": 1938,
+"val": false
+},
+{
+"ruta": "_pyrepl/pager.py",
+"inicio": 610664,
+"largo": 5815,
+"val": false
+},
+{
+"ruta": "_pyrepl/reader.py",
+"inicio": 616479,
+"largo": 27712,
+"val": false
+},
+{
+"ruta": "_pyrepl/readline.py",
+"inicio": 644191,
+"largo": 20219,
+"val": false
+},
+{
+"ruta": "_pyrepl/simple_interact.py",
+"inicio": 664410,
+"largo": 5274,
+"val": true
+},
+{
+"ruta": "_pyrepl/trace.py",
+"inicio": 669684,
+"largo": 433,
+"val": false
+},
+{
+"ruta": "_pyrepl/types.py",
+"inicio": 670117,
+"largo": 354,
+"val": false
+},
+{
+"ruta": "_pyrepl/unix_console.py",
+"inicio": 670471,
+"largo": 25481,
+"val": true
+},
+{
+"ruta": "_pyrepl/unix_eventqueue.py",
+"inicio": 695952,
+"largo": 5039,
+"val": false
+},
+{
+"ruta": "_pyrepl/utils.py",
+"inicio": 700991,
+"largo": 2232,
+"val": false
+},
+{
+"ruta": "_pyrepl/windows_console.py",
+"inicio": 703223,
+"largo": 19511,
+"val": false
+},
+{
+"ruta": "_sitebuiltins.py",
+"inicio": 722734,
+"largo": 3128,
+"val": false
+},
+{
+"ruta": "_strptime.py",
+"inicio": 725862,
+"largo": 29382,
+"val": false
+},
+{
+"ruta": "_sysconfigdata__darwin_darwin.py",
+"inicio": 755244,
+"largo": 60016,
+"val": false
+},
+{
+"ruta": "_threading_local.py",
+"inicio": 815260,
+"largo": 7220,
+"val": false
+},
+{
+"ruta": "_weakrefset.py",
+"inicio": 822480,
+"largo": 5893,
+"val": false
+},
+{
+"ruta": "abc.py",
+"inicio": 828373,
+"largo": 6538,
+"val": false
+},
+{
+"ruta": "antigravity.py",
+"inicio": 834911,
+"largo": 500,
+"val": false
+},
+{
+"ruta": "argparse.py",
+"inicio": 835411,
+"largo": 101648,
+"val": false
+},
+{
+"ruta": "ast.py",
+"inicio": 937059,
+"largo": 65446,
+"val": false
+},
+{
+"ruta": "asyncio/__init__.py",
+"inicio": 1002505,
+"largo": 1220,
+"val": false
+},
+{
+"ruta": "asyncio/__main__.py",
+"inicio": 1003725,
+"largo": 6123,
+"val": false
+},
+{
+"ruta": "asyncio/base_events.py",
+"inicio": 1009848,
+"largo": 79917,
+"val": false
+},
+{
+"ruta": "asyncio/base_futures.py",
+"inicio": 1089765,
+"largo": 1974,
+"val": false
+},
+{
+"ruta": "asyncio/base_subprocess.py",
+"inicio": 1091739,
+"largo": 9420,
+"val": false
+},
+{
+"ruta": "asyncio/base_tasks.py",
+"inicio": 1101159,
+"largo": 2672,
+"val": false
+},
+{
+"ruta": "asyncio/constants.py",
+"inicio": 1103831,
+"largo": 1413,
+"val": false
+},
+{
+"ruta": "asyncio/coroutines.py",
+"inicio": 1105244,
+"largo": 3342,
+"val": false
+},
+{
+"ruta": "asyncio/events.py",
+"inicio": 1108586,
+"largo": 29786,
+"val": false
+},
+{
+"ruta": "asyncio/exceptions.py",
+"inicio": 1138372,
+"largo": 1752,
+"val": false
+},
+{
+"ruta": "asyncio/format_helpers.py",
+"inicio": 1140124,
+"largo": 2727,
+"val": false
+},
+{
+"ruta": "asyncio/futures.py",
+"inicio": 1142851,
+"largo": 14157,
+"val": false
+},
+{
+"ruta": "asyncio/locks.py",
+"inicio": 1157008,
+"largo": 20580,
+"val": false
+},
+{
+"ruta": "asyncio/log.py",
+"inicio": 1177588,
+"largo": 124,
+"val": false
+},
+{
+"ruta": "asyncio/mixins.py",
+"inicio": 1177712,
+"largo": 481,
+"val": false
+},
+{
+"ruta": "asyncio/proactor_events.py",
+"inicio": 1178193,
+"largo": 33495,
+"val": false
+},
+{
+"ruta": "asyncio/protocols.py",
+"inicio": 1211688,
+"largo": 6957,
+"val": false
+},
+{
+"ruta": "asyncio/queues.py",
+"inicio": 1218645,
+"largo": 10178,
+"val": false
+},
+{
+"ruta": "asyncio/runners.py",
+"inicio": 1228823,
+"largo": 7230,
+"val": false
+},
+{
+"ruta": "asyncio/selector_events.py",
+"inicio": 1236053,
+"largo": 48173,
+"val": false
+},
+{
+"ruta": "asyncio/sslproto.py",
+"inicio": 1284226,
+"largo": 31869,
+"val": false
+},
+{
+"ruta": "asyncio/staggered.py",
+"inicio": 1316095,
+"largo": 7077,
+"val": false
+},
+{
+"ruta": "asyncio/streams.py",
+"inicio": 1323172,
+"largo": 28481,
+"val": false
+},
+{
+"ruta": "asyncio/subprocess.py",
+"inicio": 1351653,
+"largo": 7737,
+"val": false
+},
+{
+"ruta": "asyncio/taskgroups.py",
+"inicio": 1359390,
+"largo": 10049,
+"val": false
+},
+{
+"ruta": "asyncio/tasks.py",
+"inicio": 1369439,
+"largo": 39757,
+"val": false
+},
+{
+"ruta": "asyncio/threads.py",
+"inicio": 1409196,
+"largo": 790,
+"val": true
+},
+{
+"ruta": "asyncio/timeouts.py",
+"inicio": 1409986,
+"largo": 6062,
+"val": false
+},
+{
+"ruta": "asyncio/transports.py",
+"inicio": 1416048,
+"largo": 10808,
+"val": false
+},
+{
+"ruta": "asyncio/trsock.py",
+"inicio": 1426856,
+"largo": 2475,
+"val": false
+},
+{
+"ruta": "asyncio/unix_events.py",
+"inicio": 1429331,
+"largo": 54416,
+"val": false
+},
+{
+"ruta": "asyncio/windows_events.py",
+"inicio": 1483747,
+"largo": 32630,
+"val": false
+},
+{
+"ruta": "asyncio/windows_utils.py",
+"inicio": 1516377,
+"largo": 5060,
+"val": false
+},
+{
+"ruta": "base64.py",
+"inicio": 1521437,
+"largo": 21630,
+"val": true
+},
+{
+"ruta": "bdb.py",
+"inicio": 1543067,
+"largo": 35343,
+"val": false
+},
+{
+"ruta": "bisect.py",
+"inicio": 1578410,
+"largo": 3423,
+"val": false
+},
+{
+"ruta": "bz2.py",
+"inicio": 1581833,
+"largo": 11969,
+"val": false
+},
+{
+"ruta": "cProfile.py",
+"inicio": 1593802,
+"largo": 6624,
+"val": false
+},
+{
+"ruta": "calendar.py",
+"inicio": 1600426,
+"largo": 26077,
+"val": false
+},
+{
+"ruta": "cmd.py",
+"inicio": 1626503,
+"largo": 15316,
+"val": false
+},
+{
+"ruta": "code.py",
+"inicio": 1641819,
+"largo": 13170,
+"val": false
+},
+{
+"ruta": "codecs.py",
+"inicio": 1654989,
+"largo": 36928,
+"val": false
+},
+{
+"ruta": "codeop.py",
+"inicio": 1691917,
+"largo": 5828,
+"val": false
+},
+{
+"ruta": "collections/__init__.py",
+"inicio": 1697745,
+"largo": 52500,
+"val": false
+},
+{
+"ruta": "colorsys.py",
+"inicio": 1750245,
+"largo": 4062,
+"val": false
+},
+{
+"ruta": "compileall.py",
+"inicio": 1754307,
+"largo": 20665,
+"val": false
+},
+{
+"ruta": "concurrent/__init__.py",
+"inicio": 1774972,
+"largo": 38,
+"val": false
+},
+{
+"ruta": "concurrent/futures/__init__.py",
+"inicio": 1775010,
+"largo": 1583,
+"val": false
+},
+{
+"ruta": "concurrent/futures/_base.py",
+"inicio": 1776593,
+"largo": 22833,
+"val": false
+},
+{
+"ruta": "concurrent/futures/process.py",
+"inicio": 1799426,
+"largo": 35251,
+"val": false
+},
+{
+"ruta": "concurrent/futures/thread.py",
+"inicio": 1834677,
+"largo": 8962,
+"val": false
+},
+{
+"ruta": "config-3.13-darwin/python-config.py",
+"inicio": 1843639,
+"largo": 2111,
+"val": false
+},
+{
+"ruta": "configparser.py",
+"inicio": 1845750,
+"largo": 53772,
+"val": false
+},
+{
+"ruta": "contextlib.py",
+"inicio": 1899522,
+"largo": 27801,
+"val": false
+},
+{
+"ruta": "contextvars.py",
+"inicio": 1927323,
+"largo": 129,
+"val": false
+},
+{
+"ruta": "copy.py",
+"inicio": 1927452,
+"largo": 8975,
+"val": true
+},
+{
+"ruta": "copyreg.py",
+"inicio": 1936427,
+"largo": 7614,
+"val": false
+},
+{
+"ruta": "csv.py",
+"inicio": 1944041,
+"largo": 19178,
+"val": false
+},
+{
+"ruta": "ctypes/__init__.py",
+"inicio": 1963219,
+"largo": 18782,
+"val": false
+},
+{
+"ruta": "ctypes/_aix.py",
+"inicio": 1982001,
+"largo": 12505,
+"val": false
+},
+{
+"ruta": "ctypes/_endian.py",
+"inicio": 1994506,
+"largo": 2557,
+"val": false
+},
+{
+"ruta": "ctypes/macholib/__init__.py",
+"inicio": 1997063,
+"largo": 154,
+"val": false
+},
+{
+"ruta": "ctypes/macholib/dyld.py",
+"inicio": 1997217,
+"largo": 5024,
+"val": false
+},
+{
+"ruta": "ctypes/macholib/dylib.py",
+"inicio": 2002241,
+"largo": 960,
+"val": false
+},
+{
+"ruta": "ctypes/macholib/framework.py",
+"inicio": 2003201,
+"largo": 1105,
+"val": false
+},
+{
+"ruta": "ctypes/util.py",
+"inicio": 2004306,
+"largo": 14252,
+"val": false
+},
+{
+"ruta": "ctypes/wintypes.py",
+"inicio": 2018558,
+"largo": 5629,
+"val": false
+},
+{
+"ruta": "curses/__init__.py",
+"inicio": 2024187,
+"largo": 3369,
+"val": false
+},
+{
+"ruta": "curses/ascii.py",
+"inicio": 2027556,
+"largo": 2543,
+"val": false
+},
+{
+"ruta": "curses/has_key.py",
+"inicio": 2030099,
+"largo": 5634,
+"val": false
+},
+{
+"ruta": "curses/panel.py",
+"inicio": 2035733,
+"largo": 87,
+"val": false
+},
+{
+"ruta": "curses/textpad.py",
+"inicio": 2035820,
+"largo": 7754,
+"val": false
+},
+{
+"ruta": "dataclasses.py",
+"inicio": 2043574,
+"largo": 64545,
+"val": false
+},
+{
+"ruta": "datetime.py",
+"inicio": 2108119,
+"largo": 268,
+"val": false
+},
+{
+"ruta": "dbm/__init__.py",
+"inicio": 2108387,
+"largo": 6024,
+"val": false
+},
+{
+"ruta": "dbm/dumb.py",
+"inicio": 2114411,
+"largo": 11711,
+"val": false
+},
+{
+"ruta": "dbm/gnu.py",
+"inicio": 2126122,
+"largo": 72,
+"val": false
+},
+{
+"ruta": "dbm/ndbm.py",
+"inicio": 2126194,
+"largo": 70,
+"val": false
+},
+{
+"ruta": "dbm/sqlite3.py",
+"inicio": 2126264,
+"largo": 4082,
+"val": false
+},
+{
+"ruta": "decimal.py",
+"inicio": 2130346,
+"largo": 2798,
+"val": false
+},
+{
+"ruta": "difflib.py",
+"inicio": 2133144,
+"largo": 83368,
+"val": true
+},
+{
+"ruta": "dis.py",
+"inicio": 2216512,
+"largo": 40962,
+"val": false
+},
+{
+"ruta": "doctest.py",
+"inicio": 2257474,
+"largo": 109333,
+"val": false
+},
+{
+"ruta": "email/__init__.py",
+"inicio": 2366807,
+"largo": 1764,
+"val": false
+},
+{
+"ruta": "email/_encoded_words.py",
+"inicio": 2368571,
+"largo": 8541,
+"val": true
+},
+{
+"ruta": "email/_header_value_parser.py",
+"inicio": 2377112,
+"largo": 111120,
+"val": false
+},
+{
+"ruta": "email/_parseaddr.py",
+"inicio": 2488232,
+"largo": 17895,
+"val": false
+},
+{
+"ruta": "email/_policybase.py",
+"inicio": 2506127,
+"largo": 15535,
+"val": false
+},
+{
+"ruta": "email/base64mime.py",
+"inicio": 2521662,
+"largo": 3551,
+"val": false
+},
+{
+"ruta": "email/charset.py",
+"inicio": 2525213,
+"largo": 17063,
+"val": false
+},
+{
+"ruta": "email/contentmanager.py",
+"inicio": 2542276,
+"largo": 10588,
+"val": false
+},
+{
+"ruta": "email/encoders.py",
+"inicio": 2552864,
+"largo": 1778,
+"val": false
+},
+{
+"ruta": "email/errors.py",
+"inicio": 2554642,
+"largo": 3814,
+"val": false
+},
+{
+"ruta": "email/feedparser.py",
+"inicio": 2558456,
+"largo": 22898,
+"val": false
+},
+{
+"ruta": "email/generator.py",
+"inicio": 2581354,
+"largo": 20815,
+"val": false
+},
+{
+"ruta": "email/header.py",
+"inicio": 2602169,
+"largo": 24092,
+"val": false
+},
+{
+"ruta": "email/headerregistry.py",
+"inicio": 2626261,
+"largo": 20819,
+"val": false
+},
+{
+"ruta": "email/iterators.py",
+"inicio": 2647080,
+"largo": 2129,
+"val": false
+},
+{
+"ruta": "email/message.py",
+"inicio": 2649209,
+"largo": 48215,
+"val": false
+},
+{
+"ruta": "email/mime/__init__.py",
+"inicio": 2697424,
+"largo": 0,
+"val": false
+},
+{
+"ruta": "email/mime/application.py",
+"inicio": 2697424,
+"largo": 1321,
+"val": false
+},
+{
+"ruta": "email/mime/audio.py",
+"inicio": 2698745,
+"largo": 3004,
+"val": false
+},
+{
+"ruta": "email/mime/base.py",
+"inicio": 2701749,
+"largo": 914,
+"val": false
+},
+{
+"ruta": "email/mime/image.py",
+"inicio": 2702663,
+"largo": 3726,
+"val": false
+},
+{
+"ruta": "email/mime/message.py",
+"inicio": 2706389,
+"largo": 1315,
+"val": false
+},
+{
+"ruta": "email/mime/multipart.py",
+"inicio": 2707704,
+"largo": 1619,
+"val": false
+},
+{
+"ruta": "email/mime/nonmultipart.py",
+"inicio": 2709323,
+"largo": 689,
+"val": false
+},
+{
+"ruta": "email/mime/text.py",
+"inicio": 2710012,
+"largo": 1394,
+"val": false
+},
+{
+"ruta": "email/parser.py",
+"inicio": 2711406,
+"largo": 4975,
+"val": false
+},
+{
+"ruta": "email/policy.py",
+"inicio": 2716381,
+"largo": 10614,
+"val": false
+},
+{
+"ruta": "email/quoprimime.py",
+"inicio": 2726995,
+"largo": 9864,
+"val": false
+},
+{
+"ruta": "email/utils.py",
+"inicio": 2736859,
+"largo": 16242,
+"val": false
+},
+{
+"ruta": "encodings/__init__.py",
+"inicio": 2753101,
+"largo": 5884,
+"val": false
+},
+{
+"ruta": "encodings/aliases.py",
+"inicio": 2758985,
+"largo": 15713,
+"val": false
+},
+{
+"ruta": "encodings/ascii.py",
+"inicio": 2774698,
+"largo": 1248,
+"val": false
+},
+{
+"ruta": "encodings/base64_codec.py",
+"inicio": 2775946,
+"largo": 1533,
+"val": false
+},
+{
+"ruta": "encodings/big5.py",
+"inicio": 2777479,
+"largo": 1019,
+"val": false
+},
+{
+"ruta": "encodings/big5hkscs.py",
+"inicio": 2778498,
+"largo": 1039,
+"val": false
+},
+{
+"ruta": "encodings/bz2_codec.py",
+"inicio": 2779537,
+"largo": 2249,
+"val": false
+},
+{
+"ruta": "encodings/charmap.py",
+"inicio": 2781786,
+"largo": 2084,
+"val": false
+},
+{
+"ruta": "encodings/cp037.py",
+"inicio": 2783870,
+"largo": 13121,
+"val": false
+},
+{
+"ruta": "encodings/cp1006.py",
+"inicio": 2796991,
+"largo": 13568,
+"val": false
+},
+{
+"ruta": "encodings/cp1026.py",
+"inicio": 2810559,
+"largo": 13113,
+"val": true
+},
+{
+"ruta": "encodings/cp1125.py",
+"inicio": 2823672,
+"largo": 34597,
+"val": false
+},
+{
+"ruta": "encodings/cp1140.py",
+"inicio": 2858269,
+"largo": 13105,
+"val": false
+},
+{
+"ruta": "encodings/cp1250.py",
+"inicio": 2871374,
+"largo": 13686,
+"val": false
+},
+{
+"ruta": "encodings/cp1251.py",
+"inicio": 2885060,
+"largo": 13361,
+"val": false
+},
+{
+"ruta": "encodings/cp1252.py",
+"inicio": 2898421,
+"largo": 13511,
+"val": false
+},
+{
+"ruta": "encodings/cp1253.py",
+"inicio": 2911932,
+"largo": 13094,
+"val": false
+},
+{
+"ruta": "encodings/cp1254.py",
+"inicio": 2925026,
+"largo": 13502,
+"val": false
+},
+{
+"ruta": "encodings/cp1255.py",
+"inicio": 2938528,
+"largo": 12466,
+"val": false
+},
+{
+"ruta": "encodings/cp1256.py",
+"inicio": 2950994,
+"largo": 12814,
+"val": false
+},
+{
+"ruta": "encodings/cp1257.py",
+"inicio": 2963808,
+"largo": 13374,
+"val": false
+},
+{
+"ruta": "encodings/cp1258.py",
+"inicio": 2977182,
+"largo": 13364,
+"val": false
+},
+{
+"ruta": "encodings/cp273.py",
+"inicio": 2990546,
+"largo": 14132,
+"val": false
+},
+{
+"ruta": "encodings/cp424.py",
+"inicio": 3004678,
+"largo": 12055,
+"val": false
+},
+{
+"ruta": "encodings/cp437.py",
+"inicio": 3016733,
+"largo": 34564,
+"val": false
+},
+{
+"ruta": "encodings/cp500.py",
+"inicio": 3051297,
+"largo": 13121,
+"val": false
+},
+{
+"ruta": "encodings/cp720.py",
+"inicio": 3064418,
+"largo": 13686,
+"val": false
+},
+{
+"ruta": "encodings/cp737.py",
+"inicio": 3078104,
+"largo": 34681,
+"val": false
+},
+{
+"ruta": "encodings/cp775.py",
+"inicio": 3112785,
+"largo": 34476,
+"val": false
+},
+{
+"ruta": "encodings/cp850.py",
+"inicio": 3147261,
+"largo": 34105,
+"val": false
+},
+{
+"ruta": "encodings/cp852.py",
+"inicio": 3181366,
+"largo": 35002,
+"val": false
+},
+{
+"ruta": "encodings/cp855.py",
+"inicio": 3216368,
+"largo": 33850,
+"val": false
+},
+{
+"ruta": "encodings/cp856.py",
+"inicio": 3250218,
+"largo": 12423,
+"val": false
+},
+{
+"ruta": "encodings/cp857.py",
+"inicio": 3262641,
+"largo": 33908,
+"val": true
+},
+{
+"ruta": "encodings/cp858.py",
+"inicio": 3296549,
+"largo": 34015,
+"val": false
+},
+{
+"ruta": "encodings/cp860.py",
+"inicio": 3330564,
+"largo": 34681,
+"val": false
+},
+{
+"ruta": "encodings/cp861.py",
+"inicio": 3365245,
+"largo": 34633,
+"val": false
+},
+{
+"ruta": "encodings/cp862.py",
+"inicio": 3399878,
+"largo": 33370,
+"val": false
+},
+{
+"ruta": "encodings/cp863.py",
+"inicio": 3433248,
+"largo": 34252,
+"val": false
+},
+{
+"ruta": "encodings/cp864.py",
+"inicio": 3467500,
+"largo": 33663,
+"val": false
+},
+{
+"ruta": "encodings/cp865.py",
+"inicio": 3501163,
+"largo": 34618,
+"val": false
+},
+{
+"ruta": "encodings/cp866.py",
+"inicio": 3535781,
+"largo": 34396,
+"val": false
+},
+{
+"ruta": "encodings/cp869.py",
+"inicio": 3570177,
+"largo": 32965,
+"val": false
+},
+{
+"ruta": "encodings/cp874.py",
+"inicio": 3603142,
+"largo": 12595,
+"val": false
+},
+{
+"ruta": "encodings/cp875.py",
+"inicio": 3615737,
+"largo": 12854,
+"val": true
+},
+{
+"ruta": "encodings/cp932.py",
+"inicio": 3628591,
+"largo": 1023,
+"val": true
+},
+{
+"ruta": "encodings/cp949.py",
+"inicio": 3629614,
+"largo": 1023,
+"val": false
+},
+{
+"ruta": "encodings/cp950.py",
+"inicio": 3630637,
+"largo": 1023,
+"val": false
+},
+{
+"ruta": "encodings/euc_jis_2004.py",
+"inicio": 3631660,
+"largo": 1051,
+"val": false
+},
+{
+"ruta": "encodings/euc_jisx0213.py",
+"inicio": 3632711,
+"largo": 1051,
+"val": false
+},
+{
+"ruta": "encodings/euc_jp.py",
+"inicio": 3633762,
+"largo": 1027,
+"val": false
+},
+{
+"ruta": "encodings/euc_kr.py",
+"inicio": 3634789,
+"largo": 1027,
+"val": false
+},
+{
+"ruta": "encodings/gb18030.py",
+"inicio": 3635816,
+"largo": 1031,
+"val": false
+},
+{
+"ruta": "encodings/gb2312.py",
+"inicio": 3636847,
+"largo": 1027,
+"val": true
+},
+{
+"ruta": "encodings/gbk.py",
+"inicio": 3637874,
+"largo": 1015,
+"val": false
+},
+{
+"ruta": "encodings/hex_codec.py",
+"inicio": 3638889,
+"largo": 1508,
+"val": false
+},
+{
+"ruta": "encodings/hp_roman8.py",
+"inicio": 3640397,
+"largo": 13475,
+"val": false
+},
+{
+"ruta": "encodings/hz.py",
+"inicio": 3653872,
+"largo": 1011,
+"val": false
+},
+{
+"ruta": "encodings/idna.py",
+"inicio": 3654883,
+"largo": 13247,
+"val": false
+},
+{
+"ruta": "encodings/iso2022_jp.py",
+"inicio": 3668130,
+"largo": 1053,
+"val": false
+},
+{
+"ruta": "encodings/iso2022_jp_1.py",
+"inicio": 3669183,
+"largo": 1061,
+"val": false
+},
+{
+"ruta": "encodings/iso2022_jp_2.py",
+"inicio": 3670244,
+"largo": 1061,
+"val": false
+},
+{
+"ruta": "encodings/iso2022_jp_2004.py",
+"inicio": 3671305,
+"largo": 1073,
+"val": false
+},
+{
+"ruta": "encodings/iso2022_jp_3.py",
+"inicio": 3672378,
+"largo": 1061,
+"val": false
+},
+{
+"ruta": "encodings/iso2022_jp_ext.py",
+"inicio": 3673439,
+"largo": 1069,
+"val": false
+},
+{
+"ruta": "encodings/iso2022_kr.py",
+"inicio": 3674508,
+"largo": 1053,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_1.py",
+"inicio": 3675561,
+"largo": 13176,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_10.py",
+"inicio": 3688737,
+"largo": 13589,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_11.py",
+"inicio": 3702326,
+"largo": 12335,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_13.py",
+"inicio": 3714661,
+"largo": 13271,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_14.py",
+"inicio": 3727932,
+"largo": 13652,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_15.py",
+"inicio": 3741584,
+"largo": 13212,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_16.py",
+"inicio": 3754796,
+"largo": 13557,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_2.py",
+"inicio": 3768353,
+"largo": 13404,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_3.py",
+"inicio": 3781757,
+"largo": 13089,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_4.py",
+"inicio": 3794846,
+"largo": 13376,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_5.py",
+"inicio": 3808222,
+"largo": 13015,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_6.py",
+"inicio": 3821237,
+"largo": 10833,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_7.py",
+"inicio": 3832070,
+"largo": 12844,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_8.py",
+"inicio": 3844914,
+"largo": 11036,
+"val": false
+},
+{
+"ruta": "encodings/iso8859_9.py",
+"inicio": 3855950,
+"largo": 13156,
+"val": false
+},
+{
+"ruta": "encodings/johab.py",
+"inicio": 3869106,
+"largo": 1023,
+"val": false
+},
+{
+"ruta": "encodings/koi8_r.py",
+"inicio": 3870129,
+"largo": 13779,
+"val": false
+},
+{
+"ruta": "encodings/koi8_t.py",
+"inicio": 3883908,
+"largo": 13193,
+"val": true
+},
+{
+"ruta": "encodings/koi8_u.py",
+"inicio": 3897101,
+"largo": 13762,
+"val": false
+},
+{
+"ruta": "encodings/kz1048.py",
+"inicio": 3910863,
+"largo": 13723,
+"val": false
+},
+{
+"ruta": "encodings/latin_1.py",
+"inicio": 3924586,
+"largo": 1264,
+"val": false
+},
+{
+"ruta": "encodings/mac_arabic.py",
+"inicio": 3925850,
+"largo": 36467,
+"val": false
+},
+{
+"ruta": "encodings/mac_croatian.py",
+"inicio": 3962317,
+"largo": 13633,
+"val": false
+},
+{
+"ruta": "encodings/mac_cyrillic.py",
+"inicio": 3975950,
+"largo": 13454,
+"val": false
+},
+{
+"ruta": "encodings/mac_farsi.py",
+"inicio": 3989404,
+"largo": 15170,
+"val": false
+},
+{
+"ruta": "encodings/mac_greek.py",
+"inicio": 4004574,
+"largo": 13721,
+"val": false
+},
+{
+"ruta": "encodings/mac_iceland.py",
+"inicio": 4018295,
+"largo": 13498,
+"val": false
+},
+{
+"ruta": "encodings/mac_latin2.py",
+"inicio": 4031793,
+"largo": 14118,
+"val": false
+},
+{
+"ruta": "encodings/mac_roman.py",
+"inicio": 4045911,
+"largo": 13480,
+"val": false
+},
+{
+"ruta": "encodings/mac_romanian.py",
+"inicio": 4059391,
+"largo": 13661,
+"val": false
+},
+{
+"ruta": "encodings/mac_turkish.py",
+"inicio": 4073052,
+"largo": 13513,
+"val": false
+},
+{
+"ruta": "encodings/mbcs.py",
+"inicio": 4086565,
+"largo": 1211,
+"val": false
+},
+{
+"ruta": "encodings/oem.py",
+"inicio": 4087776,
+"largo": 1019,
+"val": false
+},
+{
+"ruta": "encodings/palmos.py",
+"inicio": 4088795,
+"largo": 13519,
+"val": false
+},
+{
+"ruta": "encodings/ptcp154.py",
+"inicio": 4102314,
+"largo": 14015,
+"val": false
+},
+{
+"ruta": "encodings/punycode.py",
+"inicio": 4116329,
+"largo": 7625,
+"val": false
+},
+{
+"ruta": "encodings/quopri_codec.py",
+"inicio": 4123954,
+"largo": 1525,
+"val": false
+},
+{
+"ruta": "encodings/raw_unicode_escape.py",
+"inicio": 4125479,
+"largo": 1332,
+"val": false
+},
+{
+"ruta": "encodings/rot_13.py",
+"inicio": 4126811,
+"largo": 2448,
+"val": false
+},
+{
+"ruta": "encodings/shift_jis.py",
+"inicio": 4129259,
+"largo": 1039,
+"val": false
+},
+{
+"ruta": "encodings/shift_jis_2004.py",
+"inicio": 4130298,
+"largo": 1059,
+"val": true
+},
+{
+"ruta": "encodings/shift_jisx0213.py",
+"inicio": 4131357,
+"largo": 1059,
+"val": false
+},
+{
+"ruta": "encodings/tis_620.py",
+"inicio": 4132416,
+"largo": 12300,
+"val": false
+},
+{
+"ruta": "encodings/undefined.py",
+"inicio": 4144716,
+"largo": 1301,
+"val": false
+},
+{
+"ruta": "encodings/unicode_escape.py",
+"inicio": 4146017,
+"largo": 1304,
+"val": false
+},
+{
+"ruta": "encodings/utf_16.py",
+"inicio": 4147321,
+"largo": 5280,
+"val": false
+},
+{
+"ruta": "encodings/utf_16_be.py",
+"inicio": 4152601,
+"largo": 1037,
+"val": false
+},
+{
+"ruta": "encodings/utf_16_le.py",
+"inicio": 4153638,
+"largo": 1037,
+"val": false
+},
+{
+"ruta": "encodings/utf_32.py",
+"inicio": 4154675,
+"largo": 5175,
+"val": false
+},
+{
+"ruta": "encodings/utf_32_be.py",
+"inicio": 4159850,
+"largo": 930,
+"val": false
+},
+{
+"ruta": "encodings/utf_32_le.py",
+"inicio": 4160780,
+"largo": 930,
+"val": false
+},
+{
+"ruta": "encodings/utf_7.py",
+"inicio": 4161710,
+"largo": 946,
+"val": false
+},
+{
+"ruta": "encodings/utf_8.py",
+"inicio": 4162656,
+"largo": 1005,
+"val": false
+},
+{
+"ruta": "encodings/utf_8_sig.py",
+"inicio": 4163661,
+"largo": 4133,
+"val": false
+},
+{
+"ruta": "encodings/uu_codec.py",
+"inicio": 4167794,
+"largo": 2851,
+"val": false
+},
+{
+"ruta": "encodings/zlib_codec.py",
+"inicio": 4170645,
+"largo": 2204,
+"val": false
+},
+{
+"ruta": "ensurepip/__init__.py",
+"inicio": 4172849,
+"largo": 8262,
+"val": false
+},
+{
+"ruta": "ensurepip/__main__.py",
+"inicio": 4181111,
+"largo": 88,
+"val": false
+},
+{
+"ruta": "ensurepip/_uninstall.py",
+"inicio": 4181199,
+"largo": 808,
+"val": false
+},
+{
+"ruta": "enum.py",
+"inicio": 4182007,
+"largo": 85485,
+"val": true
+},
+{
+"ruta": "filecmp.py",
+"inicio": 4267492,
+"largo": 10652,
+"val": false
+},
+{
+"ruta": "fileinput.py",
+"inicio": 4278144,
+"largo": 15717,
+"val": false
+},
+{
+"ruta": "fnmatch.py",
+"inicio": 4293861,
+"largo": 6180,
+"val": false
+},
+{
+"ruta": "fractions.py",
+"inicio": 4300041,
+"largo": 40021,
+"val": false
+},
+{
+"ruta": "ftplib.py",
+"inicio": 4340062,
+"largo": 34735,
+"val": false
+},
+{
+"ruta": "functools.py",
+"inicio": 4374797,
+"largo": 39123,
+"val": false
+},
+{
+"ruta": "genericpath.py",
+"inicio": 4413920,
+"largo": 5976,
+"val": false
+},
+{
+"ruta": "getopt.py",
+"inicio": 4419896,
+"largo": 7488,
+"val": false
+},
+{
+"ruta": "getpass.py",
+"inicio": 4427384,
+"largo": 6233,
+"val": false
+},
+{
+"ruta": "gettext.py",
+"inicio": 4433617,
+"largo": 21534,
+"val": false
+},
+{
+"ruta": "glob.py",
+"inicio": 4455151,
+"largo": 19720,
+"val": false
+},
+{
+"ruta": "graphlib.py",
+"inicio": 4474871,
+"largo": 9648,
+"val": false
+},
+{
+"ruta": "gzip.py",
+"inicio": 4484519,
+"largo": 24633,
+"val": true
+},
+{
+"ruta": "hashlib.py",
+"inicio": 4509152,
+"largo": 9349,
+"val": false
+},
+{
+"ruta": "heapq.py",
+"inicio": 4518501,
+"largo": 23024,
+"val": false
+},
+{
+"ruta": "hmac.py",
+"inicio": 4541525,
+"largo": 7716,
+"val": false
+},
+{
+"ruta": "html/__init__.py",
+"inicio": 4549241,
+"largo": 4775,
+"val": false
+},
+{
+"ruta": "html/entities.py",
+"inicio": 4554016,
+"largo": 75512,
+"val": false
+},
+{
+"ruta": "html/parser.py",
+"inicio": 4629528,
+"largo": 17054,
+"val": false
+},
+{
+"ruta": "http/__init__.py",
+"inicio": 4646582,
+"largo": 8446,
+"val": false
+},
+{
+"ruta": "http/client.py",
+"inicio": 4655028,
+"largo": 57304,
+"val": false
+},
+{
+"ruta": "http/cookiejar.py",
+"inicio": 4712332,
+"largo": 77438,
+"val": false
+},
+{
+"ruta": "http/cookies.py",
+"inicio": 4789770,
+"largo": 19951,
+"val": false
+},
+{
+"ruta": "http/server.py",
+"inicio": 4809721,
+"largo": 48845,
+"val": false
+},
+{
+"ruta": "imaplib.py",
+"inicio": 4858566,
+"largo": 54040,
+"val": true
+},
+{
+"ruta": "importlib/__init__.py",
+"inicio": 4912606,
+"largo": 4767,
+"val": false
+},
+{
+"ruta": "importlib/_abc.py",
+"inicio": 4917373,
+"largo": 1354,
+"val": false
+},
+{
+"ruta": "importlib/_bootstrap.py",
+"inicio": 4918727,
+"largo": 57082,
+"val": false
+},
+{
+"ruta": "importlib/_bootstrap_external.py",
+"inicio": 4975809,
+"largo": 73147,
+"val": false
+},
+{
+"ruta": "importlib/abc.py",
+"inicio": 5048956,
+"largo": 7659,
+"val": false
+},
+{
+"ruta": "importlib/machinery.py",
+"inicio": 5056615,
+"largo": 934,
+"val": false
+},
+{
+"ruta": "importlib/metadata/__init__.py",
+"inicio": 5057549,
+"largo": 34091,
+"val": false
+},
+{
+"ruta": "importlib/metadata/_adapters.py",
+"inicio": 5091640,
+"largo": 2407,
+"val": false
+},
+{
+"ruta": "importlib/metadata/_collections.py",
+"inicio": 5094047,
+"largo": 743,
+"val": false
+},
+{
+"ruta": "importlib/metadata/_functools.py",
+"inicio": 5094790,
+"largo": 2895,
+"val": false
+},
+{
+"ruta": "importlib/metadata/_itertools.py",
+"inicio": 5097685,
+"largo": 2068,
+"val": false
+},
+{
+"ruta": "importlib/metadata/_meta.py",
+"inicio": 5099753,
+"largo": 1801,
+"val": false
+},
+{
+"ruta": "importlib/metadata/_text.py",
+"inicio": 5101554,
+"largo": 2166,
+"val": false
+},
+{
+"ruta": "importlib/metadata/diagnose.py",
+"inicio": 5103720,
+"largo": 379,
+"val": false
+},
+{
+"ruta": "importlib/readers.py",
+"inicio": 5104099,
+"largo": 327,
+"val": false
+},
+{
+"ruta": "importlib/resources/__init__.py",
+"inicio": 5104426,
+"largo": 703,
+"val": false
+},
+{
+"ruta": "importlib/resources/_adapters.py",
+"inicio": 5105129,
+"largo": 4482,
+"val": false
+},
+{
+"ruta": "importlib/resources/_common.py",
+"inicio": 5109611,
+"largo": 5589,
+"val": false
+},
+{
+"ruta": "importlib/resources/_functional.py",
+"inicio": 5115200,
+"largo": 2651,
+"val": false
+},
+{
+"ruta": "importlib/resources/_itertools.py",
+"inicio": 5117851,
+"largo": 1277,
+"val": false
+},
+{
+"ruta": "importlib/resources/abc.py",
+"inicio": 5119128,
+"largo": 5203,
+"val": false
+},
+{
+"ruta": "importlib/resources/readers.py",
+"inicio": 5124331,
+"largo": 6243,
+"val": false
+},
+{
+"ruta": "importlib/resources/simple.py",
+"inicio": 5130574,
+"largo": 2590,
+"val": false
+},
+{
+"ruta": "importlib/simple.py",
+"inicio": 5133164,
+"largo": 354,
+"val": false
+},
+{
+"ruta": "importlib/util.py",
+"inicio": 5133518,
+"largo": 11199,
+"val": false
+},
+{
+"ruta": "inspect.py",
+"inicio": 5144717,
+"largo": 127345,
+"val": false
+},
+{
+"ruta": "io.py",
+"inicio": 5272062,
+"largo": 3582,
+"val": false
+},
+{
+"ruta": "ipaddress.py",
+"inicio": 5275644,
+"largo": 81134,
+"val": false
+},
+{
+"ruta": "json/__init__.py",
+"inicio": 5356778,
+"largo": 14020,
+"val": false
+},
+{
+"ruta": "json/decoder.py",
+"inicio": 5370798,
+"largo": 12872,
+"val": false
+},
+{
+"ruta": "json/encoder.py",
+"inicio": 5383670,
+"largo": 16079,
+"val": false
+},
+{
+"ruta": "json/scanner.py",
+"inicio": 5399749,
+"largo": 2434,
+"val": false
+},
+{
+"ruta": "json/tool.py",
+"inicio": 5402183,
+"largo": 3370,
+"val": false
+},
+{
+"ruta": "keyword.py",
+"inicio": 5405553,
+"largo": 1073,
+"val": false
+},
+{
+"ruta": "linecache.py",
+"inicio": 5406626,
+"largo": 7284,
+"val": false
+},
+{
+"ruta": "locale.py",
+"inicio": 5413910,
+"largo": 78981,
+"val": true
+},
+{
+"ruta": "logging/__init__.py",
+"inicio": 5492891,
+"largo": 83714,
+"val": false
+},
+{
+"ruta": "logging/config.py",
+"inicio": 5576605,
+"largo": 42478,
+"val": false
+},
+{
+"ruta": "logging/handlers.py",
+"inicio": 5619083,
+"largo": 62275,
+"val": false
+},
+{
+"ruta": "lzma.py",
+"inicio": 5681358,
+"largo": 13399,
+"val": false
+},
+{
+"ruta": "mailbox.py",
+"inicio": 5694757,
+"largo": 81644,
+"val": false
+},
+{
+"ruta": "mimetypes.py",
+"inicio": 5776401,
+"largo": 23851,
+"val": false
+},
+{
+"ruta": "modulefinder.py",
+"inicio": 5800252,
+"largo": 23792,
+"val": false
+},
+{
+"ruta": "multiprocessing/__init__.py",
+"inicio": 5824044,
+"largo": 916,
+"val": false
+},
+{
+"ruta": "multiprocessing/connection.py",
+"inicio": 5824960,
+"largo": 41952,
+"val": true
+},
+{
+"ruta": "multiprocessing/context.py",
+"inicio": 5866912,
+"largo": 11673,
+"val": false
+},
+{
+"ruta": "multiprocessing/dummy/__init__.py",
+"inicio": 5878585,
+"largo": 3061,
+"val": false
+},
+{
+"ruta": "multiprocessing/dummy/connection.py",
+"inicio": 5881646,
+"largo": 1598,
+"val": false
+},
+{
+"ruta": "multiprocessing/forkserver.py",
+"inicio": 5883244,
+"largo": 12389,
+"val": false
+},
+{
+"ruta": "multiprocessing/heap.py",
+"inicio": 5895633,
+"largo": 11626,
+"val": false
+},
+{
+"ruta": "multiprocessing/managers.py",
+"inicio": 5907259,
+"largo": 48202,
+"val": false
+},
+{
+"ruta": "multiprocessing/pool.py",
+"inicio": 5955461,
+"largo": 32768,
+"val": false
+},
+{
+"ruta": "multiprocessing/popen_fork.py",
+"inicio": 5988229,
+"largo": 2516,
+"val": false
+},
+{
+"ruta": "multiprocessing/popen_forkserver.py",
+"inicio": 5990745,
+"largo": 2230,
+"val": false
+},
+{
+"ruta": "multiprocessing/popen_spawn_posix.py",
+"inicio": 5992975,
+"largo": 2029,
+"val": false
+},
+{
+"ruta": "multiprocessing/popen_spawn_win32.py",
+"inicio": 5995004,
+"largo": 4635,
+"val": false
+},
+{
+"ruta": "multiprocessing/process.py",
+"inicio": 5999639,
+"largo": 12055,
+"val": false
+},
+{
+"ruta": "multiprocessing/queues.py",
+"inicio": 6011694,
+"largo": 12668,
+"val": false
+},
+{
+"ruta": "multiprocessing/reduction.py",
+"inicio": 6024362,
+"largo": 9512,
+"val": false
+},
+{
+"ruta": "multiprocessing/resource_sharer.py",
+"inicio": 6033874,
+"largo": 5145,
+"val": false
+},
+{
+"ruta": "multiprocessing/resource_tracker.py",
+"inicio": 6039019,
+"largo": 11998,
+"val": false
+},
+{
+"ruta": "multiprocessing/shared_memory.py",
+"inicio": 6051017,
+"largo": 18911,
+"val": false
+},
+{
+"ruta": "multiprocessing/sharedctypes.py",
+"inicio": 6069928,
+"largo": 6306,
+"val": false
+},
+{
+"ruta": "multiprocessing/spawn.py",
+"inicio": 6076234,
+"largo": 9644,
+"val": false
+},
+{
+"ruta": "multiprocessing/synchronize.py",
+"inicio": 6085878,
+"largo": 12272,
+"val": false
+},
+{
+"ruta": "multiprocessing/util.py",
+"inicio": 6098150,
+"largo": 13987,
+"val": true
+},
+{
+"ruta": "netrc.py",
+"inicio": 6112137,
+"largo": 6922,
+"val": false
+},
+{
+"ruta": "ntpath.py",
+"inicio": 6119059,
+"largo": 32299,
+"val": false
+},
+{
+"ruta": "nturl2path.py",
+"inicio": 6151358,
+"largo": 2374,
+"val": false
+},
+{
+"ruta": "numbers.py",
+"inicio": 6153732,
+"largo": 11467,
+"val": false
+},
+{
+"ruta": "opcode.py",
+"inicio": 6165199,
+"largo": 2825,
+"val": false
+},
+{
+"ruta": "operator.py",
+"inicio": 6168024,
+"largo": 10980,
+"val": false
+},
+{
+"ruta": "optparse.py",
+"inicio": 6179004,
+"largo": 60369,
+"val": false
+},
+{
+"ruta": "os.py",
+"inicio": 6239373,
+"largo": 41598,
+"val": false
+},
+{
+"ruta": "pathlib/__init__.py",
+"inicio": 6280971,
+"largo": 296,
+"val": false
+},
+{
+"ruta": "pathlib/_abc.py",
+"inicio": 6281267,
+"largo": 33565,
+"val": false
+},
+{
+"ruta": "pathlib/_local.py",
+"inicio": 6314832,
+"largo": 31412,
+"val": false
+},
+{
+"ruta": "pdb.py",
+"inicio": 6346244,
+"largo": 90925,
+"val": false
+},
+{
+"ruta": "pickle.py",
+"inicio": 6437169,
+"largo": 66957,
+"val": false
+},
+{
+"ruta": "pickletools.py",
+"inicio": 6504126,
+"largo": 94052,
+"val": false
+},
+{
+"ruta": "pkgutil.py",
+"inicio": 6598178,
+"largo": 18281,
+"val": false
+},
+{
+"ruta": "platform.py",
+"inicio": 6616459,
+"largo": 47345,
+"val": false
+},
+{
+"ruta": "plistlib.py",
+"inicio": 6663804,
+"largo": 29794,
+"val": false
+},
+{
+"ruta": "poplib.py",
+"inicio": 6693598,
+"largo": 14604,
+"val": false
+},
+{
+"ruta": "posixpath.py",
+"inicio": 6708202,
+"largo": 17950,
+"val": false
+},
+{
+"ruta": "pprint.py",
+"inicio": 6726152,
+"largo": 24158,
+"val": false
+},
+{
+"ruta": "profile.py",
+"inicio": 6750310,
+"largo": 23140,
+"val": false
+},
+{
+"ruta": "pstats.py",
+"inicio": 6773450,
+"largo": 29296,
+"val": false
+},
+{
+"ruta": "pty.py",
+"inicio": 6802746,
+"largo": 6137,
+"val": false
+},
+{
+"ruta": "py_compile.py",
+"inicio": 6808883,
+"largo": 7837,
+"val": false
+},
+{
+"ruta": "pyclbr.py",
+"inicio": 6816720,
+"largo": 11396,
+"val": false
+},
+{
+"ruta": "pydoc.py",
+"inicio": 6828116,
+"largo": 110059,
+"val": false
+},
+{
+"ruta": "pydoc_data/__init__.py",
+"inicio": 6938175,
+"largo": 0,
+"val": false
+},
+{
+"ruta": "pydoc_data/topics.py",
+"inicio": 6938175,
+"largo": 526924,
+"val": false
+},
+{
+"ruta": "queue.py",
+"inicio": 7465099,
+"largo": 13481,
+"val": false
+},
+{
+"ruta": "quopri.py",
+"inicio": 7478580,
+"largo": 7184,
+"val": false
+},
+{
+"ruta": "random.py",
+"inicio": 7485764,
+"largo": 37006,
+"val": false
+},
+{
+"ruta": "re/__init__.py",
+"inicio": 7522770,
+"largo": 17876,
+"val": false
+},
+{
+"ruta": "re/_casefix.py",
+"inicio": 7540646,
+"largo": 5444,
+"val": false
+},
+{
+"ruta": "re/_compiler.py",
+"inicio": 7546090,
+"largo": 26290,
+"val": false
+},
+{
+"ruta": "re/_constants.py",
+"inicio": 7572380,
+"largo": 5939,
+"val": false
+},
+{
+"ruta": "re/_parser.py",
+"inicio": 7578319,
+"largo": 41237,
+"val": false
+},
+{
+"ruta": "reprlib.py",
+"inicio": 7619556,
+"largo": 7192,
+"val": false
+},
+{
+"ruta": "rlcompleter.py",
+"inicio": 7626748,
+"largo": 7918,
+"val": false
+},
+{
+"ruta": "runpy.py",
+"inicio": 7634666,
+"largo": 12885,
+"val": false
+},
+{
+"ruta": "sched.py",
+"inicio": 7647551,
+"largo": 6351,
+"val": false
+},
+{
+"ruta": "secrets.py",
+"inicio": 7653902,
+"largo": 1984,
+"val": false
+},
+{
+"ruta": "selectors.py",
+"inicio": 7655886,
+"largo": 19457,
+"val": false
+},
+{
+"ruta": "shelve.py",
+"inicio": 7675343,
+"largo": 8810,
+"val": false
+},
+{
+"ruta": "shlex.py",
+"inicio": 7684153,
+"largo": 13353,
+"val": false
+},
+{
+"ruta": "shutil.py",
+"inicio": 7697506,
+"largo": 57463,
+"val": false
+},
+{
+"ruta": "signal.py",
+"inicio": 7754969,
+"largo": 2495,
+"val": false
+},
+{
+"ruta": "site.py",
+"inicio": 7757464,
+"largo": 25386,
+"val": true
+},
+{
+"ruta": "smtplib.py",
+"inicio": 7782850,
+"largo": 43532,
+"val": false
+},
+{
+"ruta": "socket.py",
+"inicio": 7826382,
+"largo": 37759,
+"val": false
+},
+{
+"ruta": "socketserver.py",
+"inicio": 7864141,
+"largo": 28065,
+"val": false
+},
+{
+"ruta": "sqlite3/__init__.py",
+"inicio": 7892206,
+"largo": 2501,
+"val": false
+},
+{
+"ruta": "sqlite3/__main__.py",
+"inicio": 7894707,
+"largo": 3957,
+"val": false
+},
+{
+"ruta": "sqlite3/dbapi2.py",
+"inicio": 7898664,
+"largo": 3631,
+"val": false
+},
+{
+"ruta": "sqlite3/dump.py",
+"inicio": 7902295,
+"largo": 4240,
+"val": false
+},
+{
+"ruta": "sre_compile.py",
+"inicio": 7906535,
+"largo": 231,
+"val": false
+},
+{
+"ruta": "sre_constants.py",
+"inicio": 7906766,
+"largo": 232,
+"val": false
+},
+{
+"ruta": "sre_parse.py",
+"inicio": 7906998,
+"largo": 229,
+"val": true
+},
+{
+"ruta": "ssl.py",
+"inicio": 7907227,
+"largo": 52706,
+"val": false
+},
+{
+"ruta": "stat.py",
+"inicio": 7959933,
+"largo": 6147,
+"val": false
+},
+{
+"ruta": "statistics.py",
+"inicio": 7966080,
+"largo": 61831,
+"val": false
+},
+{
+"ruta": "string.py",
+"inicio": 8027911,
+"largo": 11786,
+"val": false
+},
+{
+"ruta": "stringprep.py",
+"inicio": 8039697,
+"largo": 12917,
+"val": false
+},
+{
+"ruta": "struct.py",
+"inicio": 8052614,
+"largo": 257,
+"val": false
+},
+{
+"ruta": "subprocess.py",
+"inicio": 8052871,
+"largo": 89237,
+"val": false
+},
+{
+"ruta": "symtable.py",
+"inicio": 8142108,
+"largo": 14207,
+"val": false
+},
+{
+"ruta": "sysconfig/__init__.py",
+"inicio": 8156315,
+"largo": 26893,
+"val": false
+},
+{
+"ruta": "sysconfig/__main__.py",
+"inicio": 8183208,
+"largo": 8331,
+"val": false
+},
+{
+"ruta": "tabnanny.py",
+"inicio": 8191539,
+"largo": 11532,
+"val": false
+},
+{
+"ruta": "tarfile.py",
+"inicio": 8203071,
+"largo": 110062,
+"val": false
+},
+{
+"ruta": "tempfile.py",
+"inicio": 8313133,
+"largo": 32366,
+"val": false
+},
+{
+"ruta": "textwrap.py",
+"inicio": 8345499,
+"largo": 19939,
+"val": false
+},
+{
+"ruta": "this.py",
+"inicio": 8365438,
+"largo": 1003,
+"val": false
+},
+{
+"ruta": "threading.py",
+"inicio": 8366441,
+"largo": 55167,
+"val": false
+},
+{
+"ruta": "timeit.py",
+"inicio": 8421608,
+"largo": 13464,
+"val": false
+},
+{
+"ruta": "tkinter/__init__.py",
+"inicio": 8435072,
+"largo": 187549,
+"val": false
+},
+{
+"ruta": "tkinter/__main__.py",
+"inicio": 8622621,
+"largo": 148,
+"val": false
+},
+{
+"ruta": "tkinter/colorchooser.py",
+"inicio": 8622769,
+"largo": 2660,
+"val": false
+},
+{
+"ruta": "tkinter/commondialog.py",
+"inicio": 8625429,
+"largo": 1289,
+"val": false
+},
+{
+"ruta": "tkinter/constants.py",
+"inicio": 8626718,
+"largo": 1493,
+"val": false
+},
+{
+"ruta": "tkinter/dialog.py",
+"inicio": 8628211,
+"largo": 1535,
+"val": false
+},
+{
+"ruta": "tkinter/dnd.py",
+"inicio": 8629746,
+"largo": 11644,
+"val": false
+},
+{
+"ruta": "tkinter/filedialog.py",
+"inicio": 8641390,
+"largo": 14939,
+"val": false
+},
+{
+"ruta": "tkinter/font.py",
+"inicio": 8656329,
+"largo": 7000,
+"val": false
+},
+{
+"ruta": "tkinter/messagebox.py",
+"inicio": 8663329,
+"largo": 3861,
+"val": true
+},
+{
+"ruta": "tkinter/scrolledtext.py",
+"inicio": 8667190,
+"largo": 1816,
+"val": false
+},
+{
+"ruta": "tkinter/simpledialog.py",
+"inicio": 8669006,
+"largo": 11749,
+"val": false
+},
+{
+"ruta": "tkinter/ttk.py",
+"inicio": 8680755,
+"largo": 56481,
+"val": false
+},
+{
+"ruta": "token.py",
+"inicio": 8737236,
+"largo": 2489,
+"val": false
+},
+{
+"ruta": "tokenize.py",
+"inicio": 8739725,
+"largo": 21568,
+"val": false
+},
+{
+"ruta": "tomllib/__init__.py",
+"inicio": 8761293,
+"largo": 308,
+"val": false
+},
+{
+"ruta": "tomllib/_parser.py",
+"inicio": 8761601,
+"largo": 22631,
+"val": false
+},
+{
+"ruta": "tomllib/_re.py",
+"inicio": 8784232,
+"largo": 2943,
+"val": false
+},
+{
+"ruta": "tomllib/_types.py",
+"inicio": 8787175,
+"largo": 254,
+"val": false
+},
+{
+"ruta": "trace.py",
+"inicio": 8787429,
+"largo": 29714,
+"val": false
+},
+{
+"ruta": "traceback.py",
+"inicio": 8817143,
+"largo": 65857,
+"val": false
+},
+{
+"ruta": "tracemalloc.py",
+"inicio": 8883000,
+"largo": 18047,
+"val": false
+},
+{
+"ruta": "tty.py",
+"inicio": 8901047,
+"largo": 2035,
+"val": false
+},
+{
+"ruta": "turtle.py",
+"inicio": 8903082,
+"largo": 145215,
+"val": false
+},
+{
+"ruta": "turtledemo/__init__.py",
+"inicio": 9048297,
+"largo": 314,
+"val": false
+},
+{
+"ruta": "turtledemo/__main__.py",
+"inicio": 9048611,
+"largo": 15355,
+"val": false
+},
+{
+"ruta": "turtledemo/bytedesign.py",
+"inicio": 9063966,
+"largo": 4248,
+"val": false
+},
+{
+"ruta": "turtledemo/chaos.py",
+"inicio": 9068214,
+"largo": 951,
+"val": false
+},
+{
+"ruta": "turtledemo/clock.py",
+"inicio": 9069165,
+"largo": 3304,
+"val": false
+},
+{
+"ruta": "turtledemo/colormixer.py",
+"inicio": 9072469,
+"largo": 1339,
+"val": false
+},
+{
+"ruta": "turtledemo/forest.py",
+"inicio": 9073808,
+"largo": 2966,
+"val": false
+},
+{
+"ruta": "turtledemo/fractalcurves.py",
+"inicio": 9076774,
+"largo": 3473,
+"val": false
+},
+{
+"ruta": "turtledemo/lindenmayer.py",
+"inicio": 9080247,
+"largo": 2434,
+"val": false
+},
+{
+"ruta": "turtledemo/minimal_hanoi.py",
+"inicio": 9082681,
+"largo": 2051,
+"val": false
+},
+{
+"ruta": "turtledemo/nim.py",
+"inicio": 9084732,
+"largo": 6513,
+"val": false
+},
+{
+"ruta": "turtledemo/paint.py",
+"inicio": 9091245,
+"largo": 1291,
+"val": false
+},
+{
+"ruta": "turtledemo/peace.py",
+"inicio": 9092536,
+"largo": 1066,
+"val": false
+},
+{
+"ruta": "turtledemo/penrose.py",
+"inicio": 9093602,
+"largo": 3380,
+"val": false
+},
+{
+"ruta": "turtledemo/planet_and_moon.py",
+"inicio": 9096982,
+"largo": 2825,
+"val": false
+},
+{
+"ruta": "turtledemo/rosette.py",
+"inicio": 9099807,
+"largo": 1361,
+"val": false
+},
+{
+"ruta": "turtledemo/round_dance.py",
+"inicio": 9101168,
+"largo": 1804,
+"val": false
+},
+{
+"ruta": "turtledemo/sorting_animate.py",
+"inicio": 9102972,
+"largo": 5053,
+"val": false
+},
+{
+"ruta": "turtledemo/tree.py",
+"inicio": 9108025,
+"largo": 1401,
+"val": false
+},
+{
+"ruta": "turtledemo/two_canvases.py",
+"inicio": 9109426,
+"largo": 1119,
+"val": false
+},
+{
+"ruta": "turtledemo/yinyang.py",
+"inicio": 9110545,
+"largo": 821,
+"val": false
+},
+{
+"ruta": "types.py",
+"inicio": 9111366,
+"largo": 11207,
+"val": false
+},
+{
+"ruta": "typing.py",
+"inicio": 9122573,
+"largo": 132718,
+"val": false
+},
+{
+"ruta": "urllib/__init__.py",
+"inicio": 9255291,
+"largo": 0,
+"val": false
+},
+{
+"ruta": "urllib/error.py",
+"inicio": 9255291,
+"largo": 2415,
+"val": false
+},
+{
+"ruta": "urllib/parse.py",
+"inicio": 9257706,
+"largo": 45676,
+"val": false
+},
+{
+"ruta": "urllib/request.py",
+"inicio": 9303382,
+"largo": 102260,
+"val": false
+},
+{
+"ruta": "urllib/response.py",
+"inicio": 9405642,
+"largo": 2361,
+"val": false
+},
+{
+"ruta": "urllib/robotparser.py",
+"inicio": 9408003,
+"largo": 9468,
+"val": false
+},
+{
+"ruta": "uuid.py",
+"inicio": 9417471,
+"largo": 29141,
+"val": false
+},
+{
+"ruta": "venv/__init__.py",
+"inicio": 9446612,
+"largo": 30482,
+"val": false
+},
+{
+"ruta": "venv/__main__.py",
+"inicio": 9477094,
+"largo": 141,
+"val": false
+},
+{
+"ruta": "warnings.py",
+"inicio": 9477235,
+"largo": 26948,
+"val": false
+},
+{
+"ruta": "wave.py",
+"inicio": 9504183,
+"largo": 23236,
+"val": false
+},
+{
+"ruta": "weakref.py",
+"inicio": 9527419,
+"largo": 21513,
+"val": false
+},
+{
+"ruta": "webbrowser.py",
+"inicio": 9548932,
+"largo": 24285,
+"val": false
+},
+{
+"ruta": "wsgiref/__init__.py",
+"inicio": 9573217,
+"largo": 657,
+"val": false
+},
+{
+"ruta": "wsgiref/handlers.py",
+"inicio": 9573874,
+"largo": 21664,
+"val": false
+},
+{
+"ruta": "wsgiref/headers.py",
+"inicio": 9595538,
+"largo": 6766,
+"val": false
+},
+{
+"ruta": "wsgiref/simple_server.py",
+"inicio": 9602304,
+"largo": 5052,
+"val": false
+},
+{
+"ruta": "wsgiref/types.py",
+"inicio": 9607356,
+"largo": 1717,
+"val": false
+},
+{
+"ruta": "wsgiref/util.py",
+"inicio": 9609073,
+"largo": 5489,
+"val": false
+},
+{
+"ruta": "wsgiref/validate.py",
+"inicio": 9614562,
+"largo": 15036,
+"val": false
+},
+{
+"ruta": "xml/__init__.py",
+"inicio": 9629598,
+"largo": 557,
+"val": false
+},
+{
+"ruta": "xml/dom/NodeFilter.py",
+"inicio": 9630155,
+"largo": 936,
+"val": false
+},
+{
+"ruta": "xml/dom/__init__.py",
+"inicio": 9631091,
+"largo": 4019,
+"val": false
+},
+{
+"ruta": "xml/dom/domreg.py",
+"inicio": 9635110,
+"largo": 3451,
+"val": false
+},
+{
+"ruta": "xml/dom/expatbuilder.py",
+"inicio": 9638561,
+"largo": 35693,
+"val": false
+},
+{
+"ruta": "xml/dom/minicompat.py",
+"inicio": 9674254,
+"largo": 3367,
+"val": false
+},
+{
+"ruta": "xml/dom/minidom.py",
+"inicio": 9677621,
+"largo": 68614,
+"val": false
+},
+{
+"ruta": "xml/dom/pulldom.py",
+"inicio": 9746235,
+"largo": 11637,
+"val": true
+},
+{
+"ruta": "xml/dom/xmlbuilder.py",
+"inicio": 9757872,
+"largo": 12420,
+"val": false
+},
+{
+"ruta": "xml/etree/ElementInclude.py",
+"inicio": 9770292,
+"largo": 6952,
+"val": false
+},
+{
+"ruta": "xml/etree/ElementPath.py",
+"inicio": 9777244,
+"largo": 13997,
+"val": false
+},
+{
+"ruta": "xml/etree/ElementTree.py",
+"inicio": 9791241,
+"largo": 74309,
+"val": false
+},
+{
+"ruta": "xml/etree/__init__.py",
+"inicio": 9865550,
+"largo": 1605,
+"val": false
+},
+{
+"ruta": "xml/etree/cElementTree.py",
+"inicio": 9867155,
+"largo": 82,
+"val": false
+},
+{
+"ruta": "xml/parsers/__init__.py",
+"inicio": 9867237,
+"largo": 167,
+"val": false
+},
+{
+"ruta": "xml/parsers/expat.py",
+"inicio": 9867404,
+"largo": 248,
+"val": false
+},
+{
+"ruta": "xml/sax/__init__.py",
+"inicio": 9867652,
+"largo": 3238,
+"val": false
+},
+{
+"ruta": "xml/sax/_exceptions.py",
+"inicio": 9870890,
+"largo": 4699,
+"val": false
+},
+{
+"ruta": "xml/sax/expatreader.py",
+"inicio": 9875589,
+"largo": 16034,
+"val": false
+},
+{
+"ruta": "xml/sax/handler.py",
+"inicio": 9891623,
+"largo": 15617,
+"val": false
+},
+{
+"ruta": "xml/sax/saxutils.py",
+"inicio": 9907240,
+"largo": 12255,
+"val": false
+},
+{
+"ruta": "xml/sax/xmlreader.py",
+"inicio": 9919495,
+"largo": 12624,
+"val": false
+},
+{
+"ruta": "xmlrpc/__init__.py",
+"inicio": 9932119,
+"largo": 38,
+"val": false
+},
+{
+"ruta": "xmlrpc/client.py",
+"inicio": 9932157,
+"largo": 48561,
+"val": false
+},
+{
+"ruta": "xmlrpc/server.py",
+"inicio": 9980718,
+"largo": 36822,
+"val": false
+},
+{
+"ruta": "zipapp.py",
+"inicio": 10017540,
+"largo": 8618,
+"val": false
+},
+{
+"ruta": "zipfile/__init__.py",
+"inicio": 10026158,
+"largo": 89132,
+"val": false
+},
+{
+"ruta": "zipfile/__main__.py",
+"inicio": 10115290,
+"largo": 58,
+"val": false
+},
+{
+"ruta": "zipfile/_path/__init__.py",
+"inicio": 10115348,
+"largo": 11789,
+"val": false
+},
+{
+"ruta": "zipfile/_path/glob.py",
+"inicio": 10127137,
+"largo": 3315,
+"val": false
+},
+{
+"ruta": "zipimport.py",
+"inicio": 10130452,
+"largo": 32890,
+"val": false
+},
+{
+"ruta": "zoneinfo/__init__.py",
+"inicio": 10163342,
+"largo": 703,
+"val": false
+},
+{
+"ruta": "zoneinfo/_common.py",
+"inicio": 10164045,
+"largo": 5294,
+"val": false
+},
+{
+"ruta": "zoneinfo/_tzpath.py",
+"inicio": 10169339,
+"largo": 5388,
+"val": false
+},
+{
+"ruta": "zoneinfo/_zoneinfo.py",
+"inicio": 10174727,
+"largo": 24674,
+"val": false
+}
+]

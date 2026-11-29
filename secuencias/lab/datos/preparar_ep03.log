@@ -1,0 +1,16 @@
+RNN            espera   0  acc token 1.000  acc secuencia 1.000  1s
+RNN            espera  10  acc token 0.133  acc secuencia 0.014  1s
+RNN            espera  20  acc token 0.133  acc secuencia 0.014  2s
+RNN            espera  30  acc token 0.133  acc secuencia 0.014  3s
+LSTM (f₀ = 0)  espera   0  acc token 1.000  acc secuencia 1.000  1s
+LSTM (f₀ = 0)  espera  10  acc token 1.000  acc secuencia 1.000  2s
+LSTM (f₀ = 0)  espera  20  acc token 0.996  acc secuencia 0.992  4s
+LSTM (f₀ = 0)  espera  30  acc token 0.233  acc secuencia 0.031  6s
+LSTM (f₀ = 2)  espera   0  acc token 1.000  acc secuencia 1.000  1s
+LSTM (f₀ = 2)  espera  10  acc token 1.000  acc secuencia 1.000  2s
+LSTM (f₀ = 2)  espera  20  acc token 1.000  acc secuencia 1.000  4s
+LSTM (f₀ = 2)  espera  30  acc token 0.975  acc secuencia 0.949  7s
+GRU            espera   0  acc token 1.000  acc secuencia 1.000  1s
+GRU            espera  10  acc token 1.000  acc secuencia 1.000  2s
+GRU            espera  20  acc token 1.000  acc secuencia 1.000  4s
+GRU            espera  30  acc token 1.000  acc secuencia 1.000  5s

@@ -178,6 +178,23 @@ Cómo se genera una imagen a partir de ruido: el proceso forward, la pérdida de
 | 09 · Difusión latente | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep09.ipynb) | no |
 | 10 · Flow matching | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/difusion/notebooks/ep10.ipynb) | no |
 
+## Razonamiento y GRPO
+
+Cómo un modelo de lenguaje aprende a razonar con rewards verificables: chain of thought, muestreo, self-consistency, policy gradient y GRPO escrito a mano, entrenado de verdad sobre un modelo chico.
+
+| Episodio | Notebook | Gemma (token HF) |
+|---|---|---|
+| 01 · Pensar en voz alta | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/razonamiento/notebooks/ep01.ipynb) | no |
+| 02 · Muestrear | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/razonamiento/notebooks/ep02.ipynb) | no |
+| 03 · Self-consistency | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/razonamiento/notebooks/ep03.ipynb) | no |
+| 04 · Rewards verificables | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/razonamiento/notebooks/ep04.ipynb) | no |
+| 05 · Policy gradient desde cero | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/razonamiento/notebooks/ep05.ipynb) | no |
+| 06 · Baseline y ventaja | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/razonamiento/notebooks/ep06.ipynb) | no |
+| 07 · GRPO | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/razonamiento/notebooks/ep07.ipynb) | no |
+| 08 · Ratio, clipping y KL | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/razonamiento/notebooks/ep08.ipynb) | no |
+| 09 · Entrenar con GRPO | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/razonamiento/notebooks/ep09.ipynb) | no |
+| 10 · Qué cambió y qué no | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/razonamiento/notebooks/ep10.ipynb) | no |
+
 ## Embeddings y RAG
 
 Cómo se representa un texto como vector y cómo se usa para buscar y responder: embeddings, similitud, contrastive learning, búsqueda aproximada, chunking, reranking y retrieval-augmented generation, con documentos sintéticos.
@@ -194,3 +211,54 @@ Cómo se representa un texto como vector y cómo se usa para buscar y responder:
 | 08 · Reranking | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep08.ipynb) | no |
 | 09 · RAG | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep09.ipynb) | no |
 | 10 · Evaluar y fallar | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/rag/notebooks/ep10.ipynb) | no |
+
+## Leyes de escala
+
+Por qué un modelo más grande, entrenado con más datos, mejora de forma predecible: loss, parámetros, FLOPs, leyes de potencia, Chinchilla y cómo predecir un modelo grande desde modelos chicos, con transformers entrenados acá de verdad.
+
+| Episodio | Notebook | Gemma (token HF) |
+|---|---|---|
+| 01 · Una recta en papel log-log | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep01.ipynb) | no |
+| 02 · Qué mide la loss | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep02.ipynb) | no |
+| 03 · Contar parámetros y FLOPs | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep03.ipynb) | no |
+| 04 · Escalar el modelo | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep04.ipynb) | no |
+| 05 · Escalar los datos | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep05.ipynb) | no |
+| 06 · La frontera del compute | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep06.ipynb) | no |
+| 07 · Chinchilla | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep07.ipynb) | no |
+| 08 · Hiperparámetros que cambian con la escala | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep08.ipynb) | no |
+| 09 · Predecir antes de entrenar | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep09.ipynb) | no |
+| 10 · Lo que la ley no dice | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep10.ipynb) | no |
+
+## Inferencia eficiente
+
+Qué pasa cuando un modelo de lenguaje genera texto y cómo se hace rápido y barato: KV cache, memoria, cuantización, speculative decoding, batching y paged attention, medido de verdad sobre modelos chicos.
+
+| Episodio | Notebook | Gemma (token HF) |
+|---|---|---|
+| 01 · Generar es un loop | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/inferencia/notebooks/ep01.ipynb) | no |
+| 02 · KV cache | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/inferencia/notebooks/ep02.ipynb) | no |
+| 03 · La memoria manda | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/inferencia/notebooks/ep03.ipynb) | no |
+| 04 · Quantization a mano | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/inferencia/notebooks/ep04.ipynb) | no |
+| 05 · Cuantizar un modelo de verdad | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/inferencia/notebooks/ep05.ipynb) | no |
+| 06 · Atención más barata | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/inferencia/notebooks/ep06.ipynb) | no |
+| 07 · Speculative decoding | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/inferencia/notebooks/ep07.ipynb) | no |
+| 08 · Batching | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/inferencia/notebooks/ep08.ipynb) | no |
+| 09 · Paged attention | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/inferencia/notebooks/ep09.ipynb) | no |
+| 10 · El presupuesto completo | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/inferencia/notebooks/ep10.ipynb) | no |
+
+## Secuencias sin atención
+
+Cómo procesar secuencias con un estado de tamaño fijo en vez de mirar todo el pasado: RNN, LSTM, linear attention, state space models, S4, Mamba y el scan paralelo, escritos a mano y comparados con atención.
+
+| Episodio | Notebook | Gemma (token HF) |
+|---|---|---|
+| 01 · El costo de mirar todo | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/secuencias/notebooks/ep01.ipynb) | no |
+| 02 · Una RNN | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/secuencias/notebooks/ep02.ipynb) | no |
+| 03 · Gradientes que se apagan | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/secuencias/notebooks/ep03.ipynb) | no |
+| 04 · Linear attention | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/secuencias/notebooks/ep04.ipynb) | no |
+| 05 · State space models | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/secuencias/notebooks/ep05.ipynb) | no |
+| 06 · S4: recordar lejos | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/secuencias/notebooks/ep06.ipynb) | no |
+| 07 · Selectividad | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/secuencias/notebooks/ep07.ipynb) | no |
+| 08 · El scan paralelo | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/secuencias/notebooks/ep08.ipynb) | no |
+| 09 · Dónde pierde un estado fijo | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/secuencias/notebooks/ep09.ipynb) | no |
+| 10 · Mamba de verdad | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/secuencias/notebooks/ep10.ipynb) | no |

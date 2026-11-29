@@ -1,0 +1,1542 @@
+[
+ {
+  "N": 6592,
+  "N_total": 12736,
+  "bpb_128": 2.7071571944217996,
+  "em": 0.0,
+  "acierto_byte": 0.6189316813647747,
+  "errores_por_linea": 10.656666666666666,
+  "largo_medio": 26.863333333333333,
+  "bpb_linea": 2.343230691832295,
+  "ejemplos": [
+   {
+    "linea": "def check() -> str:\n",
+    "pred": " ef _oenk s\ni  teri\n",
+    "ok": false
+   },
+   {
+    "linea": "    reader = _get_reader()\n",
+    "pred": "     etder = s_et_sesder s\n",
+    "ok": false
+   },
+   {
+    "linea": "    if future_flags:\n",
+    "pred": "     f _on re soace \n",
+    "ok": false
+   },
+   {
+    "linea": "import select\n",
+    "pred": " sport telfnti",
+    "ok": false
+   },
+   {
+    "linea": "from fcntl import ioctl\n",
+    "pred": " rom aooaaaanport tsnkiu",
+    "ok": false
+   },
+   {
+    "linea": "from . import curses\n",
+    "pred": " iom a\n nport =orre  ",
+    "ok": false
+   },
+   {
+    "linea": "    38400,\n",
+    "pred": "    'x0000 ",
+    "ok": false
+   },
+   {
+    "linea": "        f_in: IO[bytes] | int = 0,\n",
+    "pred": "         o_nt\n  N'a es \n=  f es s] ",
+    "ok": false
+   },
+   {
+    "linea": "        - term (str): Terminal name.\n",
+    "pred": "           hxnoiseri\n\nihyuongm iame \n",
+    "ok": false
+   },
+   {
+    "linea": "            r = curses.tigetstr(cap)\n",
+    "pred": "             e  sorre  _hmht( aisolp\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.encoding = encoding\n",
+    "pred": "         elf._xcodeng = slcodeng ",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(newscr)\n",
+    "pred": "         i= sencsaxreoe\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__show_cursor()\n",
+    "pred": "         elf._sstolssoteeucs\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.__move(x, y)\n",
+    "pred": "             elf._ssader)t s \n",
+    "ok": false
+   },
+   {
+    "linea": "        raw.cflag |= termios.CS8\n",
+    "pred": "         eir_ooase=  shsoot e\noI ",
+    "ok": false
+   },
+   {
+    "linea": "        self.event_queue.push(char)\n",
+    "pred": "         elf._xert tuese \nate )oors\n",
+    "ok": false
+   },
+   {
+    "linea": "        Returns:\n",
+    "pred": "         eturn  \n",
+    "ok": false
+   },
+   {
+    "linea": "                            continue\n",
+    "pred": "                             ontengt,",
+    "ok": false
+   },
+   {
+    "linea": "            or self.more_in_buffer()\n",
+    "pred": "             r telf._ode sntsuffere)\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(self.screen) - 1\n",
+    "pred": "         i= sencself,_toeact\n=-i\n",
+    "ok": false
+   },
+   {
+    "linea": "                e.data += e2.data\n",
+    "pred": "                 l_ett =  sx sete ",
+    "ok": false
+   },
+   {
+    "linea": "        elif self._cub1 and self._cuf1:\n",
+    "pred": "         lsn self._sorl'=nd =elf._sori, ",
+    "ok": false
+   },
+   {
+    "linea": "        else:\n",
+    "pred": "         lse:\n",
+    "ok": false
+   },
+   {
+    "linea": "                break\n",
+    "pred": "                 eeade",
+    "ok": false
+   },
+   {
+    "linea": "            x_pos += 1\n",
+    "pred": "             ecase=  s,",
+    "ok": false
+   },
+   {
+    "linea": "        self.__buffer.append((text, 0))\n",
+    "pred": "         elf._sseifere_spend_sshxt  s,\n\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_y_cuu1_cud1(self, y):\n",
+    "pred": "     ef ___ader_t_ort)sore,self, st\n\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__move_y(y)\n",
+    "pred": "        self.__sader_tss\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_tall(self, x, y):\n",
+    "pred": "    def ___ader_osleself, se s \n\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.cursor_visible = 1\n",
+    "pred": "             elf._oreeuclantnue(= s,",
+    "ok": false
+   },
+   {
+    "linea": "            delay = int(m.group(1))\n",
+    "pred": "             ef t)= sf esa_eoun.s)\n\n",
+    "ok": false
+   },
+   {
+    "linea": "def _bytes_from_decode_data(s):\n",
+    "pred": " ef __etes toom secode(tete se\n\n",
+    "ok": false
+   },
+   {
+    "linea": "    return encoded\n",
+    "pred": "     eturn =xcode( ",
+    "ok": false
+   },
+   {
+    "linea": "        except KeyError:\n",
+    "pred": "         lcepti=en rror(\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise ValueError(\n",
+    "pred": "             eise =alue)rror()",
+    "ok": false
+   },
+   {
+    "linea": "            decoded_append(b'\\0\\0\\0\\0')\n",
+    "pred": "             efone  ttpend sa)x'x'x'x' )",
+    "ok": false
+   },
+   {
+    "linea": "    padding = 4 - len(curr)\n",
+    "pred": "     ardeng = s,s ton(soree\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise\n",
+    "pred": "             eise ",
+    "ok": false
+   },
+   {
+    "linea": "    result = b''.join(out)\n",
+    "pred": "     ettlt = sa  soin snt \n",
+    "ok": false
+   },
+   {
+    "linea": "def _input_type_check(s):\n",
+    "pred": " ef __stat sape soank se\n\n",
+    "ok": false
+   }
+  ],
+  "cfg": {
+   "n_layer": 2,
+   "d_model": 16,
+   "n_head": 2,
+   "tokens": 40000000,
+   "lr": 0.019765,
+   "evals": 60
+  }
+ },
+ {
+  "N": 25472,
+  "N_total": 37760,
+  "bpb_128": 2.2433912288579245,
+  "em": 0.0,
+  "acierto_byte": 0.684798617263635,
+  "errores_por_linea": 8.803333333333333,
+  "largo_medio": 26.863333333333333,
+  "bpb_linea": 1.901734460946402,
+  "ejemplos": [
+   {
+    "linea": "def check() -> str:\n",
+    "pred": " ef _oack_s:=  seri\n",
+    "ok": false
+   },
+   {
+    "linea": "    reader = _get_reader()\n",
+    "pred": "    \"etders= s_et_tepd_r()\n",
+    "ok": false
+   },
+   {
+    "linea": "    if future_flags:\n",
+    "pred": "    df ninure tiags:\n",
+    "ok": false
+   },
+   {
+    "linea": "import select\n",
+    "pred": "cmport telfcti",
+    "ok": false
+   },
+   {
+    "linea": "from fcntl import ioctl\n",
+    "pred": "irom ti  rysnport ts.oia",
+    "ok": false
+   },
+   {
+    "linea": "from . import curses\n",
+    "pred": " rom t_Inport torrids",
+    "ok": false
+   },
+   {
+    "linea": "    38400,\n",
+    "pred": "    0,9 00 ",
+    "ok": false
+   },
+   {
+    "linea": "        f_in: IO[bytes] | int = 0,\n",
+    "pred": "    d   ioini\ninf'uten] ==sn ea '] ",
+    "ok": false
+   },
+   {
+    "linea": "        - term (str): Terminal name.\n",
+    "pred": "\n       \" thxri=seri \n hxminat sames\n",
+    "ok": false
+   },
+   {
+    "linea": "            r = curses.tigetstr(cap)\n",
+    "pred": "             e  sorre_.aytn ((_a)ole\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.encoding = encoding\n",
+    "pred": "        ielf._ncodeng = sxcodeng\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(newscr)\n",
+    "pred": "    d    it sin(sawl=ra\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__show_cursor()\n",
+    "pred": "         elf._citau__orselts\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.__move(x, y)\n",
+    "pred": "             elf._csaders) s)\n",
+    "ok": false
+   },
+   {
+    "linea": "        raw.cflag |= termios.CS8\n",
+    "pred": "         eircalage=  srxrinvecot\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.event_queue.push(char)\n",
+    "pred": "        ielf._nert_tuone catto)aars\n",
+    "ok": false
+   },
+   {
+    "linea": "        Returns:\n",
+    "pred": "        Teturn  \n",
+    "ok": false
+   },
+   {
+    "linea": "                            continue\n",
+    "pred": "                             ontenue\n",
+    "ok": false
+   },
+   {
+    "linea": "            or self.more_in_buffer()\n",
+    "pred": "             r =elf._ade fnttuffer )\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(self.screen) - 1\n",
+    "pred": "        ii= sin(self._toeant\n=>t.",
+    "ok": false
+   },
+   {
+    "linea": "                e.data += e2.data\n",
+    "pred": "                 l_eta)== sn\npita)",
+    "ok": false
+   },
+   {
+    "linea": "        elif self._cub1 and self._cuf1:\n",
+    "pred": "         lsf ielf._corl_=nd =elf._cori_\n",
+    "ok": false
+   },
+   {
+    "linea": "        else:\n",
+    "pred": "         lse:\n",
+    "ok": false
+   },
+   {
+    "linea": "                break\n",
+    "pred": "                 reak ",
+    "ok": false
+   },
+   {
+    "linea": "            x_pos += 1\n",
+    "pred": "              casi== s\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__buffer.append((text, 0))\n",
+    "pred": "        \"elf._ciuifer__ppend(s)oxt) s))\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_y_cuu1_cud1(self, y):\n",
+    "pred": "    def __iader_p(orreeore_self, s,:\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__move_y(y)\n",
+    "pred": "        self._ciader_p))\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_tall(self, x, y):\n",
+    "pred": "     ef __iader_abl_self, s) se:\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.cursor_visible = 1\n",
+    "pred": "             elf._orreutsaeio.e = s\n",
+    "ok": false
+   },
+   {
+    "linea": "            delay = int(m.group(1))\n",
+    "pred": "             ef y = snt(sseeoup(s)\n\n",
+    "ok": false
+   },
+   {
+    "linea": "def _bytes_from_decode_data(s):\n",
+    "pred": " ef __ytestciom tecode(ceta_)e:\n",
+    "ok": false
+   },
+   {
+    "linea": "    return encoded\n",
+    "pred": "\n    eturn sxcode( ",
+    "ok": false
+   },
+   {
+    "linea": "        except KeyError:\n",
+    "pred": "         lcept TeyError:\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise ValueError(\n",
+    "pred": "             eise ValueError(\"",
+    "ok": false
+   },
+   {
+    "linea": "            decoded_append(b'\\0\\0\\0\\0')\n",
+    "pred": "             efode( sdpend(sysn'\\'\\1\\1 :",
+    "ok": false
+   },
+   {
+    "linea": "    padding = 4 - len(curr)\n",
+    "pred": "\n   dasdrng = s\ns  in(sorre\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise\n",
+    "pred": "             eise ",
+    "ok": false
+   },
+   {
+    "linea": "    result = b''.join(out)\n",
+    "pred": "     etult = se' join('btp\n",
+    "ok": false
+   },
+   {
+    "linea": "def _input_type_check(s):\n",
+    "pred": " ef __ntut(sype(soack_se:\n",
+    "ok": false
+   }
+  ],
+  "cfg": {
+   "n_layer": 2,
+   "d_model": 32,
+   "n_head": 2,
+   "tokens": 40000000,
+   "lr": 0.008783,
+   "evals": 60
+  }
+ },
+ {
+  "N": 84912,
+  "N_total": 103344,
+  "bpb_128": 1.9940050772475577,
+  "em": 0.0,
+  "acierto_byte": 0.7234553670386473,
+  "errores_por_linea": 7.683333333333334,
+  "largo_medio": 26.863333333333333,
+  "bpb_linea": 1.618644997956013,
+  "ejemplos": [
+   {
+    "linea": "def check() -> str:\n",
+    "pred": " ef _oack_s:i> 0eri\n",
+    "ok": false
+   },
+   {
+    "linea": "    reader = _get_reader()\n",
+    "pred": "    \"etders= ssetasesd(r()\n",
+    "ok": false
+   },
+   {
+    "linea": "    if future_flags:\n",
+    "pred": "\n   if ninure siags:\n",
+    "ok": false
+   },
+   {
+    "linea": "import select\n",
+    "pred": "import iylfcti",
+    "ok": false
+   },
+   {
+    "linea": "from fcntl import ioctl\n",
+    "pred": "irom iio. yimport sm\n\n\ny",
+    "ok": false
+   },
+   {
+    "linea": "from . import curses\n",
+    "pred": "irom _ import sorsir.",
+    "ok": false
+   },
+   {
+    "linea": "    38400,\n",
+    "pred": "    '00_00 ",
+    "ok": false
+   },
+   {
+    "linea": "        f_in: IO[bytes] | int = 0,\n",
+    "pred": "        sosni sn 0\"tes] =  n (- s\n ",
+    "ok": false
+   },
+   {
+    "linea": "        - term (str): Terminal name.\n",
+    "pred": "        \" thxmi=seri \n hsninal iome \n",
+    "ok": false
+   },
+   {
+    "linea": "            r = curses.tigetstr(cap)\n",
+    "pred": "             e= sorrer.pkme.((ai)ole\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.encoding = encoding\n",
+    "pred": "        relf._ncoding = sncoding\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(newscr)\n",
+    "pred": "    d    i= sin(saw_)ro\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__show_cursor()\n",
+    "pred": "         elf._cceau__arren )\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.__move(x, y)\n",
+    "pred": "            self._scade_), s)\n",
+    "ok": false
+   },
+   {
+    "linea": "        raw.cflag |= termios.CS8\n",
+    "pred": "        rei sluags=  syxminu._oI ",
+    "ok": false
+   },
+   {
+    "linea": "        self.event_queue.push(char)\n",
+    "pred": "\n       ielf._xert_tueue aabh()oars\n",
+    "ok": false
+   },
+   {
+    "linea": "        Returns:\n",
+    "pred": "         eturn  \n",
+    "ok": false
+   },
+   {
+    "linea": "                            continue\n",
+    "pred": "                             ontenue\n",
+    "ok": false
+   },
+   {
+    "linea": "            or self.more_in_buffer()\n",
+    "pred": "            isi=elf._ade_cntsuffer )\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(self.screen) - 1\n",
+    "pred": "        ii= sin(self._treen.\n+ s\n",
+    "ok": false
+   },
+   {
+    "linea": "                e.data += e2.data\n",
+    "pred": "                 lseta == sx\n0eta\n",
+    "ok": false
+   },
+   {
+    "linea": "        elif self._cub1 and self._cuf1:\n",
+    "pred": "         lsf self.__lrl ind self.__orf \n",
+    "ok": false
+   },
+   {
+    "linea": "        else:\n",
+    "pred": "         lse:\n",
+    "ok": false
+   },
+   {
+    "linea": "                break\n",
+    "pred": "                 reak\n",
+    "ok": false
+   },
+   {
+    "linea": "            x_pos += 1\n",
+    "pred": "            i sas == s\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__buffer.append((text, 0))\n",
+    "pred": "        \"elf.__cuffer__dpend())yxt) s))\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_y_cuu1_cud1(self, y):\n",
+    "pred": "    def __iade__s_org:_hre:self, n):\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__move_y(y)\n",
+    "pred": "        self._ccade__s))\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_tall(self, x, y):\n",
+    "pred": "    def __iade__ab__self, s, s):\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.cursor_visible = 1\n",
+    "pred": "            self._orren caeitle = s\n",
+    "ok": false
+   },
+   {
+    "linea": "            delay = int(m.group(1))\n",
+    "pred": "             ef y = snt(sageoup())\n\n",
+    "ok": false
+   },
+   {
+    "linea": "def _bytes_from_decode_data(s):\n",
+    "pred": "#ef __utestciom_sefode(ceta()e:\n",
+    "ok": false
+   },
+   {
+    "linea": "    return encoded\n",
+    "pred": "\n    eturn _xcode(\n",
+    "ok": false
+   },
+   {
+    "linea": "        except KeyError:\n",
+    "pred": "         lcept (eyError:\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise ValueError(\n",
+    "pred": "            raise ValueError(\"",
+    "ok": false
+   },
+   {
+    "linea": "            decoded_append(b'\\0\\0\\0\\0')\n",
+    "pred": "             elode  cdpend('y,n0\\0\\0\\0)\n",
+    "ok": false
+   },
+   {
+    "linea": "    padding = 4 - len(curr)\n",
+    "pred": "    iasd_ng = s\n  1en('orre\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise\n",
+    "pred": "             eise ",
+    "ok": false
+   },
+   {
+    "linea": "    result = b''.join(out)\n",
+    "pred": "    detult = s'\\\njoin('btp\n",
+    "ok": false
+   },
+   {
+    "linea": "def _input_type_check(s):\n",
+    "pred": " ef _sniut_srpe(soack_)e:\n",
+    "ok": false
+   }
+  ],
+  "cfg": {
+   "n_layer": 3,
+   "d_model": 48,
+   "n_head": 3,
+   "tokens": 40000000,
+   "lr": 0.004265,
+   "evals": 60
+  }
+ },
+ {
+  "N": 311520,
+  "N_total": 342240,
+  "bpb_128": 1.7228791146895759,
+  "em": 0.016666666666666666,
+  "acierto_byte": 0.7665597593784332,
+  "errores_por_linea": 6.443333333333333,
+  "largo_medio": 26.863333333333333,
+  "bpb_linea": 1.3571340671390446,
+  "ejemplos": [
+   {
+    "linea": "def check() -> str:\n",
+    "pred": " ef _oack_s:a> Nori\n",
+    "ok": false
+   },
+   {
+    "linea": "    reader = _get_reader()\n",
+    "pred": "    \"etd_r = scet_ceader(t\n",
+    "ok": false
+   },
+   {
+    "linea": "    if future_flags:\n",
+    "pred": "\n   rf nln.resfrags \n",
+    "ok": false
+   },
+   {
+    "linea": "import select\n",
+    "pred": "import syrfcto",
+    "ok": false
+   },
+   {
+    "linea": "from fcntl import ioctl\n",
+    "pred": "irom trmamoimport tm\npiy",
+    "ok": false
+   },
+   {
+    "linea": "from . import curses\n",
+    "pred": "_rom t import torres\n",
+    "ok": false
+   },
+   {
+    "linea": "    38400,\n",
+    "pred": "    33::,, ",
+    "ok": false
+   },
+   {
+    "linea": "        f_in: IO[bytes] | int = 0,\n",
+    "pred": "        iooni snB0ates],= Intea s\n ",
+    "ok": false
+   },
+   {
+    "linea": "        - term (str): Terminal name.\n",
+    "pred": "          thsmiooeri   hsminal oame \n",
+    "ok": false
+   },
+   {
+    "linea": "            r = curses.tigetstr(cap)\n",
+    "pred": "            de= sarses.aamntstr()alt\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.encoding = encoding\n",
+    "pred": "        ielf._ncoding = encoding\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(newscr)\n",
+    "pred": "    d   #i= sin(sewl)ai\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__show_cursor()\n",
+    "pred": "        ielf.__ceur_correr )\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.__move(x, y)\n",
+    "pred": "            self._ccode_)) \")\n",
+    "ok": false
+   },
+   {
+    "linea": "        raw.cflag |= termios.CS8\n",
+    "pred": "        rei aalags=  texmins\ncFTG",
+    "ok": false
+   },
+   {
+    "linea": "        self.event_queue.push(char)\n",
+    "pred": "        ielf._xentscueue.eyth()hars\n",
+    "ok": false
+   },
+   {
+    "linea": "        Returns:\n",
+    "pred": "         eturns \n",
+    "ok": false
+   },
+   {
+    "linea": "                            continue\n",
+    "pred": "                             ontinue\n",
+    "ok": false
+   },
+   {
+    "linea": "            or self.more_in_buffer()\n",
+    "pred": "            ipinelf._odt_cntcuffer.n)",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(self.screen) - 1\n",
+    "pred": "        ri= sen(lelf._treen.\n- s\n",
+    "ok": false
+   },
+   {
+    "linea": "                e.data += e2.data\n",
+    "pred": "                 xeita == ev\neata\n",
+    "ok": false
+   },
+   {
+    "linea": "        elif self._cub1 and self._cuf1:\n",
+    "pred": "        slsf self.__url_=nd self.__urf_\n",
+    "ok": false
+   },
+   {
+    "linea": "        else:\n",
+    "pred": "        slse:\n",
+    "ok": false
+   },
+   {
+    "linea": "                break\n",
+    "pred": "                preak\n",
+    "ok": false
+   },
+   {
+    "linea": "            x_pos += 1\n",
+    "pred": "            r pos == 1\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__buffer.append((text, 0))\n",
+    "pred": "        \"elf.__cuffer_cdpend(tsext) t))\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_y_cuu1_cud1(self, y):\n",
+    "pred": "    def __iade__o_orr(core(self, *e:\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__move_y(y)\n",
+    "pred": "        self.__mode__e))\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_tall(self, x, y):\n",
+    "pred": "    def __iode__ysl_self, x, y):\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.cursor_visible = 1\n",
+    "pred": "        s   self._urrer vesible(= s\n",
+    "ok": false
+   },
+   {
+    "linea": "            delay = int(m.group(1))\n",
+    "pred": "             el y = snt(ssgroup()) \n",
+    "ok": false
+   },
+   {
+    "linea": "def _bytes_from_decode_data(s):\n",
+    "pred": "def _gutes_trom_cecode(ceta(se:\n",
+    "ok": false
+   },
+   {
+    "linea": "    return encoded\n",
+    "pred": "\n   return bncodid\n",
+    "ok": false
+   },
+   {
+    "linea": "        except KeyError:\n",
+    "pred": "         lcept (eyError:\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise ValueError(\n",
+    "pred": "            reise ValueError(\"",
+    "ok": false
+   },
+   {
+    "linea": "            decoded_append(b'\\0\\0\\0\\0')\n",
+    "pred": "            eeloded crplnd('ybr0x0x0\\0)\n",
+    "ok": false
+   },
+   {
+    "linea": "    padding = 4 - len(curr)\n",
+    "pred": "\n   iarding = b\n# ben(dorse\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise\n",
+    "pred": "             eise ",
+    "ok": false
+   },
+   {
+    "linea": "    result = b''.join(out)\n",
+    "pred": "     etult = ry \njoin(rrtp\n",
+    "ok": false
+   },
+   {
+    "linea": "def _input_type_check(s):\n",
+    "pred": " ef _rnput(sipe(soack_s):\n",
+    "ok": false
+   }
+  ],
+  "cfg": {
+   "n_layer": 4,
+   "d_model": 80,
+   "n_head": 4,
+   "tokens": 40000000,
+   "lr": 0.001955,
+   "evals": 60
+  }
+ },
+ {
+  "N": 793344,
+  "N_total": 842496,
+  "bpb_128": 1.6277495770959016,
+  "em": 0.02,
+  "acierto_byte": 0.7845078846812248,
+  "errores_por_linea": 5.9,
+  "largo_medio": 26.863333333333333,
+  "bpb_linea": 1.238254721457157,
+  "ejemplos": [
+   {
+    "linea": "def check() -> str:\n",
+    "pred": " ef _oeck_):-> ctai\n",
+    "ok": false
+   },
+   {
+    "linea": "    reader = _get_reader()\n",
+    "pred": "    \"etd_r = \"cet_ceader()\n",
+    "ok": false
+   },
+   {
+    "linea": "    if future_flags:\n",
+    "pred": "\n   _f irn resslags \n",
+    "ok": false
+   },
+   {
+    "linea": "import select\n",
+    "pred": "import sylfct\n",
+    "ok": false
+   },
+   {
+    "linea": "from fcntl import ioctl\n",
+    "pred": "irom tu tl import pm\npei",
+    "ok": false
+   },
+   {
+    "linea": "from . import curses\n",
+    "pred": "from _ import corsos\n",
+    "ok": false
+   },
+   {
+    "linea": "    38400,\n",
+    "pred": "   1244,,,\n",
+    "ok": false
+   },
+   {
+    "linea": "        f_in: IO[bytes] | int = 0,\n",
+    "pred": "        siimi snBautes,,==ans\ns s,\n",
+    "ok": false
+   },
+   {
+    "linea": "        - term (str): Terminal name.\n",
+    "pred": "        \" shxmiiferi   hsminal tames ",
+    "ok": false
+   },
+   {
+    "linea": "            r = curses.tigetstr(cap)\n",
+    "pred": "            ce= sarres.aotetstr(caps\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.encoding = encoding\n",
+    "pred": "        relf._ncoding = encoding\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(newscr)\n",
+    "pred": "    d    i= sin(sewleai\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__show_cursor()\n",
+    "pred": "    d   #elf._pceow__orror()\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.__move(x, y)\n",
+    "pred": "            self._ccade_)) y)\n",
+    "ok": false
+   },
+   {
+    "linea": "        raw.cflag |= termios.CS8\n",
+    "pred": "        rewdcalags=  texmins.co_.",
+    "ok": false
+   },
+   {
+    "linea": "        self.event_queue.push(char)\n",
+    "pred": "        ielf._vent lueue.cuth()har)\n",
+    "ok": false
+   },
+   {
+    "linea": "        Returns:\n",
+    "pred": "        Teturns \n",
+    "ok": false
+   },
+   {
+    "linea": "                            continue\n",
+    "pred": "                             ontinue\n",
+    "ok": false
+   },
+   {
+    "linea": "            or self.more_in_buffer()\n",
+    "pred": "            rsinelf._ade_qntcyffer_))",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(self.screen) - 1\n",
+    "pred": "        ri= sin(self._treen)\n->s\n",
+    "ok": false
+   },
+   {
+    "linea": "                e.data += e2.data\n",
+    "pred": "                 leeta == sv\n ata\n",
+    "ok": false
+   },
+   {
+    "linea": "        elif self._cub1 and self._cuf1:\n",
+    "pred": "         lsf self._sur__=nd self._curf:\n",
+    "ok": false
+   },
+   {
+    "linea": "        else:\n",
+    "pred": "        slse:\n",
+    "ok": false
+   },
+   {
+    "linea": "                break\n",
+    "pred": "                ireak\n",
+    "ok": false
+   },
+   {
+    "linea": "            x_pos += 1\n",
+    "pred": "            r cos == 1\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__buffer.append((text, 0))\n",
+    "pred": "        \"elf._wcuffer__ppend(tsext) s))\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_y_cuu1_cud1(self, y):\n",
+    "pred": "    def __rode__e_orr(core(self, *e:\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__move_y(y)\n",
+    "pred": "\n       self._ccove__ex)\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_tall(self, x, y):\n",
+    "pred": "    def __rove__hb_(self, x, y):\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.cursor_visible = 1\n",
+    "pred": "        e   self._ur or(visitle = s\n",
+    "ok": false
+   },
+   {
+    "linea": "            delay = int(m.group(1))\n",
+    "pred": "            iel y = mnt(sogroup(), \n",
+    "ok": false
+   },
+   {
+    "linea": "def _bytes_from_decode_data(s):\n",
+    "pred": "\nef _rytes(trom_cacodedcata(se:\n",
+    "ok": false
+   },
+   {
+    "linea": "    return encoded\n",
+    "pred": "\n   eeturn ancoded_",
+    "ok": false
+   },
+   {
+    "linea": "        except KeyError:\n",
+    "pred": "         xcept AeyError:\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise ValueError(\n",
+    "pred": "            raise ValueError(\"",
+    "ok": false
+   },
+   {
+    "linea": "            decoded_append(b'\\0\\0\\0\\0')\n",
+    "pred": "            reloded_crpend(''\\n0\\0\\0'0 \n",
+    "ok": false
+   },
+   {
+    "linea": "    padding = 4 - len(curr)\n",
+    "pred": "    iarding = b\n  ben(dorse\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise\n",
+    "pred": "             eise ",
+    "ok": false
+   },
+   {
+    "linea": "    result = b''.join(out)\n",
+    "pred": "     etult = s''\njoin(spt)\n",
+    "ok": false
+   },
+   {
+    "linea": "def _input_type_check(s):\n",
+    "pred": " ef _fnput(crpe(coeck(se:\n",
+    "ok": false
+   }
+  ],
+  "cfg": {
+   "n_layer": 4,
+   "d_model": 128,
+   "n_head": 4,
+   "tokens": 40000000,
+   "lr": 0.0015,
+   "evals": 60
+  }
+ },
+ {
+  "N": 2244352,
+  "N_total": 2311936,
+  "bpb_128": 1.4855559981933772,
+  "em": 0.04,
+  "acierto_byte": 0.8022390668590863,
+  "errores_por_linea": 5.42,
+  "largo_medio": 26.863333333333333,
+  "bpb_linea": 1.11085388004521,
+  "ejemplos": [
+   {
+    "linea": "def check() -> str:\n",
+    "pred": "\nef _oeck_f:-> Ntr:\n",
+    "ok": false
+   },
+   {
+    "linea": "    reader = _get_reader()\n",
+    "pred": "    \"etder = scet_ceader()\n",
+    "ok": false
+   },
+   {
+    "linea": "    if future_flags:\n",
+    "pred": "\n   _f nrt re.flags \n",
+    "ok": false
+   },
+   {
+    "linea": "import select\n",
+    "pred": "import sylfct\n",
+    "ok": false
+   },
+   {
+    "linea": "from fcntl import ioctl\n",
+    "pred": "irom tutfl.import tm\npie",
+    "ok": false
+   },
+   {
+    "linea": "from . import curses\n",
+    "pred": "_rom . import corses\n",
+    "ok": false
+   },
+   {
+    "linea": "    38400,\n",
+    "pred": "    320,,,\n",
+    "ok": false
+   },
+   {
+    "linea": "        f_in: IO[bytes] | int = 0,\n",
+    "pred": "         iini in[s]tes] = Nnt\ni i\n\n",
+    "ok": false
+   },
+   {
+    "linea": "        - term (str): Terminal name.\n",
+    "pred": "          fhxmioieri  ohxminal oume \n",
+    "ok": false
+   },
+   {
+    "linea": "            r = curses.tigetstr(cap)\n",
+    "pred": "            re= sarres.Sotetstr(capt\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.encoding = encoding\n",
+    "pred": "        ielf._ncoding = encoding\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(newscr)\n",
+    "pred": "        #i= sin(sewltri\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__show_cursor()\n",
+    "pred": "        #elf.__wtur_carror()\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.__move(x, y)\n",
+    "pred": "            self._ssade_), s)\n",
+    "ok": false
+   },
+   {
+    "linea": "        raw.cflag |= termios.CS8\n",
+    "pred": "        rew.allags== termios.cFI.",
+    "ok": false
+   },
+   {
+    "linea": "        self.event_queue.push(char)\n",
+    "pred": "        ielf._nentscueue.suth()har)\n",
+    "ok": false
+   },
+   {
+    "linea": "        Returns:\n",
+    "pred": "        Teturns:\n",
+    "ok": false
+   },
+   {
+    "linea": "                            continue\n",
+    "pred": "                            rontinue\n",
+    "ok": false
+   },
+   {
+    "linea": "            or self.more_in_buffer()\n",
+    "pred": "            nfi(elf._ade_cnfcyfferi)\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(self.screen) - 1\n",
+    "pred": "        ii= sin(self._ereen.\n- s\n",
+    "ok": false
+   },
+   {
+    "linea": "                e.data += e2.data\n",
+    "pred": "                ilseta == s.\ndata\n",
+    "ok": false
+   },
+   {
+    "linea": "        elif self._cub1 and self._cuf1:\n",
+    "pred": "         lsf self._cur_ ind self._curf2\n",
+    "ok": false
+   },
+   {
+    "linea": "        else:\n",
+    "pred": "         lie:\n",
+    "ok": false
+   },
+   {
+    "linea": "                break\n",
+    "pred": "                ireak\n",
+    "ok": false
+   },
+   {
+    "linea": "            x_pos += 1\n",
+    "pred": "            r_cos += 1\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__buffer.append((text, 0))\n",
+    "pred": "        \"elf.__wuffer.cppend(ttext) s))\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_y_cuu1_cud1(self, y):\n",
+    "pred": "     ef __rade__ecorr(_or((self, fe:\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__move_y(y)\n",
+    "pred": "        self.__move_sey)\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_tall(self, x, y):\n",
+    "pred": "    def __gove__yi__xelf, x, y):\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.cursor_visible = 1\n",
+    "pred": "            self._ursor visible = c\n",
+    "ok": false
+   },
+   {
+    "linea": "            delay = int(m.group(1))\n",
+    "pred": "            iel y = snt(o.group(1))\n",
+    "ok": false
+   },
+   {
+    "linea": "def _bytes_from_decode_data(s):\n",
+    "pred": "\nef _gytes_trom_tacode(ceta(st:\n",
+    "ok": false
+   },
+   {
+    "linea": "    return encoded\n",
+    "pred": "\n   eeturn rncoded.",
+    "ok": false
+   },
+   {
+    "linea": "        except KeyError:\n",
+    "pred": "         xcept (eyError:\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise ValueError(\n",
+    "pred": "            raise ValueError(\"",
+    "ok": false
+   },
+   {
+    "linea": "            decoded_append(b'\\0\\0\\0\\0')\n",
+    "pred": "            ielode _ctp nd '' n0000000)\n",
+    "ok": false
+   },
+   {
+    "linea": "    padding = 4 - len(curr)\n",
+    "pred": "\n   iarding = '\n+ 1en(sorre\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise\n",
+    "pred": "             eise ",
+    "ok": false
+   },
+   {
+    "linea": "    result = b''.join(out)\n",
+    "pred": "     etult = sy'.join(rstp\n",
+    "ok": false
+   },
+   {
+    "linea": "def _input_type_check(s):\n",
+    "pred": " ef _gnput_cope(coeck(c):\n",
+    "ok": false
+   }
+  ],
+  "cfg": {
+   "n_layer": 6,
+   "d_model": 176,
+   "n_head": 4,
+   "tokens": 40000000,
+   "lr": 0.0015,
+   "evals": 60
+  }
+ },
+ {
+  "N": 4739072,
+  "N_total": 4837376,
+  "bpb_128": 1.4702771884777135,
+  "em": 0.04666666666666667,
+  "acierto_byte": 0.8081464819113413,
+  "errores_por_linea": 5.24,
+  "largo_medio": 26.863333333333333,
+  "bpb_linea": 1.101707956523603,
+  "ejemplos": [
+   {
+    "linea": "def check() -> str:\n",
+    "pred": "\nef _oeck_f:-> _tr:\n",
+    "ok": false
+   },
+   {
+    "linea": "    reader = _get_reader()\n",
+    "pred": "    \"etder = scet_seader()\n",
+    "ok": false
+   },
+   {
+    "linea": "    if future_flags:\n",
+    "pred": "\n   rf _rn.re.fuags \n",
+    "ok": false
+   },
+   {
+    "linea": "import select\n",
+    "pred": "import sylect\n",
+    "ok": false
+   },
+   {
+    "linea": "from fcntl import ioctl\n",
+    "pred": "irom tuntl import so\ntai",
+    "ok": false
+   },
+   {
+    "linea": "from . import curses\n",
+    "pred": "from . import corres\n",
+    "ok": false
+   },
+   {
+    "linea": "    38400,\n",
+    "pred": "    300,,,\n",
+    "ok": false
+   },
+   {
+    "linea": "        f_in: IO[bytes] | int = 0,\n",
+    "pred": "        iicns sn[sytes] | bnt:| b,\n",
+    "ok": false
+   },
+   {
+    "linea": "        - term (str): Terminal name.\n",
+    "pred": "        \" fyxmifieri   hrminat fames\n",
+    "ok": false
+   },
+   {
+    "linea": "            r = curses.tigetstr(cap)\n",
+    "pred": "            re= barres.armetstr()ap)\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.encoding = encoding\n",
+    "pred": "        ielf._ncoding = encoding\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(newscr)\n",
+    "pred": "         i= sen(sewltri\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__show_cursor()\n",
+    "pred": "    d   #elf.__wtur__orsor()\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.__move(x, y)\n",
+    "pred": "            self.eqsode_s) y)\n",
+    "ok": false
+   },
+   {
+    "linea": "        raw.cflag |= termios.CS8\n",
+    "pred": "        rew.colags== termios.cS_ ",
+    "ok": false
+   },
+   {
+    "linea": "        self.event_queue.push(char)\n",
+    "pred": "        relf._vent queue.puth(shar)\n",
+    "ok": false
+   },
+   {
+    "linea": "        Returns:\n",
+    "pred": "        Teturns \n",
+    "ok": false
+   },
+   {
+    "linea": "                            continue\n",
+    "pred": "                            rontinue\n",
+    "ok": false
+   },
+   {
+    "linea": "            or self.more_in_buffer()\n",
+    "pred": "             b nelf.eede_cntvrffer_)\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(self.screen) - 1\n",
+    "pred": "        ii= sen(self._taeen) - s\n",
+    "ok": false
+   },
+   {
+    "linea": "                e.data += e2.data\n",
+    "pred": "                ilweta == l\n\ngata\n",
+    "ok": false
+   },
+   {
+    "linea": "        elif self._cub1 and self._cuf1:\n",
+    "pred": "         lsf self._curu =nd self._curf:\n",
+    "ok": false
+   },
+   {
+    "linea": "        else:\n",
+    "pred": "         lse:\n",
+    "ok": false
+   },
+   {
+    "linea": "                break\n",
+    "pred": "                ireak\n",
+    "ok": false
+   },
+   {
+    "linea": "            x_pos += 1\n",
+    "pred": "            x_cos == 1\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__buffer.append((text, 0))\n",
+    "pred": "        ielf.m_wuffer_append(ttext, s,)\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_y_cuu1_cud1(self, y):\n",
+    "pred": "    def __rede__e(orr_care(self, ae:\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__move_y(y)\n",
+    "pred": "        self.__cove_xex,\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_tall(self, x, y):\n",
+    "pred": "    def __rove__orl(self, x, y):\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.cursor_visible = 1\n",
+    "pred": "            self._urNor visible = s\n",
+    "ok": false
+   },
+   {
+    "linea": "            delay = int(m.group(1))\n",
+    "pred": "            iel y = fnt(o.sroup()))\n",
+    "ok": false
+   },
+   {
+    "linea": "def _bytes_from_decode_data(s):\n",
+    "pred": "\nef _cytes_teom_sacode(aeta(ct:\n",
+    "ok": false
+   },
+   {
+    "linea": "    return encoded\n",
+    "pred": "\n   return bncoded\n",
+    "ok": false
+   },
+   {
+    "linea": "        except KeyError:\n",
+    "pred": "         xcept KeyError:\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise ValueError(\n",
+    "pred": "            raise ValueError(\"",
+    "ok": false
+   },
+   {
+    "linea": "            decoded_append(b'\\0\\0\\0\\0')\n",
+    "pred": "            ieloded_crp ndsc'\\x'0'0'0')\n",
+    "ok": false
+   },
+   {
+    "linea": "    padding = 4 - len(curr)\n",
+    "pred": "    iarding = '0  1en(dhrde ",
+    "ok": false
+   },
+   {
+    "linea": "            raise\n",
+    "pred": "             eise ",
+    "ok": false
+   },
+   {
+    "linea": "    result = b''.join(out)\n",
+    "pred": "     etult = ry\\.join(rbtf\n",
+    "ok": false
+   },
+   {
+    "linea": "def _input_type_check(s):\n",
+    "pred": " ef _snput_trpe_check(t,:\n",
+    "ok": false
+   }
+  ],
+  "cfg": {
+   "n_layer": 6,
+   "d_model": 256,
+   "n_head": 8,
+   "tokens": 40000000,
+   "lr": 0.0015,
+   "evals": 60
+  }
+ }
+]

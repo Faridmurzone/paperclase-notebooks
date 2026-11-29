@@ -1,0 +1,144 @@
+{
+ "archivos": [
+  "textwrap.py",
+  "heapq.py",
+  "bisect.py",
+  "fractions.py",
+  "statistics.py",
+  "json/decoder.py",
+  "json/encoder.py",
+  "string.py",
+  "calendar.py",
+  "colorsys.py",
+  "difflib.py",
+  "shlex.py",
+  "graphlib.py",
+  "queue.py"
+ ],
+ "n_tokens": 96354,
+ "tokenizers_iguales": true,
+ "threads": 1,
+ "device": "cpu",
+ "modelos": {
+  "Mamba 130M": {
+   "parametros": 129135360,
+   "velocidad": [
+    {
+     "largo": 256,
+     "bytes_cache": 2949120,
+     "ms_por_token": 57.74
+    },
+    {
+     "largo": 512,
+     "bytes_cache": 2949120,
+     "ms_por_token": 54.67
+    },
+    {
+     "largo": 1024,
+     "bytes_cache": 2949120,
+     "ms_por_token": 55.11
+    },
+    {
+     "largo": 2048,
+     "bytes_cache": 2949120,
+     "ms_por_token": 54.8
+    },
+    {
+     "largo": 4096,
+     "bytes_cache": 2949120,
+     "ms_por_token": 55.71
+    },
+    {
+     "largo": 8192,
+     "bytes_cache": 2949120,
+     "ms_por_token": 66.51
+    }
+   ],
+   "perplexity": 8.671,
+   "tokens_ppl": 8184,
+   "recall": [
+    {
+     "distancia": 64,
+     "acierto": 0.1,
+     "prob_media": 0.0329
+    },
+    {
+     "distancia": 256,
+     "acierto": 0.0,
+     "prob_media": 0.0016
+    },
+    {
+     "distancia": 512,
+     "acierto": 0.0,
+     "prob_media": 0.0006
+    },
+    {
+     "distancia": 1024,
+     "acierto": 0.0,
+     "prob_media": 0.0003
+    },
+    {
+     "distancia": 1900,
+     "acierto": 0.0,
+     "prob_media": 0.0
+    }
+   ],
+   "segundos": 379
+  },
+  "Pythia 160M": {
+   "parametros": 162322944,
+   "velocidad": [
+    {
+     "largo": 256,
+     "bytes_cache": 18874368,
+     "ms_por_token": 6.1
+    },
+    {
+     "largo": 512,
+     "bytes_cache": 37748736,
+     "ms_por_token": 6.6
+    },
+    {
+     "largo": 1024,
+     "bytes_cache": 75497472,
+     "ms_por_token": 8.85
+    },
+    {
+     "largo": 2048,
+     "bytes_cache": 150994944,
+     "ms_por_token": 10.91
+    }
+   ],
+   "perplexity": 10.48,
+   "tokens_ppl": 8184,
+   "recall": [
+    {
+     "distancia": 64,
+     "acierto": 0.7666666666666667,
+     "prob_media": 0.2066
+    },
+    {
+     "distancia": 256,
+     "acierto": 0.6,
+     "prob_media": 0.1779
+    },
+    {
+     "distancia": 512,
+     "acierto": 0.3,
+     "prob_media": 0.0844
+    },
+    {
+     "distancia": 1024,
+     "acierto": 0.2,
+     "prob_media": 0.0539
+    },
+    {
+     "distancia": 1900,
+     "acierto": 0.0,
+     "prob_media": 0.0126
+    }
+   ],
+   "segundos": 46
+  }
+ }
+}

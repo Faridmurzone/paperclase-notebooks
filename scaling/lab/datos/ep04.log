@@ -1,0 +1,14 @@
+N=    6,592 val completo 1.8475 nats (1 s)
+N=   25,472 val completo 1.5289 nats (1 s)
+N=   84,912 val completo 1.3441 nats (2 s)
+N=  311,520 val completo 1.1611 nats (2 s)
+N=  793,344 val completo 1.0974 nats (3 s)
+N=2,244,352 val completo 1.0054 nats (4 s)
+N=4,739,072 val completo 0.9946 nats (5 s)
+forma 1x256 N=790,272 final=1.3431 63.5 s (total 69 s)
+forma 2x180 N=782,640 final=1.1458 84.6 s (total 154 s)
+forma 4x128 N=793,344 final=1.1283 96.2 s (total 154 s)
+forma 8x90 N=787,140 final=1.1449 138.1 s (total 292 s)
+forma 16x64 N=799,872 final=1.1970 322.7 s (total 615 s)
+EP04 TERMINADO
+CADENA TERMINADA

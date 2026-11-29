@@ -1,0 +1,33 @@
+tokens de código: 96354
+W1114 03:18:23.670000 70137 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/242 [00:00<?, ?it/s]Loading weights: 100%|██████████| 242/242 [00:00<00:00, 6457.99it/s]
+Mamba 130M
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `selective_scan_fn` is falling back to its reference PyTorch implementation because `mamba_ssm` is not installed. This is correct but much slower; install `mamba_ssm` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `selective_state_update` is falling back to its reference PyTorch implementation because `mamba_ssm` is not installed. This is correct but much slower; install `mamba_ssm` for the optimized kernel.
+   {'largo': 256, 'bytes_cache': 2949120, 'ms_por_token': 57.74}
+   {'largo': 512, 'bytes_cache': 2949120, 'ms_por_token': 54.67}
+   {'largo': 1024, 'bytes_cache': 2949120, 'ms_por_token': 55.11}
+   {'largo': 2048, 'bytes_cache': 2949120, 'ms_por_token': 54.8}
+   {'largo': 4096, 'bytes_cache': 2949120, 'ms_por_token': 55.71}
+   {'largo': 8192, 'bytes_cache': 2949120, 'ms_por_token': 66.51}
+  perplexity 8.671
+   {'distancia': 64, 'acierto': 0.1, 'prob_media': 0.0329}
+   {'distancia': 256, 'acierto': 0.0, 'prob_media': 0.0016}
+   {'distancia': 512, 'acierto': 0.0, 'prob_media': 0.0006}
+   {'distancia': 1024, 'acierto': 0.0, 'prob_media': 0.0003}
+   {'distancia': 1900, 'acierto': 0.0, 'prob_media': 0.0}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:20,  7.16it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 911.90it/s]
+Pythia 160M
+   {'largo': 256, 'bytes_cache': 18874368, 'ms_por_token': 6.1}
+   {'largo': 512, 'bytes_cache': 37748736, 'ms_por_token': 6.6}
+   {'largo': 1024, 'bytes_cache': 75497472, 'ms_por_token': 8.85}
+   {'largo': 2048, 'bytes_cache': 150994944, 'ms_por_token': 10.91}
+  perplexity 10.48
+   {'distancia': 64, 'acierto': 0.7666666666666667, 'prob_media': 0.2066}
+   {'distancia': 256, 'acierto': 0.6, 'prob_media': 0.1779}
+   {'distancia': 512, 'acierto': 0.3, 'prob_media': 0.0844}
+   {'distancia': 1024, 'acierto': 0.2, 'prob_media': 0.0539}
+   {'distancia': 1900, 'acierto': 0.0, 'prob_media': 0.0126}
+listo

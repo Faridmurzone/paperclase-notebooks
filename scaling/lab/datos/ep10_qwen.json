@@ -1,0 +1,430 @@
+[
+ {
+  "modelo": "Qwen/Qwen2.5-0.5B-Instruct",
+  "N_total": 494032768,
+  "N_sin_emb": 357898112,
+  "bpb_128": 1.3195879272011612,
+  "bpb_largo": 0.572728182311189,
+  "em": 0.07666666666666666,
+  "acierto_token": 0.573204565817266,
+  "bpb_linea": 0.692153143959512,
+  "n_ejemplos": 300,
+  "segundos": 33.0,
+  "ejemplos": [
+   {
+    "linea": "def check() -> str:\n",
+    "pred": "try __for -> bool:\n",
+    "ok": false
+   },
+   {
+    "linea": "    reader = _get_reader()\n",
+    "pred": "    \"\"\" = ioget_reader()\n",
+    "ok": false
+   },
+   {
+    "linea": "    if future_flags:\n",
+    "pred": "    _ console:\n:\n",
+    "ok": false
+   },
+   {
+    "linea": "import select\n",
+    "pred": "import sys\n",
+    "ok": false
+   },
+   {
+    "linea": "from fcntl import ioctl\n",
+    "pred": "import typingcntl import ioctl\n",
+    "ok": false
+   },
+   {
+    "linea": "from . import curses\n",
+    "pred": "# . import constants\n",
+    "ok": false
+   },
+   {
+    "linea": "    38400,\n",
+    "pred": "    36400,\n",
+    "ok": false
+   },
+   {
+    "linea": "        f_in: IO[bytes] | int = 0,\n",
+    "pred": "        name:: Union,\nbytes],\n = None,\n sys0,\n",
+    "ok": false
+   },
+   {
+    "linea": "        - term (str): Terminal name.\n",
+    "pred": "        - f (bool): Term type or",
+    "ok": false
+   },
+   {
+    "linea": "            r = curses.tigetstr(cap)\n",
+    "pred": "            if\"\"\" cap.getigetstr(cap)\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.encoding = encoding\n",
+    "pred": "        self.encoding = encoding\n\n",
+    "ok": true
+   },
+   {
+    "linea": "        y = len(newscr)\n",
+    "pred": "    # += self(selfline)\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__show_cursor()\n",
+    "pred": "        #.__write_code()\n\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.__move(x, y)\n",
+    "pred": "            self.eventevent_to, y,",
+    "ok": false
+   },
+   {
+    "linea": "        raw.cflag |= termios.CS8\n",
+    "pred": "        raw.cflag &= termios.CSTOP8\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.event_queue.push(char)\n",
+    "pred": "        self.__queue.put(self)\n\n",
+    "ok": false
+   },
+   {
+    "linea": "        Returns:\n",
+    "pred": "    Returns:\n",
+    "ok": false
+   },
+   {
+    "linea": "                            continue\n",
+    "pred": "                            self\n",
+    "ok": false
+   },
+   {
+    "linea": "            or self.more_in_buffer()\n",
+    "pred": "            and self.event_eventscoming\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(self.screen) - 1\n",
+    "pred": "        self = self(self._)\n - 1\n",
+    "ok": false
+   },
+   {
+    "linea": "                e.data += e2.data\n",
+    "pred": "                if2 = e2.data\n",
+    "ok": false
+   },
+   {
+    "linea": "        elif self._cub1 and self._cuf1:\n",
+    "pred": "            elif self._cub and and self._cuf1:\n",
+    "ok": false
+   },
+   {
+    "linea": "        else:\n",
+    "pred": "            elif:\n",
+    "ok": false
+   },
+   {
+    "linea": "                break\n",
+    "pred": "                px\n",
+    "ok": false
+   },
+   {
+    "linea": "            x_pos += 1\n",
+    "pred": "        x_pos += 1\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__buffer.append((text, 0))\n",
+    "pred": "        \"\"\".writewrite.write(textself, self0))\n\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_y_cuu1_cud1(self, y):\n",
+    "pred": "    def __write(self(self(self(self(selfuu(self(self, fmt,",
+    "ok": false
+   },
+   {
+    "linea": "        self.__move_y(y)\n",
+    "pred": "        self.__move_y(y)\n\n",
+    "ok": true
+   },
+   {
+    "linea": "    def __move_tall(self, x, y):\n",
+    "pred": "    def __move_long(self(self, x, y):\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.cursor_visible = 1\n",
+    "pred": "            self.cursor_visible = True1\n",
+    "ok": false
+   },
+   {
+    "linea": "            delay = int(m.group(1))\n",
+    "pred": "        os = (fmt.delay(y2))\n",
+    "ok": false
+   },
+   {
+    "linea": "def _bytes_from_decode_data(s):\n",
+    "pred": "def _is_to_string_type(data):\n",
+    "ok": false
+   },
+   {
+    "linea": "    return encoded\n",
+    "pred": "    else encoded\n\n",
+    "ok": false
+   },
+   {
+    "linea": "        except KeyError:\n",
+    "pred": "            except:\n:\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise ValueError(\n",
+    "pred": "            raise ValueError(\"",
+    "ok": false
+   },
+   {
+    "linea": "            decoded_append(b'\\0\\0\\0\\0')\n",
+    "pred": "            curr = ='x',0\\0\\0\\",
+    "ok": false
+   },
+   {
+    "linea": "    padding = 4 - len(curr)\n",
+    "pred": "    return = len8 - ((result)\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise\n",
+    "pred": "        if ValueError",
+    "ok": false
+   },
+   {
+    "linea": "    result = b''.join(out)\n",
+    "pred": "    # = h''.join(h)\n",
+    "ok": false
+   },
+   {
+    "linea": "def _input_type_check(s):\n",
+    "pred": "    mainmain():\n():\n():\n):\n",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "N_total": 1543714304,
+  "N_sin_emb": 1310340608,
+  "bpb_128": 1.2109254683433177,
+  "bpb_largo": 0.4980862087894822,
+  "em": 0.08,
+  "acierto_token": 0.5999503971746535,
+  "bpb_linea": 0.624369567994629,
+  "n_ejemplos": 300,
+  "segundos": 63.1,
+  "ejemplos": [
+   {
+    "linea": "def check() -> str:\n",
+    "pred": "from __for -> bool:\n",
+    "ok": false
+   },
+   {
+    "linea": "    reader = _get_reader()\n",
+    "pred": "    os = osget_reader()\n",
+    "ok": false
+   },
+   {
+    "linea": "    if future_flags:\n",
+    "pred": "    console not:\n:\n",
+    "ok": false
+   },
+   {
+    "linea": "import select\n",
+    "pred": "import shutil\n",
+    "ok": false
+   },
+   {
+    "linea": "from fcntl import ioctl\n",
+    "pred": "import threadingcntl import ioctl\n",
+    "ok": false
+   },
+   {
+    "linea": "from . import curses\n",
+    "pred": "# . import constants\n\n",
+    "ok": false
+   },
+   {
+    "linea": "    38400,\n",
+    "pred": "    36400,\n",
+    "ok": false
+   },
+   {
+    "linea": "        f_in: IO[bytes] | int = 0,\n",
+    "pred": "        *,\n:: Union[strbytes],\n | None | sys0,\n",
+    "ok": false
+   },
+   {
+    "linea": "        - term (str): Terminal name.\n",
+    "pred": "        - f (str): Term name.\n",
+    "ok": false
+   },
+   {
+    "linea": "            r = curses.tigetstr(cap)\n",
+    "pred": "            if\"\"\" cap.privigetstr(cap)\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.encoding = encoding\n",
+    "pred": "        self.encoding = encoding\n\n",
+    "ok": true
+   },
+   {
+    "linea": "        y = len(newscr)\n",
+    "pred": "    self += y(selflines)",
+    "ok": false
+   },
+   {
+    "linea": "        self.__show_cursor()\n",
+    "pred": "        self.__write_code()\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.__move(x, y)\n",
+    "pred": "            self.eventscroll_cursor, y)\n\n",
+    "ok": false
+   },
+   {
+    "linea": "        raw.cflag |= termios.CS8\n",
+    "pred": "        raw.cflag |= termios.CS8\n",
+    "ok": true
+   },
+   {
+    "linea": "        self.event_queue.push(char)\n",
+    "pred": "        self.__queue.append(Event)\n\n",
+    "ok": false
+   },
+   {
+    "linea": "        Returns:\n",
+    "pred": "    Returns:\n",
+    "ok": false
+   },
+   {
+    "linea": "                            continue\n",
+    "pred": "                            return\n",
+    "ok": false
+   },
+   {
+    "linea": "            or self.more_in_buffer()\n",
+    "pred": "            and not.event_eventscoming\n",
+    "ok": false
+   },
+   {
+    "linea": "        y = len(self.screen) - 1\n",
+    "pred": "        self = self(self._)\n - 1\n",
+    "ok": false
+   },
+   {
+    "linea": "                e.data += e2.data\n",
+    "pred": "                if2 = e2.data\n",
+    "ok": false
+   },
+   {
+    "linea": "        elif self._cub1 and self._cuf1:\n",
+    "pred": "            elif self._cub:\n and self._cuf1:\n",
+    "ok": false
+   },
+   {
+    "linea": "        else:\n",
+    "pred": "    elif:\n",
+    "ok": false
+   },
+   {
+    "linea": "                break\n",
+    "pred": "                px\n",
+    "ok": false
+   },
+   {
+    "linea": "            x_pos += 1\n",
+    "pred": "            x_pos += 1\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__buffer.append((text, 0))\n",
+    "pred": "        \"\"\".writewrite +=(texttext, self0))\n\n",
+    "ok": false
+   },
+   {
+    "linea": "    def __move_y_cuu1_cud1(self, y):\n",
+    "pred": "    def __write(self(selfoding(self(selfru1(self, fmt):\n",
+    "ok": false
+   },
+   {
+    "linea": "        self.__move_y(y)\n",
+    "pred": "        self.__move_y(y)\n\n",
+    "ok": true
+   },
+   {
+    "linea": "    def __move_tall(self, x, y):\n",
+    "pred": "    def __move_longall(self, x, y):\n",
+    "ok": false
+   },
+   {
+    "linea": "            self.cursor_visible = 1\n",
+    "pred": "        self.cursor_visible = True1\n",
+    "ok": false
+   },
+   {
+    "linea": "            delay = int(m.group(1))\n",
+    "pred": "            self = (fmt.group(1))\n",
+    "ok": false
+   },
+   {
+    "linea": "def _bytes_from_decode_data(s):\n",
+    "pred": "# isis_to_str(data(data):\n",
+    "ok": false
+   },
+   {
+    "linea": "    return encoded\n",
+    "pred": "    else encoded\n\n",
+    "ok": false
+   },
+   {
+    "linea": "        except KeyError:\n",
+    "pred": "            except IndexError:\n",
+    "ok": false
+   },
+   {
+    "linea": "            raise ValueError(\n",
+    "pred": "            raise ValueError(\"",
+    "ok": false
+   },
+   {
+    "linea": "            decoded_append(b'\\0\\0\\0\\0')\n",
+    "pred": "            curr = ='\\x')\n0\\0\\0')\n",
+    "ok": false
+   },
+   {
+    "linea": "    padding = 4 - len(curr)\n",
+    "pred": "    return = b4 - len(result)",
+    "ok": false
+   },
+   {
+    "linea": "            raise\n",
+    "pred": "                                if ValueError",
+    "ok": false
+   },
+   {
+    "linea": "    result = b''.join(out)\n",
+    "pred": "        def = []\n''\njoin([)\n",
+    "ok": false
+   },
+   {
+    "linea": "def _input_type_check(s):\n",
+    "pred": "    mainmain():\n():\n():\n):\n",
+    "ok": false
+   }
+  ]
+ }
+]

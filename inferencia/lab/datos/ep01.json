@@ -1,0 +1,40 @@
+{
+ "modelo": "Qwen2.5-0.5B-Instruct",
+ "dtype": "float16",
+ "dev": "mps:0",
+ "pregunta": "Explicá en tres frases cómo funciona un faro.",
+ "T_prompt": 42,
+ "n": 64,
+ "t_prefill": 0.018053750012768432,
+ "t_decode_tok": 0.007705458992859349,
+ "tok_s": 129.7781223580192,
+ "t_total": 0.5404863759176806,
+ "respuesta": "Un faro es un dispositivo que permite al usuario ver el exterior de una estructura o lugar de manera visual. Aquí te explico cómo funciona un faro:\n\n1. Función principal: El faro funciona como un reflejo de luz. Cuando se aplica un faro, se coloca una",
+ "barrido": [
+  {
+   "T": 16,
+   "t_prefill": 0.015028291993075982,
+   "t_decode": 0.007675542001379654
+  },
+  {
+   "T": 64,
+   "t_prefill": 0.01950783299980685,
+   "t_decode": 0.0078104999993229285
+  },
+  {
+   "T": 256,
+   "t_prefill": 0.035452499985694885,
+   "t_decode": 0.007575479496154003
+  },
+  {
+   "T": 1024,
+   "t_prefill": 0.10388974999659695,
+   "t_decode": 0.0077788755152141675
+  },
+  {
+   "T": 2048,
+   "t_prefill": 0.2009813749755267,
+   "t_decode": 0.007933104498079047
+  }
+ ]
+}
