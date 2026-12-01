@@ -218,6 +218,7 @@ Por qué un modelo más grande, entrenado con más datos, mejora de forma predec
 
 | Episodio | Notebook | Gemma (token HF) |
 |---|---|---|
+| 00 · Qué son las leyes de escala | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep00.ipynb) | no |
 | 01 · Una recta en papel log-log | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep01.ipynb) | no |
 | 02 · Qué mide la loss | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep02.ipynb) | no |
 | 03 · Contar parámetros y FLOPs | [Abrir en Colab](https://colab.research.google.com/github/Faridmurzone/paperclase-notebooks/blob/main/scaling/notebooks/ep03.ipynb) | no |
